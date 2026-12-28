@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 16:27:26",
+  "generated_at": "2026-12-28 16:44:38",
   "version": "2026.1",
   "stats": {
-    "active_buckets": 2,
-    "active_nodes": 17,
-    "planned_nodes": 14,
-    "total_questions": 19,
-    "unlocks_edges": 19
+    "active_buckets": 4,
+    "active_nodes": 33,
+    "planned_nodes": 11,
+    "total_questions": 35,
+    "unlocks_edges": 36
   },
   "subjects": [
     {
@@ -14,7 +14,7 @@
       "name": "会计",
       "short": "会",
       "color": "#2563eb",
-      "active_node_count": 9,
+      "active_node_count": 25,
       "chapters": [
         {
           "id": "ch01",
@@ -121,8 +121,17 @@
           "id": "ch14",
           "title": "第14章 金融资产与金融负债计量",
           "bucket": "kb/buckets/accounting_ch14.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch14_01",
+            "acc_ch14_02",
+            "acc_ch14_03",
+            "acc_ch14_04",
+            "acc_ch14_05",
+            "acc_ch14_06",
+            "acc_ch14_07",
+            "acc_ch14_08"
+          ]
         },
         {
           "id": "ch15",
@@ -212,8 +221,17 @@
           "id": "ch27",
           "title": "第27章 合并财务报表",
           "bucket": "kb/buckets/accounting_ch27.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch27_01",
+            "acc_ch27_02",
+            "acc_ch27_03",
+            "acc_ch27_04",
+            "acc_ch27_05",
+            "acc_ch27_06",
+            "acc_ch27_07",
+            "acc_ch27_08"
+          ]
         },
         {
           "id": "ch28",
@@ -624,7 +642,7 @@
           "to": "acc_ch14_03",
           "type": "contrast",
           "why": "对比无重大影响的金融资产（FVOCI/FVTPL）与长投的会计处理边界",
-          "target_status": "planned"
+          "target_status": "active"
         },
         {
           "to": "law_ch06_03",
@@ -649,6 +667,10 @@
         {
           "from": "acc_ch07_09",
           "why": "共同经营与合营企业的区分直接决定是否进入长期股权投资核算范围"
+        },
+        {
+          "from": "acc_ch27_01",
+          "why": "控制定义是长投成本法与合并报表范围的共同基石"
         }
       ]
     },
@@ -733,6 +755,10 @@
         {
           "from": "acc_ch07_08",
           "why": "需先掌握非同控成本法的初始计量原则"
+        },
+        {
+          "from": "acc_ch27_02",
+          "why": "先在个别报表确定非同控长投初始合并成本，再进入合并报表抵销"
         }
       ]
     },
@@ -789,6 +815,10 @@
         {
           "from": "acc_ch07_08",
           "why": "减资转权益法必须完整运用权益法追溯逻辑"
+        },
+        {
+          "from": "acc_ch27_03",
+          "why": "工作底稿“成本法调权益法”直接套用第 7 章权益法损益调整原理"
         }
       ]
     },
@@ -820,10 +850,15 @@
           "to": "acc_ch27_05",
           "type": "combo",
           "why": "若甲公司编制合并报表，需进一步区分顺流（调收入/成本）与逆流（调存货/长投）",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
-      "unlocks": []
+      "unlocks": [
+        {
+          "from": "acc_ch27_05",
+          "why": "先在个别报表完成权益法顺逆流抵销，合并报表才做二次重分类"
+        }
+      ]
     },
     "acc_ch07_06": {
       "id": "acc_ch07_06",
@@ -880,7 +915,7 @@
           "to": "acc_ch14_03",
           "type": "prereq",
           "why": "原股权为其他权益工具投资或交易性金融资产，其处置结转去向截然不同",
-          "target_status": "planned"
+          "target_status": "active"
         },
         {
           "to": "acc_ch07_04",
@@ -898,7 +933,7 @@
           "to": "acc_ch27_04",
           "type": "combo",
           "why": "常在综合题中继续增资形成多次交易非同控合并，衔接合并报表重估处理",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": []
@@ -943,7 +978,7 @@
           "to": "acc_ch27_04",
           "type": "combo",
           "why": "CPA 会计压轴综合题必考“个别报表+合并报表”双视角转换处理",
-          "target_status": "planned"
+          "target_status": "active"
         },
         {
           "to": "aud_ch16_01",
@@ -952,7 +987,12 @@
           "target_status": "planned"
         }
       ],
-      "unlocks": []
+      "unlocks": [
+        {
+          "from": "acc_ch27_04",
+          "why": "先掌握个别报表的转换分录，才能对比推出合并工作底稿的调整分录"
+        }
+      ]
     },
     "acc_ch07_09": {
       "id": "acc_ch07_09",
@@ -982,6 +1022,607 @@
           "to": "acc_ch07_05",
           "type": "contrast",
           "why": "合营方与共同经营间的内部资产交易抵销（仅确认归属其他参与方损益）与权益法顺逆流抵销逻辑相通",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch14_01": {
+      "id": "acc_ch14_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第一节 金融资产分类",
+      "title": "金融资产三分类判定（业务模式 + SPPI 测试）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "contrast",
+          "why": "对比无重大影响的金融资产（CAS 22）与具重大影响/控制的长投（CAS 2）边界",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_03",
+          "type": "combo",
+          "why": "分类落地后直接决定权益工具处置损益进留存收益还是投资收益",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch14_02",
+          "why": "通过 SPPI 且业务模式为仅收取合同现金流，才归入债权投资"
+        },
+        {
+          "from": "acc_ch14_03",
+          "why": "先明确非交易性权益工具不可撤销指定条件，才适用其他权益工具投资核算"
+        },
+        {
+          "from": "acc_ch14_05",
+          "why": "重分类的前提是三分类框架下的业务模式发生实质变更"
+        },
+        {
+          "from": "acc_ch14_08",
+          "why": "金融资产转移需在既有分类与账面价值基础上判断是否终止确认"
+        }
+      ]
+    },
+    "acc_ch14_02": {
+      "id": "acc_ch14_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第二节 摊余成本计量",
+      "title": "以摊余成本计量的金融资产（债权投资与实际利率法）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_01",
+          "type": "prereq",
+          "why": "通过 SPPI 且业务模式为仅收取合同现金流，才归入债权投资",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_06",
+          "type": "combo",
+          "why": "债权投资后续计量常与信用减值三阶段模型联动考查",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch14_04",
+          "why": "其他债权投资的利息收入仍完全沿用债权投资的实际利率法"
+        },
+        {
+          "from": "acc_ch14_06",
+          "why": "三阶段模型直接控制债权投资与贷款的利息收入计算基数"
+        }
+      ]
+    },
+    "acc_ch14_03": {
+      "id": "acc_ch14_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第三节 金融资产后续计量",
+      "title": "其他权益工具投资与交易性金融资产处置结转规则",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_01",
+          "type": "prereq",
+          "why": "先明确非交易性权益工具不可撤销指定条件，才适用其他权益工具投资核算",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_07",
+          "type": "combo",
+          "why": "增资跨越重大影响时，原其他权益工具投资与交易性金融资产的结转路径截然不同",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch07_07",
+          "why": "原股权为其他权益工具投资或交易性金融资产，其处置结转去向截然不同"
+        }
+      ]
+    },
+    "acc_ch14_04": {
+      "id": "acc_ch14_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第三节 金融资产后续计量",
+      "title": "其他债权投资（FVOCI 债务工具）的公允变动与信用减值",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_02",
+          "type": "prereq",
+          "why": "其他债权投资的利息收入仍完全沿用债权投资的实际利率法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_03",
+          "type": "contrast",
+          "why": "对比 FVOCI 债务工具（提减值、OCI转投资收益）与 FVOCI 权益工具（不提减值、OCI转留存收益）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch14_05",
+          "why": "理解其他债权投资的 OCI 与减值结构，才能准确处理其转入/转出结转"
+        }
+      ]
+    },
+    "acc_ch14_05": {
+      "id": "acc_ch14_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第四节 金融资产重分类",
+      "title": "金融资产重分类（三分类两两转换与结转流向）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_01",
+          "type": "prereq",
+          "why": "重分类的前提是三分类框架下的业务模式发生实质变更",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_04",
+          "type": "prereq",
+          "why": "理解其他债权投资的 OCI 与减值结构，才能准确处理其转入/转出结转",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch14_06": {
+      "id": "acc_ch14_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第五节 金融工具减值",
+      "title": "金融工具信用减值“三阶段”模型（预期信用损失 ECL）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS22",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_02",
+          "type": "prereq",
+          "why": "三阶段模型直接控制债权投资与贷款的利息收入计算基数",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_02",
+          "type": "contrast",
+          "why": "对比 CAS 22 金融资产减值（可转回）与 CAS 8 长期资产减值（一经计提不得转回）",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch27_07",
+          "why": "个别报表按预期信用损失模型计提坏账，合并报表从集团视角予以全额抵销"
+        }
+      ]
+    },
+    "acc_ch14_07": {
+      "id": "acc_ch14_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第六节 金融负债与权益工具的区分",
+      "title": "金融负债与权益工具的区分（永续债 / 固定换固定原则）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS37",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_01",
+          "type": "contrast",
+          "why": "发行方按 CAS 37 区分股债，投资方按 CAS 22 做金融资产三分类",
+          "target_status": "active"
+        },
+        {
+          "to": "law_ch06_03",
+          "type": "cross_subject",
+          "why": "新《公司法》下类别股（优先股/特别表决权股）的章程条款直接决定会计股债属性",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch14_08": {
+      "id": "acc_ch14_08",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第七节 金融资产转移",
+      "title": "金融资产转移与终止确认判定（风险报酬 + 继续涉入）",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS23",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_01",
+          "type": "prereq",
+          "why": "金融资产转移需在既有分类与账面价值基础上判断是否终止确认",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_01",
+          "type": "combo",
+          "why": "资产证券化（ABS）出表前，需先判断发起人对专项计划（结构化主体）是否具有控制权",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_01": {
+      "id": "acc_ch27_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第一节 合并范围的确定",
+      "title": "合并范围界定：控制三要素与结构化主体",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "prereq",
+          "why": "控制定义是长投成本法与合并报表范围的共同基石",
+          "target_status": "active"
+        },
+        {
+          "to": "law_ch06_03",
+          "type": "cross_subject",
+          "why": "新《公司法》下股东会/董事会表决比例与一致行动协议决定是否拥有主导权力",
+          "target_status": "planned"
+        },
+        {
+          "to": "aud_ch16_01",
+          "type": "cross_subject",
+          "why": "合并范围完整性是集团审计中最核心的重大错报风险领域",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_02": {
+      "id": "acc_ch27_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第二节 购买日与资产负债表日抵销",
+      "title": "购买日评估增值调整与母公司长投和子公司权益抵销（商誉计算）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_03",
+          "type": "prereq",
+          "why": "先在个别报表确定非同控长投初始合并成本，再进入合并报表抵销",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch26_01",
+          "type": "prereq",
+          "why": "明确购买日与非同控属性是合并商誉计算的前提",
+          "target_status": "planned"
+        },
+        {
+          "to": "acc_ch27_03",
+          "type": "combo",
+          "why": "购买日后的每个资产负债表日均需衔接成本法转权益法与利润分配抵销",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch27_03",
+          "why": "先完成购买日评估增值与商誉基础，才能开展年末权益法调整与利润分配抵销"
+        },
+        {
+          "from": "acc_ch27_08",
+          "why": "需先准确掌握购买日持续计算可辨认净资产与原商誉基数"
+        }
+      ]
+    },
+    "acc_ch27_03": {
+      "id": "acc_ch27_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第二节 购买日与资产负债表日抵销",
+      "title": "成本法转权益法调整及投资收益与子公司利润分配抵销",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_02",
+          "type": "prereq",
+          "why": "先完成购买日评估增值与商誉基础，才能开展年末权益法调整与利润分配抵销",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "工作底稿“成本法调权益法”直接套用第 7 章权益法损益调整原理",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch27_06",
+          "why": "内部交易跨期抵销是合并工作底稿连续编制的核心环节"
+        }
+      ]
+    },
+    "acc_ch27_04": {
+      "id": "acc_ch27_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第四节 特殊交易的合并处理",
+      "title": "多次交易分步实现非同控合并与丧失控制权的合并报表处理",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_08",
+          "type": "prereq",
+          "why": "先掌握个别报表的转换分录，才能对比推出合并工作底稿的调整分录",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_07",
+          "type": "combo",
+          "why": "常与公允转权益法串联成三步跨越（5%→25%→60%）压轴综合题",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_08",
+          "type": "contrast",
+          "why": "对比丧失控制权（重估进损益）与不丧失控制权减资（权益性交易，差额调资本公积，不进损益）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_05": {
+      "id": "acc_ch27_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第五节 合并抵销分录",
+      "title": "顺逆流交易在合并财务报表中的二次抵销调整",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_05",
+          "type": "prereq",
+          "why": "先在个别报表完成权益法顺逆流抵销，合并报表才做二次重分类",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_06",
+          "type": "contrast",
+          "why": "对比母与联营（按持股比例调整）与母与子公司（100%全额抵销+归属少数股东）的差异",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_06": {
+      "id": "acc_ch27_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第五节 合并抵销分录",
+      "title": "母子公司内部存货与固定资产交易的跨期连续抵销",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_03",
+          "type": "prereq",
+          "why": "内部交易跨期抵销是合并工作底稿连续编制的核心环节",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_02",
+          "type": "combo",
+          "why": "合并报表内部交易未实现损益必考递延所得税资产（DTA）的确认与转回",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_07": {
+      "id": "acc_ch27_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第五节 合并抵销分录",
+      "title": "内部债权债务、坏账准备及内部债券抵销",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_06",
+          "type": "contrast",
+          "why": "对比内部存货抵销（新增确认 DTA）与内部坏账抵销（反向冲回 DTA）的所得税方向",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_06",
+          "type": "prereq",
+          "why": "个别报表按预期信用损失模型计提坏账，合并报表从集团视角予以全额抵销",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch27_08": {
+      "id": "acc_ch27_08",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第四节 特殊交易的合并处理",
+      "title": "购买少数股权 & 不丧失控制权处置部分股权（权益性交易）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "question_count": 1,
+      "question_types": [
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_04",
+          "type": "contrast",
+          "why": "与跨越控制权红线（进损益、重估股权、结转商誉）形成最核心的对称对比",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_02",
+          "type": "prereq",
+          "why": "需先准确掌握购买日持续计算可辨认净资产与原商誉基数",
           "target_status": "active"
         }
       ],
@@ -1355,22 +1996,6 @@
       "bucket": "kb/buckets/accounting_ch09.json",
       "unlocks": []
     },
-    "acc_ch14_03": {
-      "id": "acc_ch14_03",
-      "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch14",
-      "section": "第三节 金融资产后续计量",
-      "title": "其他权益工具投资与交易性金融资产处置结转规则",
-      "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json",
-      "unlocks": [
-        {
-          "from": "acc_ch07_07",
-          "why": "原股权为其他权益工具投资或交易性金融资产，其处置结转去向截然不同"
-        }
-      ]
-    },
     "acc_ch18_01": {
       "id": "acc_ch18_01",
       "status": "planned",
@@ -1406,29 +2031,33 @@
         {
           "from": "acc_ch07_02",
           "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性"
+        },
+        {
+          "from": "acc_ch27_02",
+          "why": "明确购买日与非同控属性是合并商誉计算的前提"
         }
       ]
     },
-    "acc_ch27_04": {
-      "id": "acc_ch27_04",
+    "aud_ch16_01": {
+      "id": "aud_ch16_01",
       "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch27",
-      "section": "第四节 特殊交易的合并处理",
-      "title": "多次交易分步实现非同控合并与丧失控制权的合并报表处理",
+      "subject": "audit",
+      "chapter": "ch16",
+      "section": "第一节 集团审计概述",
+      "title": "重要组成部分识别与合并报表审计风险应对",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json",
+      "bucket": "kb/buckets/audit_ch16.json",
       "unlocks": []
     },
-    "acc_ch27_05": {
-      "id": "acc_ch27_05",
+    "law_ch06_03": {
+      "id": "law_ch06_03",
       "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch27",
-      "section": "第五节 合并抵销分录",
-      "title": "顺逆流交易在合并财务报表中的二次抵销调整",
+      "subject": "law",
+      "chapter": "ch06",
+      "section": "第三节 股东会与董事会决议",
+      "title": "新《公司法》股东会特别决议2/3表决比例与控制权认定",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json",
+      "bucket": "kb/buckets/law_ch06.json",
       "unlocks": []
     },
     "tax_ch03_01": {
@@ -1468,28 +2097,6 @@
           "why": "进口增值税计算以海关审定的关税计税价格（CIF）为起点"
         }
       ]
-    },
-    "aud_ch16_01": {
-      "id": "aud_ch16_01",
-      "status": "planned",
-      "subject": "audit",
-      "chapter": "ch16",
-      "section": "第一节 集团审计概述",
-      "title": "重要组成部分识别与合并报表审计风险应对",
-      "stars": 3,
-      "bucket": "kb/buckets/audit_ch16.json",
-      "unlocks": []
-    },
-    "law_ch06_03": {
-      "id": "law_ch06_03",
-      "status": "planned",
-      "subject": "law",
-      "chapter": "ch06",
-      "section": "第三节 股东会与董事会决议",
-      "title": "新《公司法》股东会特别决议2/3表决比例与控制权认定",
-      "stars": 3,
-      "bucket": "kb/buckets/law_ch06.json",
-      "unlocks": []
     }
   },
   "buckets": {
@@ -1499,6 +2106,20 @@
       "chapter_title": "第07章 长期股权投资与合营安排",
       "node_count": 9,
       "question_count": 10
+    },
+    "kb/buckets/accounting_ch14.json": {
+      "subject": "accounting",
+      "chapter": "ch14",
+      "chapter_title": "第14章 金融资产与金融负债计量",
+      "node_count": 8,
+      "question_count": 8
+    },
+    "kb/buckets/accounting_ch27.json": {
+      "subject": "accounting",
+      "chapter": "ch27",
+      "chapter_title": "第27章 合并财务报表",
+      "node_count": 8,
+      "question_count": 8
     },
     "kb/buckets/tax_ch02.json": {
       "subject": "tax",

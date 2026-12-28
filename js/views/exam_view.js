@@ -414,8 +414,8 @@ export async function renderExamView(root, ctx) {
             <strong>🖥️ CPA 三合一机考仿真引擎</strong>
             <select id="examScopeSelect" class="calc-input" style="font-size:12.5px;">
               <option value="all" ${filterScope === "all" ? "selected" : ""}>全部已建题库 (${allQuestions.length}题)</option>
-              <option value="subj:accounting" ${filterScope === "subj:accounting" ? "selected" : ""}>《会计》第07章专项</option>
-              <option value="subj:tax" ${filterScope === "subj:tax" ? "selected" : ""}>《税法》第02章专项</option>
+              <option value="subj:accounting" ${filterScope === "subj:accounting" ? "selected" : ""}>《会计》已建章节专项</option>
+              <option value="subj:tax" ${filterScope === "subj:tax" ? "selected" : ""}>《税法》已建章节专项</option>
               ${ctx.examFilterNodeId ? `<option value="node:${ctx.examFilterNodeId}" ${filterScope === `node:${ctx.examFilterNodeId}` ? "selected" : ""}>当前考点专项 (${ctx.examFilterNodeId})</option>` : ""}
             </select>
           </div>
