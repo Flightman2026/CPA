@@ -6,7 +6,7 @@
  */
 
 const BRIDGE_HOST = "127.0.0.1";
-const BRIDGE_PORT = 8788;
+const BRIDGE_PORT = 18788;
 const BRIDGE_BASE = ["http", "://", BRIDGE_HOST, ":", BRIDGE_PORT].join("");
 const CACHE_KEY = "cpa_ai_explain_cache_v1";
 

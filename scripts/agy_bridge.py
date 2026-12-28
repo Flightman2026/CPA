@@ -202,10 +202,14 @@ def make_handler(cli_path: Optional[str], cli_name: str, model: Optional[str], t
     return AgyBridgeHandler
 
 
+class ReusableThreadingHTTPServer(ThreadingHTTPServer):
+    allow_reuse_address = True
+
+
 def main():
     parser = argparse.ArgumentParser(description="CPA Knowledge Forest - Antigravity CLI (agy) Local Bridge")
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1)")
-    parser.add_argument("--port", type=int, default=8788, help="Bind port (default: 8788)")
+    parser.add_argument("--port", type=int, default=18788, help="Bind port (default: 18788)")
     parser.add_argument("--cli", default=os.environ.get("CPA_AI_CMD", ""), help="Path or command name for agy")
     parser.add_argument("--model", default=os.environ.get("CPA_AI_MODEL", ""), help="Optional agy --model value")
     parser.add_argument("--timeout", type=int, default=120, help="CLI timeout in seconds (default: 120)")
@@ -227,7 +231,12 @@ def main():
     print("  按 Ctrl + C 停止服务")
     print("=" * 62, flush=True)
 
-    server = ThreadingHTTPServer((args.host, args.port), make_handler(cli_path, cli_name, args.model or None, args.timeout))
+    try:
+        server = ReusableThreadingHTTPServer((args.host, args.port), make_handler(cli_path, cli_name, args.model or None, args.timeout))
+    except OSError as exc:
+        print(f"\n❌ 端口 {args.port} 已被占用（{exc}）。")
+        print(f"   可运行 `lsof -i :{args.port}` 查看占用进程，或换端口 `--port 18789`。")
+        raise SystemExit(1)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
