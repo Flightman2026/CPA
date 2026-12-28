@@ -1,6 +1,6 @@
 import { getIndexSync, loadAllActiveBuckets, getNodeMeta } from "../kb_loader.js";
 import { recordAttempt, upsertWrongQuestion, getMastery, setMastery, getState } from "../store.js";
-import { mountAiExplainer } from "../components/ai_explainer.js";
+import { mountAiExplainer, hasSavedAiExplanation } from "../components/ai_explainer.js";
 
 const QTYPE_LABELS = {
   single_choice: "单选题",
@@ -568,9 +568,9 @@ export async function renderExamView(root, ctx) {
               <div style="font-weight:700;margin-bottom:4px;">${gr.correct ? "✅" : "❌"} ${gr.detail}</div>
               <div style="font-size:13px;color:var(--text-primary);"><strong>名师解析：</strong>${q.explanation}</div>
             </div>
-            <div id="examAiExplainMount"></div>
             ${!gr.correct ? renderPrereqDiagnosis(q.nodeId) : ""}
           ` : ""}
+          ${(isGraded && gr) || hasSavedAiExplanation(q) ? `<div id="examAiExplainMount"></div>` : ""}
 
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:12px;border-top:1px solid var(--border-subtle);">
             <button class="btn" id="btnPrevQ" ${curIdx === 0 ? "disabled" : ""}>← 上一题</button>
@@ -721,8 +721,8 @@ export async function renderExamView(root, ctx) {
       btn.addEventListener("click", () => ctx.openDrawer(btn.dataset.diagDrawer));
     });
 
-    // 挂载 Antigravity AI 深度解析组件
-    if (isGraded && gr) {
+    // 挂载 Antigravity AI 深度解析组件（判分后或已有历史保存解析时常驻显示）
+    if ((isGraded && gr) || hasSavedAiExplanation(q)) {
       mountAiExplainer(root.querySelector("#examAiExplainMount"), {
         q,
         nodeTitle: q.nodeTitle,
@@ -730,6 +730,7 @@ export async function renderExamView(root, ctx) {
         chapter: q.chapter,
         userAnswer: ans,
         gradeResult: gr,
+        preGraded: !(isGraded && gr),
       });
     }
   }

@@ -1,33 +1,40 @@
 /**
  * Antigravity CLI (agy) AI 深度解析与追问组件
- * - 网站保持 100% 纯静态：仅在用户主动点击按钮时请求本机回环桥接端口 8788
- * - 自动缓存解析结果到 localStorage，同题秒开
+ * - 双重持久化：浏览器 localStorage（随 store.js 备份导出）+ 自动回写本地 kb/buckets/*.json（推送后全端永久留存）
+ * - 下次打开同一考点/题目时，已保存的 AI 解析直接常驻显示，无需重新做题才看得到
  * - 未启动本机桥接或在手机/离线访问时，优雅降级为「一键复制完整提问词」
  */
+
+import { getAiExplanation, saveAiExplanation, deleteAiExplanation } from "../store.js";
 
 const BRIDGE_HOST = "127.0.0.1";
 const BRIDGE_PORT = 18788;
 const BRIDGE_BASE = ["http", "://", BRIDGE_HOST, ":", BRIDGE_PORT].join("");
-const CACHE_KEY = "cpa_ai_explain_cache_v1";
 
-function loadCache() {
-  try {
-    return JSON.parse(localStorage.getItem(CACHE_KEY) || "{}");
-  } catch {
-    return {};
+export function getSavedAiExplanation(q) {
+  if (!q) return null;
+  const local = getAiExplanation(q.id);
+  if (local && local.answer) {
+    return {
+      answer: local.answer,
+      meta: local.meta || "",
+      syncedToKb: Boolean(local.syncedToKb || q.ai_explanation === local.answer),
+      source: local.syncedToKb ? "local+kb" : "local",
+    };
   }
+  if (q.ai_explanation) {
+    return {
+      answer: q.ai_explanation,
+      meta: q.ai_explanation_meta || "已固化至题库",
+      syncedToKb: true,
+      source: "kb",
+    };
+  }
+  return null;
 }
 
-function saveCache(map) {
-  try {
-    const keys = Object.keys(map);
-    if (keys.length > 200) {
-      keys.slice(0, keys.length - 200).forEach((k) => delete map[k]);
-    }
-    localStorage.setItem(CACHE_KEY, JSON.stringify(map));
-  } catch {
-    // ignore quota error
-  }
+export function hasSavedAiExplanation(q) {
+  return Boolean(getSavedAiExplanation(q));
 }
 
 function escapeHtml(str) {
@@ -175,24 +182,50 @@ export function buildExplainPrompt({ q, nodeTitle, subject, chapter, userAnswer,
   return parts.join("\n");
 }
 
-export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, userAnswer, gradeResult }) {
+export function mountAiExplainer(
+  container,
+  { q, nodeTitle, subject, chapter, userAnswer, gradeResult, preGraded = false }
+) {
   if (!container || !q) return;
 
-  const cache = loadCache();
+  const saved = getSavedAiExplanation(q);
   let state = {
     loading: false,
-    answer: cache[q.id]?.answer || "",
-    meta: cache[q.id]?.meta || "",
+    answer: saved?.answer || "",
+    meta: saved?.meta || "",
+    syncedToKb: Boolean(saved?.syncedToKb),
+    collapsed: false,
     error: "",
     offlineHint: false,
     copied: false,
     followUpText: "",
   };
 
+  async function syncToKbFile(answerText, metaText) {
+    try {
+      const r = await fetch(`${BRIDGE_BASE}/api/save-explanation`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question_id: q.id,
+          subject: subject || "",
+          chapter: chapter || "",
+          answer: answerText,
+          meta: metaText,
+        }),
+      });
+      const d = await r.json().catch(() => ({}));
+      return Boolean(r.ok && d.ok);
+    } catch {
+      return false;
+    }
+  }
+
   async function requestExplain(followUp = "") {
     state.loading = true;
     state.error = "";
     state.offlineHint = false;
+    state.collapsed = false;
     draw();
 
     const prompt = buildExplainPrompt({ q, nodeTitle, subject, chapter, userAnswer, gradeResult, followUp });
@@ -201,7 +234,13 @@ export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, us
       const resp = await fetch(`${BRIDGE_BASE}/api/explain`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ prompt, question_id: q.id, follow_up: followUp }),
+        body: JSON.stringify({
+          prompt,
+          question_id: q.id,
+          subject: subject || "",
+          chapter: chapter || "",
+          follow_up: followUp,
+        }),
       });
       const data = await resp.json().catch(() => ({}));
       if (!resp.ok || !data.ok) {
@@ -214,18 +253,27 @@ export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, us
       const sec = data.elapsed_ms ? `${(data.elapsed_ms / 1000).toFixed(1)}s` : "";
       const metaText = `${data.cli || "agy"}${data.model && data.model !== "default" ? ` (${data.model})` : ""}${sec ? ` · ${sec}` : ""}`;
 
+      let mergedAnswer = data.answer;
       if (followUp.trim() && state.answer) {
-        state.answer = `${state.answer}\n\n### 💬 追问：${followUp.trim()}\n${data.answer}`;
-      } else {
-        state.answer = data.answer;
+        mergedAnswer = `${state.answer}\n\n### 💬 追问：${followUp.trim()}\n${data.answer}`;
       }
+
+      state.answer = mergedAnswer;
       state.meta = metaText;
-      state.loading = false;
       state.followUpText = "";
 
-      const latest = loadCache();
-      latest[q.id] = { answer: state.answer, meta: state.meta, ts: Date.now() };
-      saveCache(latest);
+      // 若是追问拼接，把完整合并版再同步回本地题库 JSON
+      let synced = Boolean(data.saved_to_kb);
+      if (followUp.trim()) {
+        synced = await syncToKbFile(mergedAnswer, metaText);
+      }
+      state.syncedToKb = synced;
+      state.loading = false;
+
+      // 同步写入内存中的题目对象 + localStorage（双保险）
+      q.ai_explanation = mergedAnswer;
+      q.ai_explanation_meta = metaText;
+      saveAiExplanation(q.id, { answer: mergedAnswer, meta: metaText, syncedToKb: synced });
       draw();
     } catch {
       state.loading = false;
@@ -255,19 +303,32 @@ export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, us
   }
 
   function draw() {
+    const persistBadge = state.answer
+      ? state.syncedToKb
+        ? `<span class="ai-meta-badge" style="color:#059669;border-color:#10b981;">💾 已永久保留（浏览器+题库）</span>`
+        : `<span class="ai-meta-badge" style="color:#0284c7;border-color:#38bdf8;">💾 已保留在本机浏览器</span>`
+      : "";
+
     container.innerHTML = `
       <div class="ai-explain-box">
         <div class="ai-explain-toolbar">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            ${preGraded && state.answer
+              ? `<span style="font-size:12.5px;font-weight:700;color:var(--brand);">📝 上次保存的 AI 深度解析</span>`
+              : ""}
             <button class="btn btn-sm btn-ai" id="btnAiExplain" ${state.loading ? "disabled" : ""}>
-              ${state.loading ? "⏳ Antigravity 解析中..." : state.answer ? "🔄 重新生成 AI 深度解析" : "🤖 Antigravity AI 深度解析"}
+              ${state.loading ? "⏳ Antigravity 解析中..." : state.answer ? "🔄 重新生成 AI 解析" : "🤖 Antigravity AI 深度解析"}
             </button>
             <button class="btn btn-sm" id="btnCopyAiPrompt">
               ${state.copied ? "✓ 已复制提问词" : "📋 复制提问词"}
             </button>
+            ${persistBadge}
             ${state.meta ? `<span class="ai-meta-badge">⚡ ${escapeHtml(state.meta)}</span>` : ""}
           </div>
-          ${state.answer ? `<button class="btn btn-sm" id="btnClearAiCache" title="清除本题缓存">清空</button>` : ""}
+          <div style="display:flex;align-items:center;gap:6px;">
+            ${state.answer ? `<button class="btn btn-sm" id="btnToggleAiOutput">${state.collapsed ? "展开解析" : "收起"}</button>` : ""}
+            ${state.answer ? `<button class="btn btn-sm" id="btnClearAiCache" title="清除本题缓存">清空</button>` : ""}
+          </div>
         </div>
 
         <div class="ai-followup-row">
@@ -287,7 +348,7 @@ export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, us
         ${state.error ? `
           <div class="ai-error-box">⚠️ ${escapeHtml(state.error)}</div>` : ""}
 
-        ${state.answer ? `
+        ${state.answer && !state.collapsed ? `
           <div class="ai-explain-output">
             ${renderMarkdownLite(state.answer)}
           </div>` : ""}
@@ -302,12 +363,18 @@ export function mountAiExplainer(container, { q, nodeTitle, subject, chapter, us
       copyPrompt();
     });
 
+    container.querySelector("#btnToggleAiOutput")?.addEventListener("click", () => {
+      state.collapsed = !state.collapsed;
+      draw();
+    });
+
     container.querySelector("#btnClearAiCache")?.addEventListener("click", () => {
-      const latest = loadCache();
-      delete latest[q.id];
-      saveCache(latest);
+      deleteAiExplanation(q.id);
+      delete q.ai_explanation;
+      delete q.ai_explanation_meta;
       state.answer = "";
       state.meta = "";
+      state.syncedToKb = false;
       draw();
     });
 

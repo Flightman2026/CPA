@@ -1,5 +1,5 @@
 import { recordAttempt, upsertWrongQuestion, setMastery, getMastery } from "../store.js";
-import { mountAiExplainer } from "./ai_explainer.js";
+import { mountAiExplainer, hasSavedAiExplanation } from "./ai_explainer.js";
 
 const QTYPE_LABELS = {
   single_choice: "单选题",
@@ -334,8 +334,8 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
         <div style="margin-top:14px;padding:12px 14px;border-radius:8px;background:${gr.correct ? "var(--accent-green-bg)" : "var(--accent-red-bg)"};">
           <div style="font-weight:700;margin-bottom:4px;">${gr.correct ? "🎉 通关成功 · 本考点已自动标为【已掌握】！" : "❌ 未通过 · 已自动标为【薄弱】并写入 SM-2 错题本"} — ${gr.detail}</div>
           <div style="font-size:13px;color:var(--text-primary);"><strong>名师解析：</strong>${q.explanation}</div>
-        </div>
-        <div id="cpAiExplainMount"></div>` : ""}
+        </div>` : ""}
+      ${graded || hasSavedAiExplanation(q) ? `<div id="cpAiExplainMount"></div>` : ""}
     `;
 
     // 绑定事件
@@ -443,7 +443,7 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
       if (onNextUnmastered) onNextUnmastered();
     });
 
-    if (graded) {
+    if (graded || hasSavedAiExplanation(q)) {
       mountAiExplainer(container.querySelector("#cpAiExplainMount"), {
         q,
         nodeTitle: node.title,
@@ -451,6 +451,7 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
         chapter: node.chapter,
         userAnswer: ans,
         gradeResult: gr,
+        preGraded: !graded,
       });
     }
   }

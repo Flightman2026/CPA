@@ -16,13 +16,54 @@ import re
 import shutil
 import subprocess
 import tempfile
+import threading
 import time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Optional
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+BUCKETS_DIR = PROJECT_ROOT / "kb" / "buckets"
+KB_WRITE_LOCK = threading.Lock()
 ANSI_RE = re.compile(r"\x1B(?:[@-Z\\-_]|\[[0-?]*[ -/]*[@-~])")
+
+
+def save_explanation_to_bucket(subject: str, chapter: str, question_id: str, answer: str, meta: str) -> bool:
+    """Persist AI explanation into kb/buckets/<subject>_<chapter>.json atomically."""
+    if not question_id or not answer or not BUCKETS_DIR.is_dir():
+        return False
+
+    candidates = []
+    if subject and chapter:
+        p = BUCKETS_DIR / f"{subject}_{chapter}.json"
+        if p.is_file():
+            candidates.append(p)
+    if not candidates:
+        candidates = sorted(BUCKETS_DIR.glob("*.json"))
+
+    with KB_WRITE_LOCK:
+        for path in candidates:
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            found = False
+            for node in data.get("nodes", []):
+                for q in node.get("questions", []):
+                    if q.get("id") == question_id:
+                        q["ai_explanation"] = answer
+                        if meta:
+                            q["ai_explanation_meta"] = meta
+                        found = True
+                        break
+                if found:
+                    break
+            if found:
+                tmp = path.with_suffix(".json.tmp")
+                tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                os.replace(tmp, path)
+                return True
+    return False
 
 
 def find_cli(preferred: Optional[str] = None) -> tuple[Optional[str], str]:
@@ -146,8 +187,29 @@ def make_handler(cli_path: Optional[str], cli_name: str, model: Optional[str], t
             super().do_GET()
 
         def do_POST(self):
-            if self.path.split("?")[0] != "/api/explain":
+            route = self.path.split("?")[0]
+            if route not in ("/api/explain", "/api/save-explanation"):
                 self._send_json(404, {"ok": False, "error": "Not found"})
+                return
+
+            try:
+                length = int(self.headers.get("Content-Length", "0"))
+                if length <= 0 or length > 400_000:
+                    self._send_json(400, {"ok": False, "error": "请求体大小不合法"})
+                    return
+                body = json.loads(self.rfile.read(length).decode("utf-8"))
+            except Exception as exc:
+                self._send_json(400, {"ok": False, "error": f"JSON 解析失败：{exc}"})
+                return
+
+            if route == "/api/save-explanation":
+                qid = str(body.get("question_id", "")).strip()
+                subj = str(body.get("subject", "")).strip()
+                chap = str(body.get("chapter", "")).strip()
+                ans_text = str(body.get("answer", "")).strip()
+                meta_text = str(body.get("meta", "")).strip()
+                saved = save_explanation_to_bucket(subj, chap, qid, ans_text, meta_text)
+                self._send_json(200, {"ok": saved, "saved_to_kb": saved})
                 return
 
             if not cli_path:
@@ -160,18 +222,12 @@ def make_handler(cli_path: Optional[str], cli_name: str, model: Optional[str], t
                 )
                 return
 
-            try:
-                length = int(self.headers.get("Content-Length", "0"))
-                if length <= 0 or length > 200_000:
-                    self._send_json(400, {"ok": False, "error": "请求体大小不合法"})
-                    return
-                body = json.loads(self.rfile.read(length).decode("utf-8"))
-            except Exception as exc:
-                self._send_json(400, {"ok": False, "error": f"JSON 解析失败：{exc}"})
-                return
-
             prompt = str(body.get("prompt", "")).strip()
             req_model = str(body.get("model", "")).strip() or model
+            qid = str(body.get("question_id", "")).strip()
+            subj = str(body.get("subject", "")).strip()
+            chap = str(body.get("chapter", "")).strip()
+            follow_up = str(body.get("follow_up", "")).strip()
             if not prompt:
                 self._send_json(400, {"ok": False, "error": "缺少 prompt 参数"})
                 return
@@ -184,6 +240,11 @@ def make_handler(cli_path: Optional[str], cli_name: str, model: Optional[str], t
                 self._send_json(500, {"ok": False, "error": err, "elapsed_ms": elapsed_ms, "cli": cli_name})
                 return
 
+            meta_text = f"{cli_name}{f' ({req_model})' if req_model else ''} · {elapsed_ms / 1000:.1f}s"
+            saved_to_kb = False
+            if qid and not follow_up:
+                saved_to_kb = save_explanation_to_bucket(subj, chap, qid, answer, meta_text)
+
             self._send_json(
                 200,
                 {
@@ -192,6 +253,7 @@ def make_handler(cli_path: Optional[str], cli_name: str, model: Optional[str], t
                     "elapsed_ms": elapsed_ms,
                     "cli": cli_name,
                     "model": req_model or "default",
+                    "saved_to_kb": saved_to_kb,
                 },
             )
 

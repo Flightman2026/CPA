@@ -14,6 +14,7 @@ function defaultState() {
     theme: "light",
     mastery: {},       // { [nodeId]: 'unlearned' | 'weak' | 'mastered' }
     wrongBook: {},     // { [questionId]: { qid, nodeId, subject, chapter, qtype, stem, errorTag, missedRubrics, sm2, wrongCount, updatedAt } }
+    aiExplanations: {}, // { [questionId]: { answer, meta, syncedToKb, updatedAt } }
     attempts: {
       choice: { total: 0, correct: 0 },
       fill: { total: 0, correct: 0 },
@@ -28,21 +29,42 @@ let state = loadState();
 const listeners = new Set();
 
 function loadState() {
+  let base = defaultState();
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return defaultState();
-    const parsed = JSON.parse(raw);
-    return {
-      ...defaultState(),
-      ...parsed,
-      attempts: {
-        ...defaultState().attempts,
-        ...(parsed.attempts || {}),
-      },
-    };
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      base = {
+        ...base,
+        ...parsed,
+        aiExplanations: { ...(parsed.aiExplanations || {}) },
+        attempts: {
+          ...base.attempts,
+          ...(parsed.attempts || {}),
+        },
+      };
+    }
+    // 兼容迁移旧版 cpa_ai_explain_cache_v1，确保之前生成的解析不丢失
+    const legacyRaw = localStorage.getItem("cpa_ai_explain_cache_v1");
+    if (legacyRaw) {
+      const legacy = JSON.parse(legacyRaw);
+      if (legacy && typeof legacy === "object") {
+        for (const [qid, item] of Object.entries(legacy)) {
+          if (item && item.answer && !base.aiExplanations[qid]) {
+            base.aiExplanations[qid] = {
+              answer: item.answer,
+              meta: item.meta || "",
+              syncedToKb: false,
+              updatedAt: item.ts ? new Date(item.ts).toISOString() : new Date().toISOString(),
+            };
+          }
+        }
+      }
+    }
   } catch {
-    return defaultState();
+    // ignore
   }
+  return base;
 }
 
 function saveState() {
@@ -153,6 +175,28 @@ export function getAllWrongList() {
   return Object.values(state.wrongBook).sort((a, b) =>
     (a.sm2?.next_review || "").localeCompare(b.sm2?.next_review || "")
   );
+}
+
+export function getAiExplanation(qid) {
+  return state.aiExplanations?.[qid] || null;
+}
+
+export function saveAiExplanation(qid, { answer, meta = "", syncedToKb = false }) {
+  if (!state.aiExplanations) state.aiExplanations = {};
+  state.aiExplanations[qid] = {
+    answer,
+    meta,
+    syncedToKb,
+    updatedAt: new Date().toISOString(),
+  };
+  saveState();
+}
+
+export function deleteAiExplanation(qid) {
+  if (state.aiExplanations && state.aiExplanations[qid]) {
+    delete state.aiExplanations[qid];
+    saveState();
+  }
 }
 
 export function exportBackupJSON() {
