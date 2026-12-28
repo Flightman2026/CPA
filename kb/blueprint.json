@@ -61,36 +61,36 @@
           "id": "ch08",
           "title": "第08章 负债",
           "bucket": "kb/buckets/accounting_ch08.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch09",
           "title": "第09章 职工薪酬",
           "bucket": "kb/buckets/accounting_ch09.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch10",
           "title": "第10章 股份支付",
           "bucket": "kb/buckets/accounting_ch10.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 6
         },
         {
           "id": "ch11",
           "title": "第11章 借款费用",
           "bucket": "kb/buckets/accounting_ch11.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch12",
           "title": "第12章 或有事项",
           "bucket": "kb/buckets/accounting_ch12.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch13",
@@ -666,15 +666,17 @@
       "section": "第二节 应交税费",
       "title": "应交增值税明细科目核算（进项/销项/转出/未交增值税）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch08.json"
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "status": "active"
     },
     "acc_ch09_02": {
       "subject": "accounting",
       "chapter": "ch09",
       "section": "第二节 短期薪酬",
-      "title": "非货币性福利（自产产品发职工）会计处理",
+      "title": "非货币性福利（自产产品发职工 vs 外购商品 vs 免费提供房屋）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch09.json"
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "status": "active"
     },
     "acc_ch14_01": {
       "subject": "accounting",
@@ -1379,6 +1381,222 @@
       "title": "含少数股东权益的商誉减值测试（合并报表还原完整商誉法）",
       "stars": 3,
       "bucket": "kb/buckets/accounting_ch06.json",
+      "status": "active"
+    },
+    "acc_ch08_01": {
+      "subject": "accounting",
+      "chapter": "ch08",
+      "section": "第一节 流动负债与应付债券",
+      "title": "应付债券摊余成本计量与发行交易费用处理",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "status": "active"
+    },
+    "acc_ch08_03": {
+      "subject": "accounting",
+      "chapter": "ch08",
+      "section": "第二节 应交税费",
+      "title": "差额征税、进项税额加计抵减与留抵退税的会计处理",
+      "stars": 2,
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "status": "active"
+    },
+    "acc_ch08_04": {
+      "subject": "accounting",
+      "chapter": "ch08",
+      "section": "第二节 应交税费",
+      "title": "其他税费会计归属（税金及附加 vs 资产成本 vs 资产处置损益）",
+      "stars": 2,
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "status": "active"
+    },
+    "acc_ch08_05": {
+      "subject": "accounting",
+      "chapter": "ch08",
+      "section": "第三节 非流动负债",
+      "title": "可转换公司债券（负债与权益分拆、交易费用分摊及转股）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "status": "active"
+    },
+    "acc_ch09_01": {
+      "subject": "accounting",
+      "chapter": "ch09",
+      "section": "第一节 短期薪酬",
+      "title": "职工薪酬范围与带薪缺勤（累积 vs 非累积）会计处理",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "status": "active"
+    },
+    "acc_ch09_03": {
+      "subject": "accounting",
+      "chapter": "ch09",
+      "section": "第三节 离职后福利",
+      "title": "设定提存计划 vs 设定受益计划（OCI 永不转损益！）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "status": "active"
+    },
+    "acc_ch09_04": {
+      "subject": "accounting",
+      "chapter": "ch09",
+      "section": "第四节 辞退福利",
+      "title": "辞退福利确认时点（孰早原则）与一律计入管理费用",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "status": "active"
+    },
+    "acc_ch09_05": {
+      "subject": "accounting",
+      "chapter": "ch09",
+      "section": "第五节 短期利润分享计划与其他长期福利",
+      "title": "短期利润分享计划确认三条件与长期职工福利折现",
+      "stars": 2,
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "status": "active"
+    },
+    "acc_ch10_01": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第一节 股份支付概述与确认计量",
+      "title": "权益结算 vs 现金结算股份支付核心计量差异",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch10_02": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第二节 可行权条件的种类与处理",
+      "title": "可行权条件：市场条件 vs 非市场业绩/服务期限条件",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch10_03": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第三节 条款和条件的修改",
+      "title": "股份支付条款修改（有利增费 vs 不利无视 + 取消加速行权）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch10_04": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第四节 限制性股票的会计处理",
+      "title": "限制性股票：回购义务负债确认与现金股利（可撤销 vs 不可撤销）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch10_05": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第五节 集团股份支付的处理",
+      "title": "集团内股份支付（母公司授予子公司高管：个表 vs 合表穿透）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch10_06": {
+      "subject": "accounting",
+      "chapter": "ch10",
+      "section": "第六节 股份支付的所得税处理",
+      "title": "股份支付递延所得税（预计行权税前扣除超额部分进资本公积！）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch10.json",
+      "status": "active"
+    },
+    "acc_ch11_01": {
+      "subject": "accounting",
+      "chapter": "ch11",
+      "section": "第一节 借款费用资本化期间的确定",
+      "title": "借款费用开始、暂停（非正常中断超3个月）与停止资本化判定",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch11.json",
+      "status": "active"
+    },
+    "acc_ch11_02": {
+      "subject": "accounting",
+      "chapter": "ch11",
+      "section": "第二节 借款费用资本化金额的计量",
+      "title": "专门借款利息资本化（总利息 - 闲置资金收益，不与支出挂钩！）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch11.json",
+      "status": "active"
+    },
+    "acc_ch11_03": {
+      "subject": "accounting",
+      "chapter": "ch11",
+      "section": "第二节 借款费用资本化金额的计量",
+      "title": "一般借款利息资本化（累计支出超专门部分加权 × 加权资本化率）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch11.json",
+      "status": "active"
+    },
+    "acc_ch11_04": {
+      "subject": "accounting",
+      "chapter": "ch11",
+      "section": "第二节 借款费用资本化金额的计量",
+      "title": "外币借款汇兑差额资本化（专门可资本化 vs 一般全费用化）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch11.json",
+      "status": "active"
+    },
+    "acc_ch11_05": {
+      "subject": "accounting",
+      "chapter": "ch11",
+      "section": "第二节 借款费用资本化金额的计量",
+      "title": "专门借款与一般借款混合占用综合计算模板",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch11.json",
+      "status": "active"
+    },
+    "acc_ch12_01": {
+      "subject": "accounting",
+      "chapter": "ch12",
+      "section": "第一节 或有事项的确认和计量",
+      "title": "预计负债确认三条件与最佳估计数（中位数 vs 最可能 vs 期望值）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch12.json",
+      "status": "active"
+    },
+    "acc_ch12_02": {
+      "subject": "accounting",
+      "chapter": "ch12",
+      "section": "第一节 或有事项的确认和计量",
+      "title": "预期可获得第三方补偿（基本确定 >95% + 单独确认 + 账面封顶）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch12.json",
+      "status": "active"
+    },
+    "acc_ch12_03": {
+      "subject": "accounting",
+      "chapter": "ch12",
+      "section": "第二节 或有事项会计的具体应用",
+      "title": "亏损合同（有标的资产先减值再提负债 + CAS 解释 15 号全成本口径）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch12.json",
+      "status": "active"
+    },
+    "acc_ch12_04": {
+      "subject": "accounting",
+      "chapter": "ch12",
+      "section": "第二节 或有事项会计的具体应用",
+      "title": "重组义务预计负债确认（直接支出 vs 排除留用/营销/搬迁）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch12.json",
+      "status": "active"
+    },
+    "acc_ch12_05": {
+      "subject": "accounting",
+      "chapter": "ch12",
+      "section": "第二节 或有事项会计的具体应用",
+      "title": "保证类质量保证最新变化（CAS 解释 18 号：改计入主营业务成本！）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch12.json",
       "status": "active"
     }
   }
