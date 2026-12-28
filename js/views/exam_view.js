@@ -1,5 +1,5 @@
-import { getIndexSync, loadAllActiveBuckets, loadNodeById, getNodeMeta } from "../kb_loader.js";
-import { recordAttempt, upsertWrongQuestion, getMastery, getState } from "../store.js";
+import { getIndexSync, loadAllActiveBuckets, getNodeMeta } from "../kb_loader.js";
+import { recordAttempt, upsertWrongQuestion, getMastery, setMastery, getState } from "../store.js";
 
 const QTYPE_LABELS = {
   single_choice: "单选题",
@@ -38,8 +38,28 @@ export async function renderExamView(root, ctx) {
     }
   }
 
-  let filterScope = ctx.examFilterNodeId ? `node:${ctx.examFilterNodeId}` : "all";
+  // 构建章节下拉选项列表
+  const activeChapters = [];
+  for (const subj of index.subjects) {
+    for (const ch of subj.chapters) {
+      if (ch.status === "active") {
+        activeChapters.push({
+          key: `chapter:${subj.id}:${ch.id}`,
+          subjectName: subj.name,
+          subjectId: subj.id,
+          chapterId: ch.id,
+          title: ch.title,
+        });
+      }
+    }
+  }
+
+  let filterScope = ctx.examFilterNodeId ? `node:${ctx.examFilterNodeId}` : "unmastered";
   let currentList = getFilteredQuestions(filterScope);
+  if (!currentList.length && filterScope === "unmastered") {
+    filterScope = "all";
+    currentList = getFilteredQuestions("all");
+  }
   let curIdx = 0;
   let submitted = false;
   let secondsLeft = 30 * 60;
@@ -51,13 +71,27 @@ export async function renderExamView(root, ctx) {
 
   function getFilteredQuestions(scope) {
     if (scope === "all") return allQuestions;
+    if (scope === "unmastered") {
+      return allQuestions.filter((q) => getMastery(q.nodeId) !== "mastered");
+    }
+    if (scope === "weak") {
+      return allQuestions.filter((q) => getMastery(q.nodeId) === "weak");
+    }
     if (scope.startsWith("node:")) {
       const nid = scope.slice(5);
       return allQuestions.filter((q) => q.nodeId === nid);
     }
+    if (scope.startsWith("subj_unmastered:")) {
+      const sid = scope.slice(16);
+      return allQuestions.filter((q) => q.subject === sid && getMastery(q.nodeId) !== "mastered");
+    }
     if (scope.startsWith("subj:")) {
       const sid = scope.slice(5);
       return allQuestions.filter((q) => q.subject === sid);
+    }
+    if (scope.startsWith("chapter:")) {
+      const [, sid, cid] = scope.split(":");
+      return allQuestions.filter((q) => q.subject === sid && q.chapter === cid);
     }
     return allQuestions;
   }
@@ -102,13 +136,15 @@ export async function renderExamView(root, ctx) {
     if (q.type === "single_choice") {
       const ok = ans === q.answer;
       recordAttempt("choice", ok);
-      if (!ok) {
+      if (ok) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: "准则/法条记混",
         });
       }
-      return { correct: ok, score: ok ? 2 : 0, maxScore: 2, detail: ok ? "回答正确 (+2分)" : `回答错误，标准答案为 ${q.answer}` };
+      return { correct: ok, score: ok ? 2 : 0, maxScore: 2, detail: ok ? "回答正确 (+2分 · 已自动标为【已掌握】)" : `回答错误，标准答案为 ${q.answer}` };
     }
 
     if (q.type === "multi_choice") {
@@ -116,7 +152,9 @@ export async function renderExamView(root, ctx) {
       const cSet = [...new Set(q.answer)].sort().join(",");
       const ok = uSet === cSet;
       recordAttempt("choice", ok);
-      if (!ok) {
+      if (ok) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: "审题漏条件",
@@ -126,7 +164,7 @@ export async function renderExamView(root, ctx) {
         correct: ok,
         score: ok ? 2 : 0,
         maxScore: 2,
-        detail: ok ? "全对得分 (+2分)" : `CPA多选严苛判分：少选/错选均0分（标准答案：${q.answer.join("、")}）`,
+        detail: ok ? "全对得分 (+2分 · 已自动标为【已掌握】)" : `CPA多选严苛判分：少选/错选均0分（标准答案：${q.answer.join("、")}）`,
       };
     }
 
@@ -143,7 +181,9 @@ export async function renderExamView(root, ctx) {
         .sort();
       const ok = balanced && normUser.length === normStd.length && normUser.every((v, i) => v === normStd[i]);
       recordAttempt("fill", ok);
-      if (!ok) {
+      if (ok) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: balanced ? "准则/法条记混" : "计算失误",
@@ -153,7 +193,7 @@ export async function renderExamView(root, ctx) {
         correct: ok,
         score: ok ? 4 : 0,
         maxScore: 4,
-        detail: ok ? "借贷平衡且科目金额完全准确 (+4分)" : balanced ? "借贷平衡，但科目或金额与标准分录不一致" : `借贷不平衡（借=${dr}，贷=${cr}）`,
+        detail: ok ? "借贷平衡且科目金额完全准确 (+4分 · 已自动标为【已掌握】)" : balanced ? "借贷平衡，但科目或金额与标准分录不一致" : `借贷不平衡（借=${dr}，贷=${cr}）`,
       };
     }
 
@@ -168,7 +208,9 @@ export async function renderExamView(root, ctx) {
       });
       const allOk = hit === q.steps.length;
       recordAttempt("fill", allOk);
-      if (!allOk) {
+      if (allOk) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: "计算失误",
@@ -179,7 +221,7 @@ export async function renderExamView(root, ctx) {
         score: hit,
         maxScore: q.steps.length,
         perStep,
-        detail: `逐空判分：命中 ${hit} / ${q.steps.length} 空`,
+        detail: `逐空判分：命中 ${hit} / ${q.steps.length} 空${allOk ? "（已自动标为【已掌握】）" : ""}`,
       };
     }
 
@@ -194,7 +236,9 @@ export async function renderExamView(root, ctx) {
       });
       const allOk = hit === q.slots.length;
       recordAttempt("fill", allOk);
-      if (!allOk) {
+      if (allOk) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: "税率/公式记错",
@@ -205,7 +249,7 @@ export async function renderExamView(root, ctx) {
         score: hit,
         maxScore: q.slots.length,
         perSlot,
-        detail: `法条/税率槽位命中 ${hit} / ${q.slots.length} 空`,
+        detail: `法条/税率槽位命中 ${hit} / ${q.slots.length} 空${allOk ? "（已自动标为【已掌握】）" : ""}`,
       };
     }
 
@@ -219,7 +263,9 @@ export async function renderExamView(root, ctx) {
       }
       const full = missedRubrics.length === 0;
       recordAttempt("subjective", full, score, q.total_score);
-      if (!full) {
+      if (full) {
+        setMastery(q.nodeId, "mastered");
+      } else {
         upsertWrongQuestion({
           qid: q.id, nodeId: q.nodeId, subject: q.subject, chapter: q.chapter,
           qtype: q.type, stem: q.stem, errorTag: "准则/法条记混", missedRubrics,
@@ -230,7 +276,7 @@ export async function renderExamView(root, ctx) {
         score,
         maxScore: q.total_score,
         missedRubrics,
-        detail: `Rubric 自检得分：${score} / ${q.total_score} 分${missedRubrics.length ? `（${missedRubrics.length} 条未命中采分点已自动记入错题本）` : "（全中！）"}`,
+        detail: `Rubric 自检得分：${score} / ${q.total_score} 分${missedRubrics.length ? `（${missedRubrics.length} 条未命中采分点已自动记入错题本）` : "（全中 · 已自动标为【已掌握】！）"}`,
       };
     }
     return { correct: false, score: 0, maxScore: 1, detail: "" };
@@ -267,15 +313,66 @@ export async function renderExamView(root, ctx) {
     `;
   }
 
+  function renderScopeOptions() {
+    const unmCnt = allQuestions.filter((q) => getMastery(q.nodeId) !== "mastered").length;
+    const weakCnt = allQuestions.filter((q) => getMastery(q.nodeId) === "weak").length;
+    const accCnt = allQuestions.filter((q) => q.subject === "accounting").length;
+    const accUnmCnt = allQuestions.filter((q) => q.subject === "accounting" && getMastery(q.nodeId) !== "mastered").length;
+    const taxCnt = allQuestions.filter((q) => q.subject === "tax").length;
+
+    const chapOpts = activeChapters
+      .map((c) => {
+        const qs = allQuestions.filter((q) => q.subject === c.subjectId && q.chapter === c.chapterId);
+        const rem = qs.filter((q) => getMastery(q.nodeId) !== "mastered").length;
+        return `<option value="${c.key}" ${filterScope === c.key ? "selected" : ""}>[${c.subjectName}] ${c.title} (${qs.length}题 · 未过${rem})</option>`;
+      })
+      .join("");
+
+    return `
+      <option value="unmastered" ${filterScope === "unmastered" ? "selected" : ""}>🎯 仅刷未掌握（盲点摸底 · ${unmCnt}题）</option>
+      <option value="weak" ${filterScope === "weak" ? "selected" : ""}>🔴 仅刷薄弱考点 (${weakCnt}题)</option>
+      <option value="all" ${filterScope === "all" ? "selected" : ""}>全部已建题库 (${allQuestions.length}题)</option>
+      <option value="subj_unmastered:accounting" ${filterScope === "subj_unmastered:accounting" ? "selected" : ""}>《会计》仅未掌握 (${accUnmCnt}题)</option>
+      <option value="subj:accounting" ${filterScope === "subj:accounting" ? "selected" : ""}>《会计》全部 (${accCnt}题)</option>
+      <option value="subj:tax" ${filterScope === "subj:tax" ? "selected" : ""}>《税法》已建章节 (${taxCnt}题)</option>
+      ${ctx.examFilterNodeId ? `<option value="node:${ctx.examFilterNodeId}" ${filterScope === `node:${ctx.examFilterNodeId}` ? "selected" : ""}>当前考点专项 (${ctx.examFilterNodeId})</option>` : ""}
+      <optgroup label="📂 按章节摸底（先考后学，考过自动翻篇）">
+        ${chapOpts}
+      </optgroup>
+    `;
+  }
+
   function render() {
     if (!currentList.length) {
-      root.innerHTML = `<div class="page-wrap"><div class="card">当前筛选范围暂无题目。</div></div>`;
+      root.innerHTML = `
+        <div class="page-wrap">
+          <div class="exam-toolbar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong>🖥️ CPA 三合一机考仿真引擎</strong>
+              <select id="examScopeSelect" class="calc-input" style="font-size:12.5px;">${renderScopeOptions()}</select>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;padding:32px;">
+            <div style="font-size:16px;font-weight:700;margin-bottom:8px;">🎉 当前筛选范围内暂无待攻克题目！</div>
+            <div style="font-size:13px;color:var(--text-muted);">你可以切换上方下拉框选择「全部已建题库」或任意章节进行巩固复测。</div>
+          </div>
+        </div>`;
+      root.querySelector("#examScopeSelect")?.addEventListener("change", (e) => {
+        filterScope = e.target.value;
+        currentList = getFilteredQuestions(filterScope);
+        curIdx = 0;
+        submitted = false;
+        Object.keys(gradeResults).forEach((k) => delete gradeResults[k]);
+        render();
+      });
       return;
     }
+
     const q = currentList[curIdx];
     initAnswerFor(q);
     const ans = userAnswers[q.id];
     const gr = gradeResults[q.id];
+    const isGraded = submitted || Boolean(gr);
 
     const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
     const s = String(secondsLeft % 60).padStart(2, "0");
@@ -290,16 +387,16 @@ export async function renderExamView(root, ctx) {
         .map((opt) => {
           const picked = isMulti ? ans.includes(opt.key) : ans === opt.key;
           let cls = picked ? "selected" : "";
-          if (submitted) {
+          if (isGraded) {
             if (ansSet.has(opt.key)) cls = "correct";
             else if (picked) cls = "wrong";
           }
           return `
             <div class="option-row ${cls}" data-opt="${opt.key}">
-              <input type="${isMulti ? "checkbox" : "radio"}" ${picked ? "checked" : ""} ${submitted ? "disabled" : ""} style="margin-top:3px;" />
+              <input type="${isMulti ? "checkbox" : "radio"}" ${picked ? "checked" : ""} ${isGraded ? "disabled" : ""} style="margin-top:3px;" />
               <div style="flex:1;">
                 <div><strong>${opt.key}.</strong> ${opt.text}</div>
-                ${submitted && opt.error_reason ? `<div style="font-size:12px;color:var(--accent-red);margin-top:4px;">❌ 干扰项错因：${opt.error_reason}</div>` : ""}
+                ${isGraded && opt.error_reason ? `<div style="font-size:12px;color:var(--accent-red);margin-top:4px;">❌ 干扰项错因：${opt.error_reason}</div>` : ""}
               </div>
             </div>
           `;
@@ -318,25 +415,25 @@ export async function renderExamView(root, ctx) {
             .map(
               (row, i) => `
             <div class="entry-editor-row">
-              <select data-ef-dir="${i}" ${submitted ? "disabled" : ""}>
+              <select data-ef-dir="${i}" ${isGraded ? "disabled" : ""}>
                 <option value="Dr" ${row.dir === "Dr" ? "selected" : ""}>借 (Dr)</option>
                 <option value="Cr" ${row.dir === "Cr" ? "selected" : ""}>贷 (Cr)</option>
               </select>
-              <select data-ef-acc="${i}" ${submitted ? "disabled" : ""}>
+              <select data-ef-acc="${i}" ${isGraded ? "disabled" : ""}>
                 ${q.account_pool.map((acc) => `<option value="${acc}" ${row.account === acc ? "selected" : ""}>${acc}</option>`).join("")}
               </select>
-              <input type="number" step="0.01" placeholder="金额" value="${row.amount}" data-ef-amt="${i}" ${submitted ? "disabled" : ""} />
-              <button class="btn btn-sm" data-ef-del="${i}" ${submitted ? "disabled" : ""}>✕</button>
+              <input type="number" step="0.01" placeholder="金额" value="${row.amount}" data-ef-amt="${i}" ${isGraded ? "disabled" : ""} />
+              <button class="btn btn-sm" data-ef-del="${i}" ${isGraded ? "disabled" : ""}>✕</button>
             </div>`
             )
             .join("")}
         </div>
-        ${!submitted ? `<button class="btn btn-sm" id="btnAddEntryRow">+ 添加分录行</button>` : ""}
+        ${!isGraded ? `<button class="btn btn-sm" id="btnAddEntryRow">+ 添加分录行</button>` : ""}
         <div class="balance-bar ${bal ? "ok" : "err"}">
           <span>借方合计：${dr.toFixed(2)} | 贷方合计：${cr.toFixed(2)}</span>
           <span>${bal ? "✅ 借贷平衡" : `⚠️ 差额 ${Math.abs(dr - cr).toFixed(2)}`}</span>
         </div>
-        ${submitted ? `
+        ${isGraded ? `
           <div style="margin-top:12px;padding:10px;background:var(--bg-elevated);border-radius:8px;">
             <strong>标准分录答案：</strong>
             ${q.answer_lines.map((l) => `<div style="font-family:var(--font-mono);font-size:12.5px;">${l.dir === "Dr" ? "借：" : "　贷："}${l.account}　${l.amount}</div>`).join("")}
@@ -352,9 +449,9 @@ export async function renderExamView(root, ctx) {
           return `
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
               <label style="flex:1;min-width:240px;font-weight:500;">${st.label}</label>
-              <input type="number" step="0.01" class="calc-input" style="width:140px;" data-sc-idx="${idx}" value="${ans[idx]}" placeholder="输入数值" ${submitted ? "disabled" : ""} />
+              <input type="number" step="0.01" class="calc-input" style="width:140px;" data-sc-idx="${idx}" value="${ans[idx]}" placeholder="输入数值" ${isGraded ? "disabled" : ""} />
               <span style="min-width:36px;color:var(--text-muted);">${st.unit || ""}</span>
-              ${submitted ? `<span class="tag ${ok ? "tag-mastered" : "tag-weak"}">${ok ? "✓ 正确" : `✗ 答案：${st.answer}`}</span>` : ""}
+              ${isGraded ? `<span class="tag ${ok ? "tag-mastered" : "tag-weak"}">${ok ? "✓ 正确" : `✗ 答案：${st.answer}`}</span>` : ""}
             </div>
           `;
         })
@@ -369,8 +466,8 @@ export async function renderExamView(root, ctx) {
           return `
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
               <label style="flex:1;min-width:240px;font-weight:500;">${sl.prompt}</label>
-              <input type="text" class="calc-input" style="width:150px;" data-sf-idx="${idx}" value="${ans[idx]}" placeholder="填写税率/期限" ${submitted ? "disabled" : ""} />
-              ${submitted ? `<span class="tag ${ok ? "tag-mastered" : "tag-weak"}">${ok ? "✓ 正确" : `✗ 答案：${sl.answer}`}</span>` : ""}
+              <input type="text" class="calc-input" style="width:150px;" data-sf-idx="${idx}" value="${ans[idx]}" placeholder="填写税率/期限" ${isGraded ? "disabled" : ""} />
+              ${isGraded ? `<span class="tag ${ok ? "tag-mastered" : "tag-weak"}">${ok ? "✓ 正确" : `✗ 答案：${sl.answer}`}</span>` : ""}
             </div>
           `;
         })
@@ -380,9 +477,9 @@ export async function renderExamView(root, ctx) {
     // 5. 综合/主观题 Rubric 自检
     if (q.type === "subjective") {
       const checkedSet = new Set(ans.checked || []);
-      const showRubric = ans.revealed || submitted;
+      const showRubric = ans.revealed || isGraded;
       bodyHtml = `
-        <textarea id="subjTextarea" rows="5" style="width:100%;padding:10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-elevated);" placeholder="在此输入你的分问解答要点（完成后点击下方展开解析与采分点自检）..." ${submitted ? "disabled" : ""}>${ans.text || ""}</textarea>
+        <textarea id="subjTextarea" rows="5" style="width:100%;padding:10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-elevated);" placeholder="在此输入你的分问解答要点（完成后点击下方展开解析与采分点自检）..." ${isGraded ? "disabled" : ""}>${ans.text || ""}</textarea>
         <div style="margin-top:10px;">
           ${!showRubric ? `<button class="btn btn-primary btn-sm" id="btnRevealRubric">📖 展开参考解析 & 采分点自检 (满分${q.total_score}分)</button>` : ""}
         </div>
@@ -395,7 +492,7 @@ export async function renderExamView(root, ctx) {
               .map(
                 (r) => `
               <label style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;cursor:pointer;">
-                <input type="checkbox" data-rubric-id="${r.id}" ${checkedSet.has(r.id) ? "checked" : ""} ${submitted ? "disabled" : ""} />
+                <input type="checkbox" data-rubric-id="${r.id}" ${checkedSet.has(r.id) ? "checked" : ""} ${isGraded ? "disabled" : ""} />
                 <span><strong>[${r.points}分]</strong> ${r.text}</span>
               </label>`
               )
@@ -412,17 +509,14 @@ export async function renderExamView(root, ctx) {
         <div class="exam-toolbar">
           <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
             <strong>🖥️ CPA 三合一机考仿真引擎</strong>
-            <select id="examScopeSelect" class="calc-input" style="font-size:12.5px;">
-              <option value="all" ${filterScope === "all" ? "selected" : ""}>全部已建题库 (${allQuestions.length}题)</option>
-              <option value="subj:accounting" ${filterScope === "subj:accounting" ? "selected" : ""}>《会计》已建章节专项</option>
-              <option value="subj:tax" ${filterScope === "subj:tax" ? "selected" : ""}>《税法》已建章节专项</option>
-              ${ctx.examFilterNodeId ? `<option value="node:${ctx.examFilterNodeId}" ${filterScope === `node:${ctx.examFilterNodeId}` ? "selected" : ""}>当前考点专项 (${ctx.examFilterNodeId})</option>` : ""}
+            <select id="examScopeSelect" class="calc-input" style="font-size:12.5px;max-width:340px;">
+              ${renderScopeOptions()}
             </select>
           </div>
           <div style="display:flex;align-items:center;gap:8px;">
             <span class="exam-timer" id="examTimer">⏱ ${m}:${s}</span>
             ${!submitted
-              ? `<button class="btn btn-primary" id="btnSubmitExam">📤 交卷判分 & 错题入库</button>`
+              ? `<button class="btn btn-primary" id="btnSubmitExam">📤 整卷交卷判分</button>`
               : `<button class="btn" id="btnResetExam">↺ 重新组卷</button>`}
           </div>
         </div>
@@ -430,7 +524,7 @@ export async function renderExamView(root, ctx) {
         ${submitted ? `
           <div class="card" style="border-left:4px solid var(--brand);">
             <div style="font-size:16px;font-weight:800;">📊 机考交卷成绩单：${totalGot.toFixed(1)} / ${totalMax.toFixed(1)} 分（得分率 ${totalMax ? ((totalGot / totalMax) * 100).toFixed(1) : 0}%）</div>
-            <div style="font-size:12.5px;color:var(--text-muted);margin-top:4px;">所有答错题目及未命中采分点均已自动写入「SM-2 错题本」，并自动把对应考点标记为「薄弱」。</div>
+            <div style="font-size:12.5px;color:var(--text-muted);margin-top:4px;">✅ 答对的考点已自动标为「已掌握」翻篇；❌ 答错题目及未命中采分点已自动写入「SM-2 错题本」并标为「薄弱」。</div>
           </div>` : ""}
 
         <div class="q-nav-grid">
@@ -438,11 +532,15 @@ export async function renderExamView(root, ctx) {
             .map((item, idx) => {
               const isCur = idx === curIdx;
               const isFlag = flaggedSet.has(item.id);
+              const g = gradeResults[item.id];
               const u = userAnswers[item.id];
               const hasAns =
                 (typeof u === "string" && u.length > 0) ||
                 (Array.isArray(u) && u.length > 0 && (typeof u[0] === "string" ? u.some(Boolean) : true));
-              return `<button class="q-nav-btn ${isCur ? "current" : hasAns ? "answered" : ""} ${isFlag ? "flagged" : ""}" data-qidx="${idx}">${idx + 1}</button>`;
+              let cls = isCur ? "current" : "";
+              if (!isCur && g) cls = g.correct ? "graded-ok" : "graded-err";
+              else if (!isCur && hasAns) cls = "answered";
+              return `<button class="q-nav-btn ${cls} ${isFlag ? "flagged" : ""}" data-qidx="${idx}">${idx + 1}</button>`;
             })
             .join("")}
         </div>
@@ -464,7 +562,7 @@ export async function renderExamView(root, ctx) {
 
           ${bodyHtml}
 
-          ${submitted && gr ? `
+          ${isGraded && gr ? `
             <div style="margin-top:16px;padding:12px 14px;border-radius:8px;background:${gr.correct ? "var(--accent-green-bg)" : "var(--accent-red-bg)"};">
               <div style="font-weight:700;margin-bottom:4px;">${gr.correct ? "✅" : "❌"} ${gr.detail}</div>
               <div style="font-size:13px;color:var(--text-primary);"><strong>名师解析：</strong>${q.explanation}</div>
@@ -472,9 +570,12 @@ export async function renderExamView(root, ctx) {
             ${!gr.correct ? renderPrereqDiagnosis(q.nodeId) : ""}
           ` : ""}
 
-          <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:12px;border-top:1px solid var(--border-subtle);">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:12px;border-top:1px solid var(--border-subtle);">
             <button class="btn" id="btnPrevQ" ${curIdx === 0 ? "disabled" : ""}>← 上一题</button>
-            <button class="btn btn-primary" id="btnNextQ" ${curIdx === currentList.length - 1 ? "disabled" : ""}>下一题 →</button>
+            <div style="display:flex;gap:8px;">
+              ${!isGraded ? `<button class="btn btn-primary" id="btnGradeCurrent" style="background:#059669;border-color:#059669;">✓ 本题即时判分</button>` : ""}
+              <button class="btn btn-primary" id="btnNextQ" ${curIdx === currentList.length - 1 ? "disabled" : ""}>下一题 →</button>
+            </div>
           </div>
         </div>
       </div>
@@ -507,10 +608,17 @@ export async function renderExamView(root, ctx) {
     root.querySelector("#btnPrevQ")?.addEventListener("click", () => { if (curIdx > 0) { curIdx--; render(); } });
     root.querySelector("#btnNextQ")?.addEventListener("click", () => { if (curIdx < currentList.length - 1) { curIdx++; render(); } });
 
+    root.querySelector("#btnGradeCurrent")?.addEventListener("click", () => {
+      gradeResults[q.id] = gradeQuestion(q);
+      render();
+    });
+
     root.querySelector("#btnSubmitExam")?.addEventListener("click", () => {
       submitted = true;
       for (const item of currentList) {
-        gradeResults[item.id] = gradeQuestion(item);
+        if (!gradeResults[item.id]) {
+          gradeResults[item.id] = gradeQuestion(item);
+        }
       }
       render();
     });
@@ -520,12 +628,13 @@ export async function renderExamView(root, ctx) {
       secondsLeft = 30 * 60;
       Object.keys(userAnswers).forEach((k) => delete userAnswers[k]);
       Object.keys(gradeResults).forEach((k) => delete gradeResults[k]);
+      currentList = getFilteredQuestions(filterScope);
       curIdx = 0;
       render();
     });
 
     // 选项点击
-    if (!submitted && (q.type === "single_choice" || q.type === "multi_choice")) {
+    if (!isGraded && (q.type === "single_choice" || q.type === "multi_choice")) {
       root.querySelectorAll(".option-row").forEach((row) => {
         row.addEventListener("click", () => {
           const key = row.dataset.opt;
@@ -543,7 +652,7 @@ export async function renderExamView(root, ctx) {
     }
 
     // 分录编辑
-    if (!submitted && q.type === "entry_fill") {
+    if (!isGraded && q.type === "entry_fill") {
       root.querySelectorAll("[data-ef-dir]").forEach((el) => {
         el.addEventListener("change", () => { userAnswers[q.id][Number(el.dataset.efDir)].dir = el.value; render(); });
       });

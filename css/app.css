@@ -170,8 +170,64 @@
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--bg-elevated);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   font-size: 13px;
+}
+
+.filter-pills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.filter-pill {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border-radius: 6px;
+  padding: 4px 2px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.12s;
+}
+
+.filter-pill:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.filter-pill.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.sidebar-progress-box {
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 10px;
+  font-size: 11.5px;
+}
+
+.checkpoint-card {
+  border-left: 4px solid #059669;
+}
+
+.q-nav-btn.graded-ok {
+  background: var(--accent-green-bg);
+  border-color: #10b981;
+  color: #065f46;
+}
+
+.q-nav-btn.graded-err {
+  background: var(--accent-red-bg);
+  border-color: #ef4444;
+  color: #991b1b;
 }
 
 .subject-group {
