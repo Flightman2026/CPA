@@ -1,0 +1,1511 @@
+{
+  "generated_at": "2026-12-28 16:27:26",
+  "version": "2026.1",
+  "stats": {
+    "active_buckets": 2,
+    "active_nodes": 17,
+    "planned_nodes": 14,
+    "total_questions": 19,
+    "unlocks_edges": 19
+  },
+  "subjects": [
+    {
+      "id": "accounting",
+      "name": "会计",
+      "short": "会",
+      "color": "#2563eb",
+      "active_node_count": 9,
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第01章 总论",
+          "bucket": "kb/buckets/accounting_ch01.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch02",
+          "title": "第02章 存货",
+          "bucket": "kb/buckets/accounting_ch02.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 固定资产",
+          "bucket": "kb/buckets/accounting_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 无形资产",
+          "bucket": "kb/buckets/accounting_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch05",
+          "title": "第05章 投资性房地产",
+          "bucket": "kb/buckets/accounting_ch05.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch06",
+          "title": "第06章 资产减值",
+          "bucket": "kb/buckets/accounting_ch06.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch07",
+          "title": "第07章 长期股权投资与合营安排",
+          "bucket": "kb/buckets/accounting_ch07.json",
+          "status": "active",
+          "node_ids": [
+            "acc_ch07_01",
+            "acc_ch07_02",
+            "acc_ch07_03",
+            "acc_ch07_04",
+            "acc_ch07_05",
+            "acc_ch07_06",
+            "acc_ch07_07",
+            "acc_ch07_08",
+            "acc_ch07_09"
+          ]
+        },
+        {
+          "id": "ch08",
+          "title": "第08章 负债",
+          "bucket": "kb/buckets/accounting_ch08.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch09",
+          "title": "第09章 职工薪酬",
+          "bucket": "kb/buckets/accounting_ch09.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch10",
+          "title": "第10章 股份支付",
+          "bucket": "kb/buckets/accounting_ch10.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch11",
+          "title": "第11章 借款费用",
+          "bucket": "kb/buckets/accounting_ch11.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch12",
+          "title": "第12章 或有事项",
+          "bucket": "kb/buckets/accounting_ch12.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch13",
+          "title": "第13章 金融工具",
+          "bucket": "kb/buckets/accounting_ch13.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch14",
+          "title": "第14章 金融资产与金融负债计量",
+          "bucket": "kb/buckets/accounting_ch14.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch15",
+          "title": "第15章 租赁",
+          "bucket": "kb/buckets/accounting_ch15.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch16",
+          "title": "第16章 持有待售的非流动资产、处置组和终止经营",
+          "bucket": "kb/buckets/accounting_ch16.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch17",
+          "title": "第17章 所有者权益",
+          "bucket": "kb/buckets/accounting_ch17.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch18",
+          "title": "第18章 收入、费用和利润",
+          "bucket": "kb/buckets/accounting_ch18.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch19",
+          "title": "第19章 所得税",
+          "bucket": "kb/buckets/accounting_ch19.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch20",
+          "title": "第20章 非货币性资产交换",
+          "bucket": "kb/buckets/accounting_ch20.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch21",
+          "title": "第21章 债务重组",
+          "bucket": "kb/buckets/accounting_ch21.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch22",
+          "title": "第22章 外币折算",
+          "bucket": "kb/buckets/accounting_ch22.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch23",
+          "title": "第23章 财务报告",
+          "bucket": "kb/buckets/accounting_ch23.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch24",
+          "title": "第24章 会计政策、会计估计及其变更和差错更正",
+          "bucket": "kb/buckets/accounting_ch24.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch25",
+          "title": "第25章 资产负债表日后事项",
+          "bucket": "kb/buckets/accounting_ch25.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch26",
+          "title": "第26章 企业合并",
+          "bucket": "kb/buckets/accounting_ch26.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch27",
+          "title": "第27章 合并财务报表",
+          "bucket": "kb/buckets/accounting_ch27.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch28",
+          "title": "第28章 每股收益",
+          "bucket": "kb/buckets/accounting_ch28.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch29",
+          "title": "第29章 公允价值计量",
+          "bucket": "kb/buckets/accounting_ch29.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch30",
+          "title": "第30章 政府及民间非营利组织会计",
+          "bucket": "kb/buckets/accounting_ch30.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "name": "审计",
+      "short": "审",
+      "color": "#0d9488",
+      "active_node_count": 0,
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第01章 审计概述",
+          "bucket": "kb/buckets/audit_ch01.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch02",
+          "title": "第02章 审计计划",
+          "bucket": "kb/buckets/audit_ch02.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 审计证据",
+          "bucket": "kb/buckets/audit_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 审计抽样方法",
+          "bucket": "kb/buckets/audit_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch07",
+          "title": "第07章 风险评估",
+          "bucket": "kb/buckets/audit_ch07.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch08",
+          "title": "第08章 风险应对",
+          "bucket": "kb/buckets/audit_ch08.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch09",
+          "title": "第09章 销售与收款循环的审计",
+          "bucket": "kb/buckets/audit_ch09.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch11",
+          "title": "第11章 生产与存货循环的审计",
+          "bucket": "kb/buckets/audit_ch11.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch16",
+          "title": "第16章 对集团财务报表审计的特殊考虑",
+          "bucket": "kb/buckets/audit_ch16.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch19",
+          "title": "第19章 审计报告",
+          "bucket": "kb/buckets/audit_ch19.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch23",
+          "title": "第23章 审计业务对独立性的要求",
+          "bucket": "kb/buckets/audit_ch23.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    },
+    {
+      "id": "fm",
+      "name": "财务成本管理",
+      "short": "财",
+      "color": "#7c3aed",
+      "active_node_count": 0,
+      "chapters": [
+        {
+          "id": "ch02",
+          "title": "第02章 财务报表分析和财务预测",
+          "bucket": "kb/buckets/fm_ch02.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 价值评估基础",
+          "bucket": "kb/buckets/fm_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 资本成本",
+          "bucket": "kb/buckets/fm_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch05",
+          "title": "第05章 投资项目资本预算",
+          "bucket": "kb/buckets/fm_ch05.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch06",
+          "title": "第06章 期权价值评估",
+          "bucket": "kb/buckets/fm_ch06.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch07",
+          "title": "第07章 企业价值评估",
+          "bucket": "kb/buckets/fm_ch07.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch08",
+          "title": "第08章 资本结构",
+          "bucket": "kb/buckets/fm_ch08.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch12",
+          "title": "第12章 产品成本计算",
+          "bucket": "kb/buckets/fm_ch12.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch15",
+          "title": "第15章 本量利分析",
+          "bucket": "kb/buckets/fm_ch15.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "name": "税法",
+      "short": "税",
+      "color": "#d97706",
+      "active_node_count": 8,
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第01章 税法总论",
+          "bucket": "kb/buckets/tax_ch01.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch02",
+          "title": "第02章 增值税法",
+          "bucket": "kb/buckets/tax_ch02.json",
+          "status": "active",
+          "node_ids": [
+            "tax_ch02_01",
+            "tax_ch02_02",
+            "tax_ch02_03",
+            "tax_ch02_04",
+            "tax_ch02_05",
+            "tax_ch02_06",
+            "tax_ch02_07",
+            "tax_ch02_08"
+          ]
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 消费税法",
+          "bucket": "kb/buckets/tax_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 企业所得税法",
+          "bucket": "kb/buckets/tax_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch05",
+          "title": "第05章 个人所得税法",
+          "bucket": "kb/buckets/tax_ch05.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch06",
+          "title": "第06章 城市维护建设税法和烟叶税法",
+          "bucket": "kb/buckets/tax_ch06.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch07",
+          "title": "第07章 关税法和船舶吨税法",
+          "bucket": "kb/buckets/tax_ch07.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch10",
+          "title": "第10章 房产税法、契税法和土地增值税法",
+          "bucket": "kb/buckets/tax_ch10.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch12",
+          "title": "第12章 国际税收税务管理实务",
+          "bucket": "kb/buckets/tax_ch12.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch13",
+          "title": "第13章 税收征收管理法",
+          "bucket": "kb/buckets/tax_ch13.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "name": "经济法",
+      "short": "经",
+      "color": "#dc2626",
+      "active_node_count": 0,
+      "chapters": [
+        {
+          "id": "ch02",
+          "title": "第02章 基本民事法律制度",
+          "bucket": "kb/buckets/law_ch02.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 物权法律制度",
+          "bucket": "kb/buckets/law_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 合同法律制度",
+          "bucket": "kb/buckets/law_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch05",
+          "title": "第05章 合伙企业法律制度",
+          "bucket": "kb/buckets/law_ch05.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch06",
+          "title": "第06章 公司法律制度（新公司法）",
+          "bucket": "kb/buckets/law_ch06.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch07",
+          "title": "第07章 证券法律制度",
+          "bucket": "kb/buckets/law_ch07.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch08",
+          "title": "第08章 企业破产法律制度",
+          "bucket": "kb/buckets/law_ch08.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch09",
+          "title": "第09章 票据与支付结算法律制度",
+          "bucket": "kb/buckets/law_ch09.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "name": "公司战略与风险管理",
+      "short": "战",
+      "color": "#059669",
+      "active_node_count": 0,
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第01章 战略与战略管理概述",
+          "bucket": "kb/buckets/strategy_ch01.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch02",
+          "title": "第02章 战略分析",
+          "bucket": "kb/buckets/strategy_ch02.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch03",
+          "title": "第03章 战略选择",
+          "bucket": "kb/buckets/strategy_ch03.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch04",
+          "title": "第04章 战略实施",
+          "bucket": "kb/buckets/strategy_ch04.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch05",
+          "title": "第05章 公司治理",
+          "bucket": "kb/buckets/strategy_ch05.json",
+          "status": "planned",
+          "node_ids": []
+        },
+        {
+          "id": "ch06",
+          "title": "第06章 风险与风险管理概述",
+          "bucket": "kb/buckets/strategy_ch06.json",
+          "status": "planned",
+          "node_ids": []
+        }
+      ]
+    }
+  ],
+  "nodes": {
+    "acc_ch07_01": {
+      "id": "acc_ch07_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第一节 基本概念与核算范围",
+      "title": "长期股权投资核算范围与方法选择",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_03",
+          "type": "contrast",
+          "why": "对比无重大影响的金融资产（FVOCI/FVTPL）与长投的会计处理边界",
+          "target_status": "planned"
+        },
+        {
+          "to": "law_ch06_03",
+          "type": "cross_subject",
+          "why": "新《公司法》下股东会/董事会表决机制直接影响控制与共同控制的实质判断",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch07_02",
+          "why": "先界定控制权归属，才能适用企业合并形成长投的初始计量规则"
+        },
+        {
+          "from": "acc_ch07_03",
+          "why": "先确认取得控制权，进入企业合并形成长投的计量分支"
+        },
+        {
+          "from": "acc_ch07_04",
+          "why": "仅共同控制（合营企业）与重大影响（联营企业）适用权益法"
+        },
+        {
+          "from": "acc_ch07_09",
+          "why": "共同经营与合营企业的区分直接决定是否进入长期股权投资核算范围"
+        }
+      ]
+    },
+    "acc_ch07_02": {
+      "id": "acc_ch07_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第二节 初始计量",
+      "title": "同一控制下企业合并形成长投的初始计量",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02_CAS20",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 2,
+      "question_types": [
+        "entry_fill",
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "prereq",
+          "why": "先界定控制权归属，才能适用企业合并形成长投的初始计量规则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_03",
+          "type": "contrast",
+          "why": "对比同控（账面价值+不确认损益）与非同控（公允价值+确认处置损益）的核心差异",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch26_01",
+          "type": "prereq",
+          "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch07_03": {
+      "id": "acc_ch07_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第二节 初始计量",
+      "title": "非同一控制下企业合并形成长投的初始计量",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02_CAS20",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "prereq",
+          "why": "先确认取得控制权，进入企业合并形成长投的计量分支",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_02",
+          "type": "contrast",
+          "why": "与同一控制下合并在计量属性、损益确认与商誉口径上形成镜像对照",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_02",
+          "type": "cross_subject",
+          "why": "2026《增值税法》明确以货物/不动产对外投资属于有偿应税交易，销项税额直接构成长投合并成本",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch07_08",
+          "why": "需先掌握非同控成本法的初始计量原则"
+        }
+      ]
+    },
+    "acc_ch07_04": {
+      "id": "acc_ch07_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第三节 后续计量",
+      "title": "权益法核算：初始投资成本调整与损益调整",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "prereq",
+          "why": "仅共同控制（合营企业）与重大影响（联营企业）适用权益法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_05",
+          "type": "combo",
+          "why": "考场综合题必将评估增值调整与顺逆流交易未实现损益抵销合并计算",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_02",
+          "type": "combo",
+          "why": "拟长期持有联营企业时，权益法损益调整产生的暂时性差异通常豁免确认递延所得税",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch07_05",
+          "why": "顺逆流抵销嵌套在权益法净利润调整公式之中"
+        },
+        {
+          "from": "acc_ch07_06",
+          "why": "需先掌握权益法基本账面价值追踪，再处理超额亏损与其他权益变动"
+        },
+        {
+          "from": "acc_ch07_07",
+          "why": "转换完成后需立即应用权益法的初始成本比较与后续计量规则"
+        },
+        {
+          "from": "acc_ch07_08",
+          "why": "减资转权益法必须完整运用权益法追溯逻辑"
+        }
+      ]
+    },
+    "acc_ch07_05": {
+      "id": "acc_ch07_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第三节 后续计量",
+      "title": "权益法下顺流交易与逆流交易未实现内部损益抵销",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "顺逆流抵销嵌套在权益法净利润调整公式之中",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_05",
+          "type": "combo",
+          "why": "若甲公司编制合并报表，需进一步区分顺流（调收入/成本）与逆流（调存货/长投）",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch07_06": {
+      "id": "acc_ch07_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第三节 后续计量",
+      "title": "权益法下其他综合收益、其他权益变动与超额亏损",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "需先掌握权益法基本账面价值追踪，再处理超额亏损与其他权益变动",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_02",
+          "type": "contrast",
+          "why": "长投减值准备一经计提不得转回，而权益法超额亏损冲减可在扭亏后恢复",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch07_07": {
+      "id": "acc_ch07_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第四节 核算方法转换",
+      "title": "公允价值计量转换为权益法（增资跨越重大影响）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02_CAS22",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_03",
+          "type": "prereq",
+          "why": "原股权为其他权益工具投资或交易性金融资产，其处置结转去向截然不同",
+          "target_status": "planned"
+        },
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "转换完成后需立即应用权益法的初始成本比较与后续计量规则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_08",
+          "type": "contrast",
+          "why": "对比增资转权益法（重估原股权）与权益法增资转非同控成本法（个别报表不重估原股权）",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_04",
+          "type": "combo",
+          "why": "常在综合题中继续增资形成多次交易非同控合并，衔接合并报表重估处理",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch07_08": {
+      "id": "acc_ch07_08",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第四节 核算方法转换",
+      "title": "增资形成非同控成本法 vs 减资丧失控制权（个别报表）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS02_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_03",
+          "type": "prereq",
+          "why": "需先掌握非同控成本法的初始计量原则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "减资转权益法必须完整运用权益法追溯逻辑",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_07",
+          "type": "contrast",
+          "why": "对比金融资产转权益法与权益法转成本法是否重估原股权",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_04",
+          "type": "combo",
+          "why": "CPA 会计压轴综合题必考“个别报表+合并报表”双视角转换处理",
+          "target_status": "planned"
+        },
+        {
+          "to": "aud_ch16_01",
+          "type": "cross_subject",
+          "why": "控制权取得与丧失直接决定子公司是否纳入集团财务报表审计合并范围",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch07_09": {
+      "id": "acc_ch07_09",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch07",
+      "section": "第五节 合营安排",
+      "title": "共同经营与合营企业的判定及会计处理",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS40",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch07.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_01",
+          "type": "prereq",
+          "why": "共同经营与合营企业的区分直接决定是否进入长期股权投资核算范围",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_05",
+          "type": "contrast",
+          "why": "合营方与共同经营间的内部资产交易抵销（仅确认归属其他参与方损益）与权益法顺逆流抵销逻辑相通",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "tax_ch02_01": {
+      "id": "tax_ch02_01",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第一节 征税范围与境内界定",
+      "title": "增值税征税范围、境内界定与非应税交易（2026新法）",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "table",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_02",
+          "type": "combo",
+          "why": "判断不属于常规有偿应税交易后，需立即排查第5条视同应税交易",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "tax_ch02_02",
+          "why": "先理解有偿应税交易定义，才能准确区分正常应税交易与视同应税交易"
+        },
+        {
+          "from": "tax_ch02_03",
+          "why": "先界定应税交易大类，再精准匹配四档税率与征收率"
+        },
+        {
+          "from": "tax_ch02_08",
+          "why": "先界定属于应税交易，再判断能否适用免税优惠与申报期限"
+        }
+      ]
+    },
+    "tax_ch02_02": {
+      "id": "tax_ch02_02",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第一节 征税范围与境内界定",
+      "title": "视同应税交易判定规则（2026《增值税法》第五条）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_01",
+          "type": "prereq",
+          "why": "先理解有偿应税交易定义，才能准确区分正常应税交易与视同应税交易",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_05",
+          "type": "contrast",
+          "why": "对比“自产发福利（视同销项+进项可抵）”与“外购发福利（不计销项+进项不得抵）”",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_03",
+          "type": "cross_subject",
+          "why": "会计上以存货/固定资产对外投资形成长投，税法直接认定为有偿应税交易计提销项",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch09_02",
+          "type": "cross_subject",
+          "why": "自产产品发职工在会计上确认应付职工薪酬与主营业务收入，税法上视同应税交易",
+          "target_status": "planned"
+        },
+        {
+          "to": "tax_ch04_03",
+          "type": "combo",
+          "why": "常在综合题中联动对比增值税视同应税交易与企业所得税视同销售口径",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "tax_ch02_03": {
+      "id": "tax_ch02_03",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第二节 税率与征收率",
+      "title": "增值税税率档次（13%/9%/6%/0%）、征收率与兼营/混合销售",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "table",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "slot_fill"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_01",
+          "type": "prereq",
+          "why": "先界定应税交易大类，再精准匹配四档税率与征收率",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_07",
+          "type": "contrast",
+          "why": "区分一般计税四档税率与简易计税 3% 征收率的适用前提",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "tax_ch02_04",
+          "why": "换算不含税销售额与计算销项税额必须先准确匹配适用税率"
+        },
+        {
+          "from": "tax_ch02_07",
+          "why": "需先掌握法定税率与 3% 征收率规定"
+        }
+      ]
+    },
+    "tax_ch02_04": {
+      "id": "tax_ch02_04",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第三节 一般计税方法",
+      "title": "一般计税销项税额、销售额确定与留抵退税链条",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_03",
+          "type": "prereq",
+          "why": "换算不含税销售额与计算销项税额必须先准确匹配适用税率",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_05",
+          "type": "combo",
+          "why": "销项税额减去可抵扣进项税额才是完整的一般计税应纳税额",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch08_02",
+          "type": "cross_subject",
+          "why": "税法销项/进项/留抵与会计“应交税费——应交增值税”明细科目一一对应",
+          "target_status": "planned"
+        },
+        {
+          "to": "acc_ch18_01",
+          "type": "cross_subject",
+          "why": "会计收入确认中的可变对价（商业折扣）与增值税计税销售额扣减条件存在税会差异",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "tax_ch02_05",
+          "why": "进项税额抵扣是一般计税方法的核心减项"
+        }
+      ]
+    },
+    "tax_ch02_05": {
+      "id": "tax_ch02_05",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第三节 一般计税方法",
+      "title": "进项税额准予抵扣与不得抵扣判定（2026新规5+4体系）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT_IMPL",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_04",
+          "type": "prereq",
+          "why": "进项税额抵扣是一般计税方法的核心减项",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_02",
+          "type": "contrast",
+          "why": "外购货物发福利走第22条进项不得抵扣，自产货物发福利走第5条视同应税交易",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_06",
+          "type": "combo",
+          "why": "判定需按比例转出或大额长期资产调整后，进入下一节点的精确计算",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "tax_ch02_06",
+          "why": "先判定是否准予抵扣及所属混用类别，再进入本节计算"
+        }
+      ]
+    },
+    "tax_ch02_06": {
+      "id": "tax_ch02_06",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第三节 一般计税方法",
+      "title": "农产品计算抵扣与混用资产进项转出计算（2026新规）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT_IMPL",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_05",
+          "type": "prereq",
+          "why": "先判定是否准予抵扣及所属混用类别，再进入本节计算",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_04",
+          "type": "combo",
+          "why": "计算出的农产品进项与转出额最终汇总进一般计税应纳税额",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "tax_ch02_07": {
+      "id": "tax_ch02_07",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第四节 简易计税与进口环节",
+      "title": "简易计税（3%与减按2%）及进口货物组成计税价格",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "table",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_03",
+          "type": "prereq",
+          "why": "需先掌握法定税率与 3% 征收率规定",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch03_01",
+          "type": "combo",
+          "why": "进口应税消费品的组成计税价格直接联动消费税计算",
+          "target_status": "planned"
+        },
+        {
+          "to": "tax_ch07_02",
+          "type": "prereq",
+          "why": "进口增值税计算以海关审定的关税计税价格（CIF）为起点",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "tax_ch02_08": {
+      "id": "tax_ch02_08",
+      "status": "active",
+      "subject": "tax",
+      "chapter": "ch02",
+      "section": "第五节 税收优惠与征收管理",
+      "title": "免税项目、放弃优惠36个月限制、纳税义务发生时间与计税期间",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_VAT",
+      "visual_type": "table",
+      "bucket": "kb/buckets/tax_ch02.json",
+      "question_count": 2,
+      "question_types": [
+        "slot_fill",
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "tax_ch02_01",
+          "type": "prereq",
+          "why": "先界定属于应税交易，再判断能否适用免税优惠与申报期限",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_04",
+          "type": "combo",
+          "why": "综合题常在月末跨期业务中结合纳税义务发生时间考查销项归属期",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    }
+  },
+  "planned": {
+    "acc_ch06_02": {
+      "id": "acc_ch06_02",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第二节 资产可收回金额的计量",
+      "title": "长期股权投资减值测试与不可转回规则",
+      "stars": 2,
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "unlocks": []
+    },
+    "acc_ch08_02": {
+      "id": "acc_ch08_02",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch08",
+      "section": "第二节 应交税费",
+      "title": "应交增值税明细科目核算（进项/销项/转出/未交增值税）",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch08.json",
+      "unlocks": []
+    },
+    "acc_ch09_02": {
+      "id": "acc_ch09_02",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch09",
+      "section": "第二节 短期薪酬",
+      "title": "非货币性福利（自产产品发职工）会计处理",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch09.json",
+      "unlocks": []
+    },
+    "acc_ch14_03": {
+      "id": "acc_ch14_03",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch14",
+      "section": "第三节 金融资产后续计量",
+      "title": "其他权益工具投资与交易性金融资产处置结转规则",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch14.json",
+      "unlocks": [
+        {
+          "from": "acc_ch07_07",
+          "why": "原股权为其他权益工具投资或交易性金融资产，其处置结转去向截然不同"
+        }
+      ]
+    },
+    "acc_ch18_01": {
+      "id": "acc_ch18_01",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第一节 收入确认与计量",
+      "title": "收入确认五步法与非现金对价计量",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "unlocks": []
+    },
+    "acc_ch19_02": {
+      "id": "acc_ch19_02",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第二节 暂时性差异",
+      "title": "与长期股权投资相关的递延所得税确认与豁免",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "unlocks": []
+    },
+    "acc_ch26_01": {
+      "id": "acc_ch26_01",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第一节 企业合并概述",
+      "title": "同一控制与非同一控制企业合并的界定及购买日确定",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "unlocks": [
+        {
+          "from": "acc_ch07_02",
+          "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性"
+        }
+      ]
+    },
+    "acc_ch27_04": {
+      "id": "acc_ch27_04",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第四节 特殊交易的合并处理",
+      "title": "多次交易分步实现非同控合并与丧失控制权的合并报表处理",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "unlocks": []
+    },
+    "acc_ch27_05": {
+      "id": "acc_ch27_05",
+      "status": "planned",
+      "subject": "accounting",
+      "chapter": "ch27",
+      "section": "第五节 合并抵销分录",
+      "title": "顺逆流交易在合并财务报表中的二次抵销调整",
+      "stars": 3,
+      "bucket": "kb/buckets/accounting_ch27.json",
+      "unlocks": []
+    },
+    "tax_ch03_01": {
+      "id": "tax_ch03_01",
+      "status": "planned",
+      "subject": "tax",
+      "chapter": "ch03",
+      "section": "第一节 消费税征税范围与计税依据",
+      "title": "消费税与增值税组成计税价格联动计算",
+      "stars": 3,
+      "bucket": "kb/buckets/tax_ch03.json",
+      "unlocks": []
+    },
+    "tax_ch04_03": {
+      "id": "tax_ch04_03",
+      "status": "planned",
+      "subject": "tax",
+      "chapter": "ch04",
+      "section": "第三节 资产税务处理与重组",
+      "title": "企业所得税视同销售与权益性投资股息免税规则",
+      "stars": 3,
+      "bucket": "kb/buckets/tax_ch04.json",
+      "unlocks": []
+    },
+    "tax_ch07_02": {
+      "id": "tax_ch07_02",
+      "status": "planned",
+      "subject": "tax",
+      "chapter": "ch07",
+      "section": "第二节 关税计税价格",
+      "title": "进口货物关税计税价格（CIF）构成与完税计算",
+      "stars": 2,
+      "bucket": "kb/buckets/tax_ch07.json",
+      "unlocks": [
+        {
+          "from": "tax_ch02_07",
+          "why": "进口增值税计算以海关审定的关税计税价格（CIF）为起点"
+        }
+      ]
+    },
+    "aud_ch16_01": {
+      "id": "aud_ch16_01",
+      "status": "planned",
+      "subject": "audit",
+      "chapter": "ch16",
+      "section": "第一节 集团审计概述",
+      "title": "重要组成部分识别与合并报表审计风险应对",
+      "stars": 3,
+      "bucket": "kb/buckets/audit_ch16.json",
+      "unlocks": []
+    },
+    "law_ch06_03": {
+      "id": "law_ch06_03",
+      "status": "planned",
+      "subject": "law",
+      "chapter": "ch06",
+      "section": "第三节 股东会与董事会决议",
+      "title": "新《公司法》股东会特别决议2/3表决比例与控制权认定",
+      "stars": 3,
+      "bucket": "kb/buckets/law_ch06.json",
+      "unlocks": []
+    }
+  },
+  "buckets": {
+    "kb/buckets/accounting_ch07.json": {
+      "subject": "accounting",
+      "chapter": "ch07",
+      "chapter_title": "第07章 长期股权投资与合营安排",
+      "node_count": 9,
+      "question_count": 10
+    },
+    "kb/buckets/tax_ch02.json": {
+      "subject": "tax",
+      "chapter": "ch02",
+      "chapter_title": "第02章 增值税法（2026新法口径）",
+      "node_count": 8,
+      "question_count": 9
+    }
+  }
+}

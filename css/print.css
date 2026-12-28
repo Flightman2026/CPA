@@ -1,0 +1,85 @@
+/* A4 极简讲义 / 挖空默写打印专项样式 */
+.print-sheet {
+  background: #ffffff;
+  color: #0f172a;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 16mm 14mm;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.print-node {
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.print-node h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.print-meta {
+  font-size: 11px;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.print-entry-box,
+.print-table-wrap {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin: 8px 0;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11.5pt !important;
+  }
+
+  .topbar,
+  .no-print,
+  .drawer-backdrop,
+  .drawer-panel,
+  .calc-modal {
+    display: none !important;
+  }
+
+  .page-wrap {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-node,
+  .print-entry-box,
+  .print-table-wrap,
+  table,
+  tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .blank-slot {
+    border-bottom: 1.5px solid #000 !important;
+    color: transparent !important;
+  }
+}

@@ -1,0 +1,41 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# Python 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统、日志与编辑器缓存
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.vscode/
+.idea/
+
+# 密钥与个人本地配置（严禁入库）
+.env
+.env.*
+model_config.json
+*secret*
+*.key
+*.pem
+*.p12
+
+# 无关临时草稿与输出目录
+docs/
+outputs/
+tmp/
+
+# 只读外部参考语料（仅保留目录说明，不把外部考纲大文件推入公开仓库）
+refs/syllabus/*.txt
+refs/syllabus/*.md
+!refs/syllabus/README.md
+refs/toc/*.txt
+refs/toc/*.md
+!refs/toc/README.md
