@@ -11,152 +11,212 @@
         {
           "id": "ch01",
           "title": "第01章 总论",
-          "bucket": "kb/buckets/accounting_ch01.json"
+          "bucket": "kb/buckets/accounting_ch01.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch02",
           "title": "第02章 存货",
-          "bucket": "kb/buckets/accounting_ch02.json"
+          "bucket": "kb/buckets/accounting_ch02.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch03",
           "title": "第03章 固定资产",
-          "bucket": "kb/buckets/accounting_ch03.json"
+          "bucket": "kb/buckets/accounting_ch03.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch04",
           "title": "第04章 无形资产",
-          "bucket": "kb/buckets/accounting_ch04.json"
+          "bucket": "kb/buckets/accounting_ch04.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch05",
           "title": "第05章 投资性房地产",
-          "bucket": "kb/buckets/accounting_ch05.json"
+          "bucket": "kb/buckets/accounting_ch05.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch06",
           "title": "第06章 资产减值",
-          "bucket": "kb/buckets/accounting_ch06.json"
+          "bucket": "kb/buckets/accounting_ch06.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch07",
           "title": "第07章 长期股权投资与合营安排",
-          "bucket": "kb/buckets/accounting_ch07.json"
+          "bucket": "kb/buckets/accounting_ch07.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch08",
           "title": "第08章 负债",
-          "bucket": "kb/buckets/accounting_ch08.json"
+          "bucket": "kb/buckets/accounting_ch08.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch09",
           "title": "第09章 职工薪酬",
-          "bucket": "kb/buckets/accounting_ch09.json"
+          "bucket": "kb/buckets/accounting_ch09.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch10",
           "title": "第10章 股份支付",
-          "bucket": "kb/buckets/accounting_ch10.json"
+          "bucket": "kb/buckets/accounting_ch10.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch11",
           "title": "第11章 借款费用",
-          "bucket": "kb/buckets/accounting_ch11.json"
+          "bucket": "kb/buckets/accounting_ch11.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch12",
           "title": "第12章 或有事项",
-          "bucket": "kb/buckets/accounting_ch12.json"
+          "bucket": "kb/buckets/accounting_ch12.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch13",
           "title": "第13章 金融工具",
-          "bucket": "kb/buckets/accounting_ch13.json"
+          "bucket": "kb/buckets/accounting_ch13.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch14",
           "title": "第14章 金融资产与金融负债计量",
-          "bucket": "kb/buckets/accounting_ch14.json"
+          "bucket": "kb/buckets/accounting_ch14.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch15",
           "title": "第15章 租赁",
-          "bucket": "kb/buckets/accounting_ch15.json"
+          "bucket": "kb/buckets/accounting_ch15.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch16",
           "title": "第16章 持有待售的非流动资产、处置组和终止经营",
-          "bucket": "kb/buckets/accounting_ch16.json"
+          "bucket": "kb/buckets/accounting_ch16.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch17",
           "title": "第17章 所有者权益",
-          "bucket": "kb/buckets/accounting_ch17.json"
+          "bucket": "kb/buckets/accounting_ch17.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch18",
           "title": "第18章 收入、费用和利润",
-          "bucket": "kb/buckets/accounting_ch18.json"
+          "bucket": "kb/buckets/accounting_ch18.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch19",
           "title": "第19章 所得税",
-          "bucket": "kb/buckets/accounting_ch19.json"
+          "bucket": "kb/buckets/accounting_ch19.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch20",
           "title": "第20章 非货币性资产交换",
-          "bucket": "kb/buckets/accounting_ch20.json"
+          "bucket": "kb/buckets/accounting_ch20.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch21",
           "title": "第21章 债务重组",
-          "bucket": "kb/buckets/accounting_ch21.json"
+          "bucket": "kb/buckets/accounting_ch21.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch22",
           "title": "第22章 外币折算",
-          "bucket": "kb/buckets/accounting_ch22.json"
+          "bucket": "kb/buckets/accounting_ch22.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch23",
           "title": "第23章 财务报告",
-          "bucket": "kb/buckets/accounting_ch23.json"
+          "bucket": "kb/buckets/accounting_ch23.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch24",
           "title": "第24章 会计政策、会计估计及其变更和差错更正",
-          "bucket": "kb/buckets/accounting_ch24.json"
+          "bucket": "kb/buckets/accounting_ch24.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch25",
           "title": "第25章 资产负债表日后事项",
-          "bucket": "kb/buckets/accounting_ch25.json"
+          "bucket": "kb/buckets/accounting_ch25.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch26",
           "title": "第26章 企业合并",
-          "bucket": "kb/buckets/accounting_ch26.json"
+          "bucket": "kb/buckets/accounting_ch26.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch27",
           "title": "第27章 合并财务报表",
-          "bucket": "kb/buckets/accounting_ch27.json"
+          "bucket": "kb/buckets/accounting_ch27.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch28",
           "title": "第28章 每股收益",
-          "bucket": "kb/buckets/accounting_ch28.json"
+          "bucket": "kb/buckets/accounting_ch28.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch29",
           "title": "第29章 公允价值计量",
-          "bucket": "kb/buckets/accounting_ch29.json"
+          "bucket": "kb/buckets/accounting_ch29.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch30",
           "title": "第30章 政府及民间非营利组织会计",
-          "bucket": "kb/buckets/accounting_ch30.json"
+          "bucket": "kb/buckets/accounting_ch30.json",
+          "status": "active",
+          "node_count": 8
         }
       ]
     },
@@ -285,52 +345,72 @@
         {
           "id": "ch01",
           "title": "第01章 税法总论",
-          "bucket": "kb/buckets/tax_ch01.json"
+          "bucket": "kb/buckets/tax_ch01.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch02",
           "title": "第02章 增值税法",
-          "bucket": "kb/buckets/tax_ch02.json"
+          "bucket": "kb/buckets/tax_ch02.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch03",
           "title": "第03章 消费税法",
-          "bucket": "kb/buckets/tax_ch03.json"
+          "bucket": "kb/buckets/tax_ch03.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch04",
           "title": "第04章 企业所得税法",
-          "bucket": "kb/buckets/tax_ch04.json"
+          "bucket": "kb/buckets/tax_ch04.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch05",
           "title": "第05章 个人所得税法",
-          "bucket": "kb/buckets/tax_ch05.json"
+          "bucket": "kb/buckets/tax_ch05.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch06",
           "title": "第06章 城市维护建设税法和烟叶税法",
-          "bucket": "kb/buckets/tax_ch06.json"
+          "bucket": "kb/buckets/tax_ch06.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch07",
           "title": "第07章 关税法和船舶吨税法",
-          "bucket": "kb/buckets/tax_ch07.json"
+          "bucket": "kb/buckets/tax_ch07.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch10",
           "title": "第10章 房产税法、契税法和土地增值税法",
-          "bucket": "kb/buckets/tax_ch10.json"
+          "bucket": "kb/buckets/tax_ch10.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch12",
           "title": "第12章 国际税收税务管理实务",
-          "bucket": "kb/buckets/tax_ch12.json"
+          "bucket": "kb/buckets/tax_ch12.json",
+          "status": "active",
+          "node_count": 8
         },
         {
           "id": "ch13",
           "title": "第13章 税收征收管理法",
-          "bucket": "kb/buckets/tax_ch13.json"
+          "bucket": "kb/buckets/tax_ch13.json",
+          "status": "active",
+          "node_count": 8
         }
       ]
     },
@@ -436,7 +516,8 @@
       "section": "第一节 基本概念与核算范围",
       "title": "长期股权投资核算范围与方法选择",
       "stars": 2,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_02": {
       "subject": "accounting",
@@ -444,7 +525,8 @@
       "section": "第二节 初始计量",
       "title": "同一控制下企业合并形成长投的初始计量",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_03": {
       "subject": "accounting",
@@ -452,7 +534,8 @@
       "section": "第二节 初始计量",
       "title": "非同一控制下企业合并形成长投的初始计量",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_04": {
       "subject": "accounting",
@@ -460,7 +543,8 @@
       "section": "第三节 后续计量",
       "title": "权益法核算：初始投资成本调整与损益调整",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_05": {
       "subject": "accounting",
@@ -468,7 +552,8 @@
       "section": "第三节 后续计量",
       "title": "权益法下顺流交易与逆流交易未实现内部损益抵销",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_06": {
       "subject": "accounting",
@@ -476,7 +561,8 @@
       "section": "第三节 后续计量",
       "title": "权益法下其他综合收益、其他权益变动与超额亏损",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_07": {
       "subject": "accounting",
@@ -484,7 +570,8 @@
       "section": "第四节 核算方法转换",
       "title": "公允价值计量转换为权益法（增资跨越重大影响）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_08": {
       "subject": "accounting",
@@ -492,7 +579,8 @@
       "section": "第四节 核算方法转换",
       "title": "增资形成非同控成本法 vs 减资丧失控制权（个别报表）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch07_09": {
       "subject": "accounting",
@@ -500,7 +588,8 @@
       "section": "第五节 合营安排",
       "title": "共同经营与合营企业的判定及会计处理",
       "stars": 2,
-      "bucket": "kb/buckets/accounting_ch07.json"
+      "bucket": "accounting_ch07",
+      "status": "active"
     },
     "acc_ch08_02": {
       "subject": "accounting",
@@ -524,7 +613,8 @@
       "section": "第一节 金融资产分类",
       "title": "金融资产三分类判定（业务模式 + SPPI 测试）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_02": {
       "subject": "accounting",
@@ -532,7 +622,8 @@
       "section": "第二节 摊余成本计量",
       "title": "以摊余成本计量的金融资产（债权投资与实际利率法）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_03": {
       "subject": "accounting",
@@ -540,7 +631,8 @@
       "section": "第三节 金融资产后续计量",
       "title": "其他权益工具投资与交易性金融资产处置结转规则",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_04": {
       "subject": "accounting",
@@ -548,7 +640,8 @@
       "section": "第三节 金融资产后续计量",
       "title": "其他债权投资（FVOCI 债务工具）的公允变动与信用减值",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_05": {
       "subject": "accounting",
@@ -556,7 +649,8 @@
       "section": "第四节 金融资产重分类",
       "title": "金融资产重分类（三分类两两转换与结转流向）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_06": {
       "subject": "accounting",
@@ -564,7 +658,8 @@
       "section": "第五节 金融工具减值",
       "title": "金融工具信用减值“三阶段”模型（预期信用损失 ECL）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_07": {
       "subject": "accounting",
@@ -572,7 +667,8 @@
       "section": "第六节 金融负债与权益工具的区分",
       "title": "金融负债与权益工具的区分（永续债 / 固定换固定原则）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch14_08": {
       "subject": "accounting",
@@ -580,15 +676,17 @@
       "section": "第七节 金融资产转移",
       "title": "金融资产转移与终止确认判定（风险报酬 + 继续涉入）",
       "stars": 2,
-      "bucket": "kb/buckets/accounting_ch14.json"
+      "bucket": "accounting_ch14",
+      "status": "active"
     },
     "acc_ch18_01": {
       "subject": "accounting",
       "chapter": "ch18",
       "section": "第一节 收入确认与计量",
-      "title": "收入确认五步法与非现金对价计量",
+      "title": "收入确认五步法与合同识别 / 履约义务拆分",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch18.json"
+      "bucket": "accounting_ch18",
+      "status": "active"
     },
     "acc_ch19_02": {
       "subject": "accounting",
@@ -596,7 +694,8 @@
       "section": "第二节 暂时性差异",
       "title": "与长期股权投资相关的递延所得税确认与豁免",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch19.json"
+      "bucket": "accounting_ch19",
+      "status": "active"
     },
     "acc_ch26_01": {
       "subject": "accounting",
@@ -612,7 +711,8 @@
       "section": "第一节 合并范围的确定",
       "title": "合并范围界定：控制三要素与结构化主体",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_02": {
       "subject": "accounting",
@@ -620,7 +720,8 @@
       "section": "第二节 购买日与资产负债表日抵销",
       "title": "购买日评估增值调整与母公司长投和子公司权益抵销（商誉计算）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_03": {
       "subject": "accounting",
@@ -628,7 +729,8 @@
       "section": "第二节 购买日与资产负债表日抵销",
       "title": "成本法转权益法调整及投资收益与子公司利润分配抵销",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_04": {
       "subject": "accounting",
@@ -636,7 +738,8 @@
       "section": "第四节 特殊交易的合并处理",
       "title": "多次交易分步实现非同控合并与丧失控制权的合并报表处理",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_05": {
       "subject": "accounting",
@@ -644,7 +747,8 @@
       "section": "第五节 合并抵销分录",
       "title": "顺逆流交易在合并财务报表中的二次抵销调整",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_06": {
       "subject": "accounting",
@@ -652,7 +756,8 @@
       "section": "第五节 合并抵销分录",
       "title": "母子公司内部存货与固定资产交易的跨期连续抵销",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_07": {
       "subject": "accounting",
@@ -660,7 +765,8 @@
       "section": "第五节 合并抵销分录",
       "title": "内部债权债务、坏账准备及内部债券抵销",
       "stars": 2,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "acc_ch27_08": {
       "subject": "accounting",
@@ -668,7 +774,8 @@
       "section": "第四节 特殊交易的合并处理",
       "title": "购买少数股权 & 不丧失控制权处置部分股权（权益性交易）",
       "stars": 3,
-      "bucket": "kb/buckets/accounting_ch27.json"
+      "bucket": "accounting_ch27",
+      "status": "active"
     },
     "aud_ch16_01": {
       "subject": "audit",
@@ -692,7 +799,8 @@
       "section": "第一节 征税范围与境内界定",
       "title": "增值税征税范围、境内界定与非应税交易（2026新法）",
       "stars": 2,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_02": {
       "subject": "tax",
@@ -700,7 +808,8 @@
       "section": "第一节 征税范围与境内界定",
       "title": "视同应税交易判定规则（2026《增值税法》第五条）",
       "stars": 3,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_03": {
       "subject": "tax",
@@ -708,7 +817,8 @@
       "section": "第二节 税率与征收率",
       "title": "增值税税率档次（13%/9%/6%/0%）、征收率与兼营/混合销售",
       "stars": 3,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_04": {
       "subject": "tax",
@@ -716,7 +826,8 @@
       "section": "第三节 一般计税方法",
       "title": "一般计税销项税额、销售额确定与留抵退税链条",
       "stars": 3,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_05": {
       "subject": "tax",
@@ -724,7 +835,8 @@
       "section": "第三节 一般计税方法",
       "title": "进项税额准予抵扣与不得抵扣判定（2026新规5+4体系）",
       "stars": 3,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_06": {
       "subject": "tax",
@@ -732,7 +844,8 @@
       "section": "第三节 一般计税方法",
       "title": "农产品计算抵扣与混用资产进项转出计算（2026新规）",
       "stars": 3,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_07": {
       "subject": "tax",
@@ -740,7 +853,8 @@
       "section": "第四节 简易计税与进口环节",
       "title": "简易计税（3%与减按2%）及进口货物组成计税价格",
       "stars": 2,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch02_08": {
       "subject": "tax",
@@ -748,7 +862,8 @@
       "section": "第五节 税收优惠与征收管理",
       "title": "免税项目、放弃优惠36个月限制、纳税义务发生时间与计税期间",
       "stars": 2,
-      "bucket": "kb/buckets/tax_ch02.json"
+      "bucket": "tax_ch02",
+      "status": "active"
     },
     "tax_ch03_01": {
       "subject": "tax",
@@ -773,6 +888,126 @@
       "title": "进口货物关税计税价格（CIF）构成与完税计算",
       "stars": 2,
       "bucket": "kb/buckets/tax_ch07.json"
+    },
+    "acc_ch15_01": {
+      "title": "租赁的识别、实质性替换权与租赁期确定",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_02": {
+      "title": "承租人初始计量：租赁负债（现值）与使用权资产成本构成",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_03": {
+      "title": "承租人后续计量：实际利率摊销、折旧及重新计量",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_04": {
+      "title": "租赁变更的会计处理（单独租赁 vs 缩减范围确认损益）",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_05": {
+      "title": "短期租赁与低价值资产租赁的简化豁免",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_06": {
+      "title": "出租人融资租赁 vs 经营租赁分类与会计处理",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch15_07": {
+      "title": "售后租回交易（构成销售按比例确认利得 vs 不构成销售按融资）",
+      "subject": "accounting",
+      "bucket": "accounting_ch15",
+      "status": "active"
+    },
+    "acc_ch18_02": {
+      "title": "交易价格确定：可变对价、重大融资成分与非现金对价",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_03": {
+      "title": "某一时段内 vs 某一时点履约义务判定及履约进度计量",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_04": {
+      "title": "合同履约成本与合同取得成本的资本化与摊销",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_05": {
+      "title": "附销售退回条款、质保义务与主要责任人 / 代理人判定",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_06": {
+      "title": "客户额外购买选择权（积分/折扣券）与知识产权许可",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_07": {
+      "title": "售后回购（融资交易 vs 租赁交易）与无需退回的初始费",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch18_08": {
+      "title": "期间费用、营业利润与营业外收支核心界定",
+      "subject": "accounting",
+      "bucket": "accounting_ch18",
+      "status": "active"
+    },
+    "acc_ch19_01": {
+      "title": "资产与负债计税基础及应纳税 / 可抵扣暂时性差异判定",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
+    },
+    "acc_ch19_03": {
+      "title": "递延所得税确认豁免条款（商誉 / 单项交易 / 自行研发）",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
+    },
+    "acc_ch19_04": {
+      "title": "税率变动对递延所得税余额的调整与所得税费用计算",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
+    },
+    "acc_ch19_05": {
+      "title": "特殊交易递延所得税：OCI、股份支付与可弥补亏损",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
+    },
+    "acc_ch19_06": {
+      "title": "租赁业务使用权资产与租赁负债的递延所得税（CAS 解释 16 号）",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
+    },
+    "acc_ch19_07": {
+      "title": "所得税费用总额验算与合并报表抵销递延所得税联动",
+      "subject": "accounting",
+      "bucket": "accounting_ch19",
+      "status": "active"
     }
   }
 }

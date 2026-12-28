@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 16:44:38",
+  "generated_at": "2026-12-28 16:58:43",
   "version": "2026.1",
   "stats": {
-    "active_buckets": 4,
-    "active_nodes": 33,
-    "planned_nodes": 11,
-    "total_questions": 35,
-    "unlocks_edges": 36
+    "active_buckets": 7,
+    "active_nodes": 55,
+    "planned_nodes": 9,
+    "total_questions": 57,
+    "unlocks_edges": 53
   },
   "subjects": [
     {
@@ -14,7 +14,7 @@
       "name": "会计",
       "short": "会",
       "color": "#2563eb",
-      "active_node_count": 25,
+      "active_node_count": 47,
       "chapters": [
         {
           "id": "ch01",
@@ -137,8 +137,16 @@
           "id": "ch15",
           "title": "第15章 租赁",
           "bucket": "kb/buckets/accounting_ch15.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch15_01",
+            "acc_ch15_02",
+            "acc_ch15_03",
+            "acc_ch15_04",
+            "acc_ch15_05",
+            "acc_ch15_06",
+            "acc_ch15_07"
+          ]
         },
         {
           "id": "ch16",
@@ -158,15 +166,32 @@
           "id": "ch18",
           "title": "第18章 收入、费用和利润",
           "bucket": "kb/buckets/accounting_ch18.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch18_01",
+            "acc_ch18_02",
+            "acc_ch18_03",
+            "acc_ch18_04",
+            "acc_ch18_05",
+            "acc_ch18_06",
+            "acc_ch18_07",
+            "acc_ch18_08"
+          ]
         },
         {
           "id": "ch19",
           "title": "第19章 所得税",
           "bucket": "kb/buckets/accounting_ch19.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch19_01",
+            "acc_ch19_02",
+            "acc_ch19_03",
+            "acc_ch19_04",
+            "acc_ch19_05",
+            "acc_ch19_06",
+            "acc_ch19_07"
+          ]
         },
         {
           "id": "ch20",
@@ -796,7 +821,7 @@
           "to": "acc_ch19_02",
           "type": "combo",
           "why": "拟长期持有联营企业时，权益法损益调整产生的暂时性差异通常豁免确认递延所得税",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": [
@@ -815,6 +840,10 @@
         {
           "from": "acc_ch07_08",
           "why": "减资转权益法必须完整运用权益法追溯逻辑"
+        },
+        {
+          "from": "acc_ch19_02",
+          "why": "权益法损益调整导致长投账面价值偏离历史成本计税基础"
         },
         {
           "from": "acc_ch27_03",
@@ -1332,6 +1361,787 @@
       ],
       "unlocks": []
     },
+    "acc_ch15_01": {
+      "id": "acc_ch15_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第一节 租赁识别与租赁期",
+      "title": "租赁的识别、实质性替换权与租赁期确定",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_02",
+          "type": "combo",
+          "why": "确定租赁期与分拆租赁成分后，立即进入租赁负债与使用权资产初始计量",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch15_02",
+          "why": "先确认合同包含租赁并锁定租赁期，才能折现计算租赁负债"
+        }
+      ]
+    },
+    "acc_ch15_02": {
+      "id": "acc_ch15_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第二节 承租人会计处理",
+      "title": "承租人初始计量：租赁负债（现值）与使用权资产成本构成",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_01",
+          "type": "prereq",
+          "why": "先确认合同包含租赁并锁定租赁期，才能折现计算租赁负债",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_03",
+          "type": "combo",
+          "why": "初始确认完成后进入实际利率法摊销与使用权资产折旧",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_06",
+          "type": "combo",
+          "why": "初始确认使用权资产与租赁负债同步触发 CAS 解释 16 号递延所得税确认",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch15_03",
+          "why": "后续计量直接以初始确认的租赁负债现值与使用权资产成本为起点"
+        },
+        {
+          "from": "acc_ch15_07",
+          "why": "售后租回构成销售后，卖方兼承租人后续按承租人常规模型摊销负债与折旧"
+        }
+      ]
+    },
+    "acc_ch15_03": {
+      "id": "acc_ch15_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第二节 承租人会计处理",
+      "title": "承租人后续计量：实际利率摊销、折旧及重新计量",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_02",
+          "type": "prereq",
+          "why": "后续计量直接以初始确认的租赁负债现值与使用权资产成本为起点",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_04",
+          "type": "contrast",
+          "why": "区分原合同内条款触发的“重新计量”与双方新签协议的“租赁变更”",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch15_04",
+          "why": "租赁变更建立在变更前的使用权资产与租赁负债账面余额基础上"
+        }
+      ]
+    },
+    "acc_ch15_04": {
+      "id": "acc_ch15_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第二节 承租人会计处理",
+      "title": "租赁变更的会计处理（单独租赁 vs 缩减范围确认损益）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_03",
+          "type": "prereq",
+          "why": "租赁变更建立在变更前的使用权资产与租赁负债账面余额基础上",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch15_05": {
+      "id": "acc_ch15_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第二节 承租人会计处理",
+      "title": "短期租赁与低价值资产租赁的简化豁免",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_02",
+          "type": "contrast",
+          "why": "满足短期或低价值豁免即可绕过繁琐的承租人入表计量",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch15_06": {
+      "id": "acc_ch15_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第三节 出租人会计处理",
+      "title": "出租人融资租赁 vs 经营租赁分类与会计处理",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch15_02",
+          "type": "contrast",
+          "why": "对比承租人统一入表模型与出租人融资/经营二分法，及独立第三方担保余值口径差异",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch15_07": {
+      "id": "acc_ch15_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch15",
+      "section": "第四节 售后租回交易",
+      "title": "售后租回交易（构成销售按比例确认利得 vs 不构成销售按融资）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS21",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch15.json",
+      "question_count": 1,
+      "question_types": [
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_07",
+          "type": "contrast",
+          "why": "对比售后租回（CAS 21 卖方租回自用）与售后回购（CAS 14 卖方保留买回权）",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_02",
+          "type": "prereq",
+          "why": "售后租回构成销售后，卖方兼承租人后续按承租人常规模型摊销负债与折旧",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch18_01": {
+      "id": "acc_ch18_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第一节 收入确认与计量",
+      "title": "收入确认五步法与合同识别 / 履约义务拆分",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_02",
+          "type": "combo",
+          "why": "拆分履约义务后，下一步即确定交易价格并按单独售价比例分摊",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_04",
+          "type": "cross_subject",
+          "why": "会计收入确认时点/金额与增值税纳税义务发生时间及销售额存在经典税会差异",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch18_02",
+          "why": "确定交易价格是五步法的第三步，紧接履约义务识别"
+        },
+        {
+          "from": "acc_ch18_03",
+          "why": "先确定单项履约义务，再判定每项义务是时段还是时点履约"
+        },
+        {
+          "from": "acc_ch18_05",
+          "why": "服务类质保是否拆分及主要责任人判定均基于控制权与单项履约义务框架"
+        },
+        {
+          "from": "acc_ch18_06",
+          "why": "积分构成重大权利时拆分为单项履约义务，遵循单独售价分摊机制"
+        }
+      ]
+    },
+    "acc_ch18_02": {
+      "id": "acc_ch18_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第一节 收入确认与计量",
+      "title": "交易价格确定：可变对价、重大融资成分与非现金对价",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_01",
+          "type": "prereq",
+          "why": "确定交易价格是五步法的第三步，紧接履约义务识别",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_03",
+          "type": "combo",
+          "why": "非现金对价收取的股票后续按 CAS 22 金融资产准则计量",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch18_03": {
+      "id": "acc_ch18_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第二节 时段与时点履约",
+      "title": "某一时段内 vs 某一时点履约义务判定及履约进度计量",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_01",
+          "type": "prereq",
+          "why": "先确定单项履约义务，再判定每项义务是时段还是时点履约",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch18_04",
+          "type": "combo",
+          "why": "时段履约归集与结转直接依托“合同履约成本”科目",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch18_04",
+          "why": "合同履约成本随履约进度同步结转主营业务成本"
+        }
+      ]
+    },
+    "acc_ch18_04": {
+      "id": "acc_ch18_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第三节 合同成本",
+      "title": "合同履约成本与合同取得成本的资本化与摊销",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_03",
+          "type": "prereq",
+          "why": "合同履约成本随履约进度同步结转主营业务成本",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_02",
+          "type": "contrast",
+          "why": "合同成本减值可转回，而 CAS 8 长期资产减值不可转回",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch18_05": {
+      "id": "acc_ch18_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第四节 特定交易会计处理",
+      "title": "附销售退回条款、质保义务与主要责任人 / 代理人判定",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_01",
+          "type": "prereq",
+          "why": "服务类质保是否拆分及主要责任人判定均基于控制权与单项履约义务框架",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "combo",
+          "why": "预计负债（应付退货款/保证类质保）在税法上实际发生才扣除，必产生可抵扣暂时性差异（DTA）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch18_08",
+          "why": "保证类质保计入主营业务成本直接影响营业利润与毛利率"
+        },
+        {
+          "from": "acc_ch19_01",
+          "why": "附退货条款预计负债与质保预计负债是 DTA 的核心来源"
+        }
+      ]
+    },
+    "acc_ch18_06": {
+      "id": "acc_ch18_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第四节 特定交易会计处理",
+      "title": "客户额外购买选择权（积分/折扣券）与知识产权许可",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_01",
+          "type": "prereq",
+          "why": "积分构成重大权利时拆分为单项履约义务，遵循单独售价分摊机制",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch18_02",
+          "type": "contrast",
+          "why": "基于销售/使用情况的特许权使用费是可变对价提前估计规则的法定例外",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch18_07": {
+      "id": "acc_ch18_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第四节 特定交易会计处理",
+      "title": "售后回购（融资交易 vs 租赁交易）与无需退回的初始费",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_05",
+          "type": "contrast",
+          "why": "客户享有看跌回售权但无重大经济动因时，转入附销售退回条款销售处理",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_07",
+          "type": "contrast",
+          "why": "对比售后回购（CAS 14 融资/出租）与售后租回（CAS 21 承租人租回资产）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch18_08": {
+      "id": "acc_ch18_08",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch18",
+      "section": "第五节 费用与利润表列报",
+      "title": "期间费用、营业利润与营业外收支核心界定",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS14_CAS30",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch18.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_05",
+          "type": "prereq",
+          "why": "保证类质保计入主营业务成本直接影响营业利润与毛利率",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch19_01": {
+      "id": "acc_ch19_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第一节 计税基础与暂时性差异",
+      "title": "资产与负债计税基础及应纳税 / 可抵扣暂时性差异判定",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch18_05",
+          "type": "prereq",
+          "why": "附退货条款预计负债与质保预计负债是 DTA 的核心来源",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_03",
+          "type": "combo",
+          "why": "算出暂时性差异后，下一步必须排查各项递延所得税确认豁免条款",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch19_02",
+          "why": "遵循资产账面 > 计税基础产生应纳税暂时性差异的底层逻辑"
+        },
+        {
+          "from": "acc_ch19_04",
+          "why": "先算清期末累计暂时性差异，再用期末余额法乘以预期转回期税率"
+        },
+        {
+          "from": "acc_ch19_05",
+          "why": "可弥补亏损视同可抵扣暂时性差异确认 DTA"
+        }
+      ]
+    },
+    "acc_ch19_02": {
+      "id": "acc_ch19_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第二节 暂时性差异",
+      "title": "与长期股权投资相关的递延所得税确认与豁免",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_04",
+          "type": "prereq",
+          "why": "权益法损益调整导致长投账面价值偏离历史成本计税基础",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "prereq",
+          "why": "遵循资产账面 > 计税基础产生应纳税暂时性差异的底层逻辑",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch04_03",
+          "type": "cross_subject",
+          "why": "居民企业间符合条件的股息红利免税规则是长投免提 DTL 的税法根源",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch19_03": {
+      "id": "acc_ch19_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第二节 暂时性差异",
+      "title": "递延所得税确认豁免条款（商誉 / 单项交易 / 自行研发）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18_INTERP16",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_02",
+          "type": "combo",
+          "why": "购买日可辨认资产评估增值确认 DTL 调整商誉，但商誉自身豁免确认 DTL",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_06",
+          "type": "contrast",
+          "why": "CAS 解释 16 号把租赁/弃置义务从单项交易豁免中专门剔除出来",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch19_06",
+          "why": "CAS 解释 16 号是对单项交易初始确认豁免条款的重大修订"
+        }
+      ]
+    },
+    "acc_ch19_04": {
+      "id": "acc_ch19_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第三节 所得税费用计量",
+      "title": "税率变动对递延所得税余额的调整与所得税费用计算",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch19_01",
+          "type": "prereq",
+          "why": "先算清期末累计暂时性差异，再用期末余额法乘以预期转回期税率",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_05",
+          "type": "combo",
+          "why": "需准确剥离计入 OCI 与所有者权益的递延所得税，不混入所得税费用",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch19_07",
+          "why": "先掌握完整的当期+递延计算法，再用验算公式做考场复核"
+        }
+      ]
+    },
+    "acc_ch19_05": {
+      "id": "acc_ch19_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第三节 所得税费用计量",
+      "title": "特殊交易递延所得税：OCI、股份支付与可弥补亏损",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_03",
+          "type": "combo",
+          "why": "其他权益工具投资公允变动产生的 DTL/DTA 同步计入其他综合收益",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "prereq",
+          "why": "可弥补亏损视同可抵扣暂时性差异确认 DTA",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch19_06": {
+      "id": "acc_ch19_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第四节 新准则热点专题",
+      "title": "租赁业务使用权资产与租赁负债的递延所得税（CAS 解释 16 号）",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18_INTERP16",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch19_03",
+          "type": "prereq",
+          "why": "CAS 解释 16 号是对单项交易初始确认豁免条款的重大修订",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_02",
+          "type": "combo",
+          "why": "直接承接第 15 章承租人使用权资产与租赁负债的初始与后续计量",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch19_07": {
+      "id": "acc_ch19_07",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch19",
+      "section": "第四节 综合验算与合并联动",
+      "title": "所得税费用总额验算与合并报表抵销递延所得税联动",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS18_CAS33",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch19.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch19_04",
+          "type": "prereq",
+          "why": "先掌握完整的当期+递延计算法，再用验算公式做考场复核",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_06",
+          "type": "combo",
+          "why": "直接串联第 27 章合并报表内部交易 DTA 与购买日 DTL",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
     "acc_ch27_01": {
       "id": "acc_ch27_01",
       "status": "active",
@@ -1557,7 +2367,7 @@
           "to": "acc_ch19_02",
           "type": "combo",
           "why": "合并报表内部交易未实现损益必考递延所得税资产（DTA）的确认与转回",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": []
@@ -1801,7 +2611,7 @@
           "to": "acc_ch18_01",
           "type": "cross_subject",
           "why": "会计收入确认中的可变对价（商业折扣）与增值税计税销售额扣减条件存在税会差异",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": [
@@ -1996,28 +2806,6 @@
       "bucket": "kb/buckets/accounting_ch09.json",
       "unlocks": []
     },
-    "acc_ch18_01": {
-      "id": "acc_ch18_01",
-      "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch18",
-      "section": "第一节 收入确认与计量",
-      "title": "收入确认五步法与非现金对价计量",
-      "stars": 3,
-      "bucket": "kb/buckets/accounting_ch18.json",
-      "unlocks": []
-    },
-    "acc_ch19_02": {
-      "id": "acc_ch19_02",
-      "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch19",
-      "section": "第二节 暂时性差异",
-      "title": "与长期股权投资相关的递延所得税确认与豁免",
-      "stars": 3,
-      "bucket": "kb/buckets/accounting_ch19.json",
-      "unlocks": []
-    },
     "acc_ch26_01": {
       "id": "acc_ch26_01",
       "status": "planned",
@@ -2113,6 +2901,27 @@
       "chapter_title": "第14章 金融资产与金融负债计量",
       "node_count": 8,
       "question_count": 8
+    },
+    "kb/buckets/accounting_ch15.json": {
+      "subject": "accounting",
+      "chapter": "ch15",
+      "chapter_title": "第15章 租赁",
+      "node_count": 7,
+      "question_count": 7
+    },
+    "kb/buckets/accounting_ch18.json": {
+      "subject": "accounting",
+      "chapter": "ch18",
+      "chapter_title": "第18章 收入、费用和利润",
+      "node_count": 8,
+      "question_count": 8
+    },
+    "kb/buckets/accounting_ch19.json": {
+      "subject": "accounting",
+      "chapter": "ch19",
+      "chapter_title": "第19章 所得税",
+      "node_count": 7,
+      "question_count": 7
     },
     "kb/buckets/accounting_ch27.json": {
       "subject": "accounting",
