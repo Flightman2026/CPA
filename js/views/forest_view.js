@@ -454,7 +454,7 @@ export async function renderForestView(root, ctx) {
       <div class="card">
         <div class="card-title">
           <span>🎯 按需可视化精讲</span>
-          <span class="tag tag-policy">visual_type: ${node.visual_type}</span>
+          <span class="tag tag-policy">${({ smil: "动态图解", decision_tree: "交互判定树", table: "对比矩阵" }[node.visual_type] || "图解")}</span>
         </div>
         <div id="visualMount"></div>
       </div>
