@@ -1,0 +1,196 @@
+{
+  "subject": "accounting",
+  "chapter": "ch17",
+  "chapter_title": "第17章 所有者权益",
+  "policy_version": "2026_COMPANY_LAW",
+  "nodes": [
+    {
+      "id": "acc_ch17_01",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第一节 实收资本与库存股注销",
+      "title": "回购库存股与注销减资的瀑布冲减顺序",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_COMPANY_LAW",
+      "one_liner": "回购本公司股票按实际支付总额借记【库存股】（所有者权益备抵科目，减少所有者权益！）；注销时按面值借记【股本】，库存股大于股本面值的差额严格按瀑布顺序冲减：【①资本公积——股本溢价 → ②盈余公积 → ③利润分配——未分配利润】（若回购价低于面值，贷方差额全部进【资本公积——股本溢价】！）",
+      "visual_type": "smil",
+      "visual_payload": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 245\" width=\"100%\" height=\"245\"><defs><marker id=\"ts1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker><marker id=\"ts2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"720\" height=\"245\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">回购并注销库存股（溢价回购减资）三级瀑布冲减顺序图</text><rect x=\"22\" y=\"52\" width=\"150\" height=\"116\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"97\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e3a8a\">回购库存股</text><text x=\"97\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">借：库存股 500万</text><text x=\"97\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">  贷：银行存款 500万</text><text x=\"97\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">（已减少所有者权益）</text><rect x=\"210\" y=\"52\" width=\"130\" height=\"116\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"275\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">注销减股本</text><text x=\"275\" y=\"104\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">借：股本 100万</text><text x=\"275\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\">溢价差额 = 400万</text><text x=\"275\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" fill=\"#92400e\">（注销不改变权益总额）</text><rect x=\"378\" y=\"48\" width=\"320\" height=\"124\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"538\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991b1b\">溢价差额 400 万三级顺序冲减（不可跳级！）</text><text x=\"392\" y=\"96\" font-size=\"11\" font-weight=\"bold\" fill=\"#b91c1c\">第1顺位：冲【资本公积——股本溢价】（如仅剩250万）</text><text x=\"392\" y=\"118\" font-size=\"11\" font-weight=\"bold\" fill=\"#b91c1c\">第2顺位：冲【盈余公积】（如仅剩100万）</text><text x=\"392\" y=\"140\" font-size=\"11\" font-weight=\"bold\" fill=\"#b91c1c\">第3顺位：冲【利润分配——未分配利润】（剩余50万）</text><text x=\"392\" y=\"162\" font-size=\"10\" fill=\"#991b1b\">（严禁冲减“资本公积——其他资本公积”！）</text><path d=\"M 172 110 L 207 110\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#ts1)\"/><path d=\"M 340 110 L 375 110\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#ts2)\"/><circle r=\"4.5\" fill=\"#2563eb\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 174 110 L 205 110\"/></circle><circle r=\"4.5\" fill=\"#dc2626\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 342 110 L 373 110\"/></circle><rect x=\"22\" y=\"190\" width=\"676\" height=\"40\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#059669\"/><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#065f46\">高频考点：真正减少所有者权益总额的是【回购时】；【注销库存股】仅仅是所有者权益内部一增一减，所有者权益总额不变！</text></svg>",
+      "key_formulas": [
+        "溢价回购注销冲减顺序：股本（面值）→ 资本公积——股本溢价 → 盈余公积 → 利润分配——未分配利润（绝不冲“其他资本公积”！）"
+      ],
+      "structured_entries": [
+        {
+          "label": "注销100万股库存股（成本500万、面值100万），账面股本溢价仅250万、盈余公积100万，剩余50万冲未分配利润",
+          "lines": [
+            { "dir": "Dr", "account": "股本", "amount": 100, "blankable": true },
+            { "dir": "Dr", "account": "资本公积——股本溢价", "amount": 250, "blankable": true },
+            { "dir": "Dr", "account": "盈余公积", "amount": 100, "blankable": true },
+            { "dir": "Dr", "account": "利润分配——未分配利润", "amount": 50, "blankable": true },
+            { "dir": "Cr", "account": "库存股", "amount": 500, "blankable": false }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "回购 vs 注销两步骤对所有者权益总额的不同影响",
+          "scenario": "甲公司以 6 元/股回购 100 万股普通股（支付 600 万），次月办理注销手续。",
+          "steps": [
+            "步骤 1：回购时借“库存股”600 万、贷“银行存款”600 万 → 所有者权益总额【减少 600 万元】。",
+            "步骤 2：次月注销时借“股本”100 万、“资本公积——股本溢价”500 万，贷“库存股”600 万 → 所有者权益总额【不变（变动 0）】！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【细节红线】冲减资本公积时【只能冲“股本溢价/资本溢价”】，绝对不能冲减“资本公积——其他资本公积”！"
+      ],
+      "links": [
+        { "to": "acc_ch17_02", "type": "combo", "why": "与资本公积、盈余公积补亏及新《公司法》资本公积补亏规则直接衔接" }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch17_01_1",
+          "type": "entry_fill",
+          "stem": "甲上市公司回购本公司普通股 100 万股（每股面值 1 元），支付回购款 400 万元。注销时甲公司账面“资本公积——股本溢价”余额为 180 万元，“资本公积——其他资本公积”余额为 50 万元，“盈余公积”余额为 80 万元。请编制注销库存股的会计分录（单位：万元）：",
+          "account_pool": [
+            "股本",
+            "资本公积——股本溢价",
+            "资本公积——其他资本公积",
+            "盈余公积",
+            "利润分配——未分配利润",
+            "库存股"
+          ],
+          "answer_lines": [
+            { "dir": "Dr", "account": "股本", "amount": 100 },
+            { "dir": "Dr", "account": "资本公积——股本溢价", "amount": 180 },
+            { "dir": "Dr", "account": "盈余公积", "amount": 80 },
+            { "dir": "Dr", "account": "利润分配——未分配利润", "amount": 40 },
+            { "dir": "Cr", "account": "库存股", "amount": 400 }
+          ],
+          "explanation": "注销溢价 300 万元依次冲减股本溢价 180 万、盈余公积 80 万、未分配利润 40 万；绝不可冲减“资本公积——其他资本公积”！"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch17_02",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第二节 资本公积、其他综合收益与留存收益",
+      "title": "新《公司法》资本公积补亏顺序与影响所有者权益总额辨析",
+      "stars": 3,
+      "exam_freq": "近5年考4次（新公司法热点）",
+      "effective_year": 2026,
+      "policy_tag": "2026_COMPANY_LAW",
+      "one_liner": "新《公司法》第 214 条重大突破：允许用【资本公积弥补亏损】，但必须严格遵循先后顺序——先用【任意公积金和法定公积金】弥补，仍不能弥补的，方可使用【资本公积】弥补！且提取盈余公积、盈余公积/资本公积补亏、发放【股票股利】均属于所有者权益内部一增一减，【不影响所有者权益总额】！",
+      "visual_type": "table",
+      "visual_payload": {
+        "title": "常见权益事项对“所有者权益总额”与“留存收益总额”影响对照表",
+        "headers": ["业务事项", "对【所有者权益总额】影响", "对【留存收益总额】影响", "核心账务逻辑"],
+        "rows": [
+          ["宣告分配【现金股利】", "【减少】", "【减少】", "借：利润分配；贷：应付股利（负债增加、权益减少！）"],
+          ["实际发放【股票股利】", "不变（0）", "【减少】", "借：利润分配——转作股本的股利；贷：股本（注：宣告日不做分录，实际发放日才做！）"],
+          ["提取法定/任意盈余公积", "不变（0）", "不变（0）", "未分配利润减少、盈余公积增加，留存收益内部流转"],
+          ["盈余公积弥补亏损", "不变（0）", "不变（0）", "盈余公积减少、未分配利润增加，留存收益内部流转"],
+          ["新《公司法》资本公积补亏", "不变（0）", "【增加】（减少负未分配利润）", "借：资本公积；贷：利润分配——未分配利润（须先用完盈余公积！）"],
+          ["用税前/税后利润弥补亏损", "不变（0）", "不变（0）", "本年净利润自动转入未分配利润自然抵亏，【无需专门做补亏分录】！"]
+        ]
+      },
+      "key_formulas": [
+        "留存收益 = 盈余公积 + 利润分配——未分配利润",
+        "新《公司法》弥补亏损法定顺位：①税前利润（5年）→ ②税后利润 → ③任意/法定盈余公积 → ④资本公积！"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "区分“董事会提议现金股利”与“股东会宣告现金股利”",
+          "scenario": "甲公司董事会 2027 年 3 月提议分配 2026 年现金股利 500 万元，股东会 2027 年 5 月正式批准宣告。",
+          "steps": [
+            "步骤 1：董事会提议分配现金股利属于资产负债表日后【非调整事项】，不确认负债，仅在附注披露。",
+            "步骤 2：2027 年 5 月【股东会批准宣告】当日，借记“利润分配”、贷记“应付股利”500 万元（此时减少 2027 年所有者权益！）。"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】发放【股票股利】在股东会宣告日【不做账务处理】，要等到办妥增资手续实际发放日才借“利润分配”、贷“股本”；而【现金股利】在股东会批准宣告日即借“利润分配”、贷“应付股利”！"
+      ],
+      "links": [
+        { "to": "acc_ch17_01", "type": "prereq", "why": "所有者权益内部流转与增减逻辑一脉相承" },
+        { "to": "acc_ch25_01", "type": "combo", "why": "日后利润分配方案属于经典资产负债表日后非调整事项" }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch17_02_1",
+          "type": "multi_choice",
+          "stem": "下列各项业务中，【不会】引起企业所有者权益总额发生增减变动的有（ ）。",
+          "options": [
+            { "key": "A", "text": "经股东会批准并办妥手续实际发放股票股利", "error_reason": "" },
+            { "key": "B", "text": "按新《公司法》规定在用完盈余公积后使用资本公积弥补以前年度亏损", "error_reason": "" },
+            { "key": "C", "text": "提取法定盈余公积并转增资本", "error_reason": "" },
+            { "key": "D", "text": "经股东会批准宣告分配现金股利", "error_reason": "宣告分配现金股利导致负债（应付股利）增加、未分配利润减少，直接减少所有者权益总额！" }
+          ],
+          "answer": ["A", "B", "C"],
+          "explanation": "A、B、C 均属于所有者权益内部项目一增一减，总额不变；D 项宣告现金股利直接减少所有者权益总额。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch17_03",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第二节 资本公积、其他综合收益与留存收益",
+      "title": "其他综合收益（OCI）全书终极汇总：能转损益 vs 永不转损益",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS30",
+      "one_liner": "全书【不能重分类进损益的 OCI】只有 4 大类（背熟其余皆可转！）：①重新计量【设定受益计划】净负债/净资产变动；②权益法下被投资方【不能转损益的 OCI 份额】；③【其他权益工具投资】公允价值变动；④指定为 FVTPL 金融负债因【企业自身信用风险变动】引起的公允变动！",
+      "visual_type": "table",
+      "visual_payload": {
+        "title": "CPA 全书其他综合收益（OCI）“永不转损益 vs 可以转损益”终极速记表",
+        "headers": ["类别", "具体明细项目（全书完整覆盖）", "最终处置结转去向"],
+        "rows": [
+          ["永不转损益（4 项，必背！）", "①设定受益计划重计量变动；②权益法下不能转损益的 OCI；③其他权益工具投资公允变动；④FVTPL 金融负债自身信用风险变动", "①永远留在 OCI（或转留存收益）；③④处置时直接转【留存收益】（绝不进损益！）"],
+          ["可以重分类进损益（6 项）", "①权益法下可转损益的 OCI；②其他债权投资公允变动及信用减值准备；③金融资产重分类差额；④现金流量套期储备；⑤外币财务报表折算差额；⑥非投转投（自用→公允投房）贷方差额", "处置时全额或按比例转入【投资收益 / 其他业务成本（投房）】进当期损益！"]
+        ]
+      },
+      "key_formulas": [
+        "永不转损益 4 项秒杀口诀：“设定受益 + 他权股 + 自身信用负债 + 权益法跟屁虫（不能转部分）”！"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "一站式筛选利润表“不能重分类进损益的其他综合收益”",
+          "scenario": "甲公司本年发生 4 笔 OCI：①其他债权投资公允涨 50 万；②其他权益工具投资公允涨 80 万；③设定受益计划精算损失 20 万；④外币报表折算差额 +30 万。",
+          "steps": [
+            "步骤 1：①其他债权投资（+50 万）与④外币报表折算差额（+30 万）均属【以后会计期间将重分类进损益】的 OCI。",
+            "步骤 2：②其他权益工具投资（+80 万）与③设定受益计划精算损失（-20 万）属【不能重分类进损益】的 OCI（净额 +60 万元）！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】自用房地产转为公允价值模式投资性房地产产生的“其他综合收益”，以后处置投房时转入【其他业务成本】（属于损益类科目！），因此它是【可以重分类进损益的 OCI】！"
+      ],
+      "links": [
+        { "to": "acc_ch05_05", "type": "combo", "why": "投房转换日 OCI 处置时转入其他业务成本（进损益）" },
+        { "to": "acc_ch09_03", "type": "combo", "why": "设定受益计划重计量变动属典型永不转损益的 OCI" },
+        { "to": "acc_ch14_04", "type": "combo", "why": "其他权益工具投资公允变动处置时转留存收益（永不转损益）" }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch17_03_1",
+          "type": "multi_choice",
+          "stem": "下列各项其他综合收益（OCI）项目中，在以后会计期间满足规定条件时【不能】重分类进损益的有（ ）。",
+          "options": [
+            { "key": "A", "text": "重新计量设定受益计划净负债产生的精算利得或损失", "error_reason": "" },
+            { "key": "B", "text": "指定为以公允价值计量且其变动计入其他综合收益的非交易性权益工具投资（其他权益工具投资）的公允价值变动", "error_reason": "" },
+            { "key": "C", "text": "指定为以公允价值计量且其变动计入当期损益的金融负债因企业自身信用风险变动引起的公允价值变动", "error_reason": "" },
+            { "key": "D", "text": "自用写字楼转为公允价值模式投资性房地产时转换日公允价值高于账面价值的差额", "error_reason": "该项 OCI 在处置投资性房地产时转入“其他业务成本”（进损益），属于可重分类进损益的 OCI！" }
+          ],
+          "answer": ["A", "B", "C"],
+          "explanation": "A、B、C 均属于以后会计期间永不重分类进损益的 OCI；D 项处置时转入其他业务成本，属于可重分类进损益的 OCI。"
+        }
+      ]
+    }
+  ]
+}

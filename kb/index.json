@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 17:25:04",
+  "generated_at": "2026-12-28 17:42:43",
   "version": "2026.1",
   "stats": {
-    "active_buckets": 17,
-    "active_nodes": 109,
-    "planned_nodes": 6,
-    "total_questions": 111,
-    "unlocks_edges": 82
+    "active_buckets": 31,
+    "active_nodes": 167,
+    "planned_nodes": 5,
+    "total_questions": 169,
+    "unlocks_edges": 113
   },
   "subjects": [
     {
@@ -14,14 +14,19 @@
       "name": "会计",
       "short": "会",
       "color": "#2563eb",
-      "active_node_count": 101,
+      "active_node_count": 159,
       "chapters": [
         {
           "id": "ch01",
           "title": "第01章 总论",
           "bucket": "kb/buckets/accounting_ch01.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch01_01",
+            "acc_ch01_02",
+            "acc_ch01_03",
+            "acc_ch01_04"
+          ]
         },
         {
           "id": "ch02",
@@ -178,8 +183,13 @@
           "id": "ch13",
           "title": "第13章 金融工具",
           "bucket": "kb/buckets/accounting_ch13.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch13_01",
+            "acc_ch13_02",
+            "acc_ch13_03",
+            "acc_ch13_04"
+          ]
         },
         {
           "id": "ch14",
@@ -216,15 +226,24 @@
           "id": "ch16",
           "title": "第16章 持有待售的非流动资产、处置组和终止经营",
           "bucket": "kb/buckets/accounting_ch16.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch16_01",
+            "acc_ch16_02",
+            "acc_ch16_03",
+            "acc_ch16_04"
+          ]
         },
         {
           "id": "ch17",
           "title": "第17章 所有者权益",
           "bucket": "kb/buckets/accounting_ch17.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch17_01",
+            "acc_ch17_02",
+            "acc_ch17_03"
+          ]
         },
         {
           "id": "ch18",
@@ -261,50 +280,87 @@
           "id": "ch20",
           "title": "第20章 非货币性资产交换",
           "bucket": "kb/buckets/accounting_ch20.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch20_01",
+            "acc_ch20_02",
+            "acc_ch20_03",
+            "acc_ch20_04"
+          ]
         },
         {
           "id": "ch21",
           "title": "第21章 债务重组",
           "bucket": "kb/buckets/accounting_ch21.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch21_01",
+            "acc_ch21_02",
+            "acc_ch21_03",
+            "acc_ch21_04",
+            "acc_ch21_05"
+          ]
         },
         {
           "id": "ch22",
           "title": "第22章 外币折算",
           "bucket": "kb/buckets/accounting_ch22.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch22_01",
+            "acc_ch22_02",
+            "acc_ch22_03",
+            "acc_ch22_04"
+          ]
         },
         {
           "id": "ch23",
           "title": "第23章 财务报告",
           "bucket": "kb/buckets/accounting_ch23.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch23_01",
+            "acc_ch23_02",
+            "acc_ch23_03",
+            "acc_ch23_04"
+          ]
         },
         {
           "id": "ch24",
           "title": "第24章 会计政策、会计估计及其变更和差错更正",
           "bucket": "kb/buckets/accounting_ch24.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch24_01",
+            "acc_ch24_02",
+            "acc_ch24_03",
+            "acc_ch24_04"
+          ]
         },
         {
           "id": "ch25",
           "title": "第25章 资产负债表日后事项",
           "bucket": "kb/buckets/accounting_ch25.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch25_01",
+            "acc_ch25_02",
+            "acc_ch25_03",
+            "acc_ch25_04"
+          ]
         },
         {
           "id": "ch26",
           "title": "第26章 企业合并",
           "bucket": "kb/buckets/accounting_ch26.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch26_01",
+            "acc_ch26_02",
+            "acc_ch26_03",
+            "acc_ch26_04",
+            "acc_ch26_05"
+          ]
         },
         {
           "id": "ch27",
@@ -326,22 +382,38 @@
           "id": "ch28",
           "title": "第28章 每股收益",
           "bucket": "kb/buckets/accounting_ch28.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch28_01",
+            "acc_ch28_02",
+            "acc_ch28_03",
+            "acc_ch28_04"
+          ]
         },
         {
           "id": "ch29",
           "title": "第29章 公允价值计量",
           "bucket": "kb/buckets/accounting_ch29.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch29_01",
+            "acc_ch29_02",
+            "acc_ch29_03",
+            "acc_ch29_04"
+          ]
         },
         {
           "id": "ch30",
           "title": "第30章 政府及民间非营利组织会计",
           "bucket": "kb/buckets/accounting_ch30.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch30_01",
+            "acc_ch30_02",
+            "acc_ch30_03",
+            "acc_ch30_04",
+            "acc_ch30_05"
+          ]
         }
       ]
     },
@@ -709,6 +781,132 @@
     }
   ],
   "nodes": {
+    "acc_ch01_01": {
+      "id": "acc_ch01_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch01",
+      "section": "第一节 会计基本假设与会计基础",
+      "title": "会计信息质量八大要求（实质重于形式、谨慎性与可比性）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS_BASIC",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch01.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch01_02",
+          "type": "combo",
+          "why": "理解信息质量要求后，精准界定六大会计要素与利得损失",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch01_02",
+          "why": "会计要素定义与质量要求共同构成概念框架基石"
+        },
+        {
+          "from": "acc_ch01_04",
+          "why": "可持续信息披露质量要求与财务报告信息质量要求一脉相承"
+        },
+        {
+          "from": "acc_ch13_03",
+          "why": "金融资产转移终止确认是“实质重于形式”原则的极致体现"
+        }
+      ]
+    },
+    "acc_ch01_02": {
+      "id": "acc_ch01_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch01",
+      "section": "第二节 会计要素及其确认与计量",
+      "title": "利得与损失（直接进损益 vs 直接进所有者权益 OCI）辨析",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS_BASIC",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch01.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch01_01",
+          "type": "prereq",
+          "why": "会计要素定义与质量要求共同构成概念框架基石",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch01_03": {
+      "id": "acc_ch01_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch01",
+      "section": "第二节 会计要素及其确认与计量",
+      "title": "五大会计计量属性（历史成本、重置成本、可变现净值、现值、公允价值）",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS_BASIC",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch01.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch29_01",
+          "type": "combo",
+          "why": "公允价值计量属性的有序交易、主要市场与三层级估值详见第29章",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch29_01",
+          "why": "公允价值是第 1 章五大计量属性之一"
+        }
+      ]
+    },
+    "acc_ch01_04": {
+      "id": "acc_ch01_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch01",
+      "section": "第三节 财务报告目标与可持续信息披露",
+      "title": "财务报告目标（受托责任观 + 决策有用观）与可持续信息披露准则",
+      "stars": 1,
+      "exam_freq": "近5年考1次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CSDS",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch01.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch01_01",
+          "type": "prereq",
+          "why": "可持续信息披露质量要求与财务报告信息质量要求一脉相承",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
     "acc_ch02_01": {
       "id": "acc_ch02_01",
       "status": "active",
@@ -1783,7 +1981,7 @@
           "to": "acc_ch26_01",
           "type": "prereq",
           "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": []
@@ -2929,6 +3127,125 @@
       ],
       "unlocks": []
     },
+    "acc_ch13_01": {
+      "id": "acc_ch13_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch13",
+      "section": "第一节 金融负债与权益工具的区分",
+      "title": "金融负债 vs 权益工具核心判别（无条件避免交付现金 + 固定换固定！）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS37",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch13.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch08_05",
+          "type": "combo",
+          "why": "可转换公司债券正是同时含金融负债成分与权益工具成分的复合金融工具",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_01",
+          "type": "contrast",
+          "why": "第13章站【发行方】分金融负债与权益工具，第14章站【投资方】分三类金融资产",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch13_02",
+          "why": "特殊金融工具是在一般负债/权益划分规则之上的个表例外与合表回归"
+        }
+      ]
+    },
+    "acc_ch13_02": {
+      "id": "acc_ch13_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch13",
+      "section": "第一节 金融负债与权益工具的区分",
+      "title": "特殊金融工具（可回售工具/清算义务工具）的个表权益 vs 合表负债",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS37",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch13.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch13_01",
+          "type": "prereq",
+          "why": "特殊金融工具是在一般负债/权益划分规则之上的个表例外与合表回归",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch13_03": {
+      "id": "acc_ch13_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch13",
+      "section": "第二节 金融资产转移的终止确认",
+      "title": "金融资产转移终止确认三步法（风险报酬转移 + 继续涉入）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS23",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch13.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch01_01",
+          "type": "prereq",
+          "why": "金融资产转移终止确认是“实质重于形式”原则的极致体现",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch13_04": {
+      "id": "acc_ch13_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch13",
+      "section": "第三节 套期会计基础",
+      "title": "套期会计三分类（公允价值套期 vs 现金流量套期 vs 境外净投资套期）",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS24",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch13.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_04",
+          "type": "combo",
+          "why": "套期其他权益工具投资时套期工具同步进 OCI 的例外直接衔接第14章",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
     "acc_ch14_01": {
       "id": "acc_ch14_01",
       "status": "active",
@@ -3461,6 +3778,244 @@
           "to": "acc_ch15_02",
           "type": "prereq",
           "why": "售后租回构成销售后，卖方兼承租人后续按承租人常规模型摊销负债与折旧",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch16_01": {
+      "id": "acc_ch16_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch16",
+      "section": "第一节 持有待售的非流动资产和处置组",
+      "title": "划分为持有待售类别的两大硬条件与例外豁免",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS42",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch16.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch16_02",
+          "type": "combo",
+          "why": "划归持有待售类别后立即进入停提折旧与减值计量环节",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_05",
+          "type": "combo",
+          "why": "与合并报表处置子公司丧失控制权一揽子交易深度衔接",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch16_02",
+          "why": "先满足持有待售划分条件，再适用停提折旧与减值转回封顶规则"
+        },
+        {
+          "from": "acc_ch16_04",
+          "why": "终止经营通常以独立组成部分已处置或划归持有待售为前提"
+        }
+      ]
+    },
+    "acc_ch16_02": {
+      "id": "acc_ch16_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch16",
+      "section": "第一节 持有待售的非流动资产和处置组",
+      "title": "持有待售计量：停提折旧、减值转回上限与商誉永不转回",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS42",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch16.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch16_01",
+          "type": "prereq",
+          "why": "先满足持有待售划分条件，再适用停提折旧与减值转回封顶规则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_04",
+          "type": "contrast",
+          "why": "对比常规资产组减值（永不转回）与持有待售处置组（非商誉划归后减值可转回）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch16_03",
+          "why": "退出计量以退出前持有待售资产账面价值为调整起点"
+        }
+      ]
+    },
+    "acc_ch16_03": {
+      "id": "acc_ch16_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch16",
+      "section": "第一节 持有待售的非流动资产和处置组",
+      "title": "不再继续划分为持有待售时的重新计量（“假定未划归账面 vs 可收回金额”孰低）",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS42",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch16.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch16_02",
+          "type": "prereq",
+          "why": "退出计量以退出前持有待售资产账面价值为调整起点",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch16_04": {
+      "id": "acc_ch16_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch16",
+      "section": "第二节 终止经营的列报",
+      "title": "终止经营认定三要件与利润表追溯重述规则",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS42",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch16.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch16_01",
+          "type": "prereq",
+          "why": "终止经营通常以独立组成部分已处置或划归持有待售为前提",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch17_01": {
+      "id": "acc_ch17_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第一节 实收资本与库存股注销",
+      "title": "回购库存股与注销减资的瀑布冲减顺序",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_COMPANY_LAW",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch17.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch17_02",
+          "type": "combo",
+          "why": "与资本公积、盈余公积补亏及新《公司法》资本公积补亏规则直接衔接",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch17_02",
+          "why": "所有者权益内部流转与增减逻辑一脉相承"
+        }
+      ]
+    },
+    "acc_ch17_02": {
+      "id": "acc_ch17_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第二节 资本公积、其他综合收益与留存收益",
+      "title": "新《公司法》资本公积补亏顺序与影响所有者权益总额辨析",
+      "stars": 3,
+      "exam_freq": "近5年考4次（新公司法热点）",
+      "effective_year": 2026,
+      "policy_tag": "2026_COMPANY_LAW",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch17.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch17_01",
+          "type": "prereq",
+          "why": "所有者权益内部流转与增减逻辑一脉相承",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch25_01",
+          "type": "combo",
+          "why": "日后利润分配方案属于经典资产负债表日后非调整事项",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch17_03": {
+      "id": "acc_ch17_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch17",
+      "section": "第二节 资本公积、其他综合收益与留存收益",
+      "title": "其他综合收益（OCI）全书终极汇总：能转损益 vs 永不转损益",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS30",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch17.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_05",
+          "type": "combo",
+          "why": "投房转换日 OCI 处置时转入其他业务成本（进损益）",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch09_03",
+          "type": "combo",
+          "why": "设定受益计划重计量变动属典型永不转损益的 OCI",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_04",
+          "type": "combo",
+          "why": "其他权益工具投资公允变动处置时转留存收益（永不转损益）",
           "target_status": "active"
         }
       ],
@@ -4015,6 +4570,986 @@
       ],
       "unlocks": []
     },
+    "acc_ch20_01": {
+      "id": "acc_ch20_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch20",
+      "section": "第一节 非货币性资产交换的认定",
+      "title": "非货币性资产界定与 25% 补价比例测试",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS7",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch20.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch20_02",
+          "type": "combo",
+          "why": "通过适用范围与 25% 测试后，立即判定采用公允价值模式还是账面价值模式",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch20_02",
+          "why": "先确认适用 CAS 7，再按是否具备商业实质及公允可靠性分流双模式"
+        }
+      ]
+    },
+    "acc_ch20_02": {
+      "id": "acc_ch20_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch20",
+      "section": "第二节 非货币性资产交换的确认和计量",
+      "title": "公允价值模式 vs 账面价值模式（换入成本与损益双轨）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS7",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch20.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch20_01",
+          "type": "prereq",
+          "why": "先确认适用 CAS 7，再按是否具备商业实质及公允可靠性分流双模式",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch20_03",
+          "type": "combo",
+          "why": "涉及同时换入多项资产时，在算出总成本后需按公允比例二次分配",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch20_03",
+          "why": "先算出换入资产总成本，再执行多项资产分配规则"
+        },
+        {
+          "from": "acc_ch20_04",
+          "why": "跨期交割仍按公允或账面模式确定换入成本与换出损益"
+        }
+      ]
+    },
+    "acc_ch20_03": {
+      "id": "acc_ch20_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch20",
+      "section": "第二节 非货币性资产交换的确认和计量",
+      "title": "同时换入多项资产的成本分配（金融资产先吃公允、其余按比例分！）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS7",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch20.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch20_02",
+          "type": "prereq",
+          "why": "先算出换入资产总成本，再执行多项资产分配规则",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch20_04": {
+      "id": "acc_ch20_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch20",
+      "section": "第二节 非货币性资产交换的确认和计量",
+      "title": "非货币性资产交换的终止确认与换入资产确认时点不同步处理",
+      "stars": 2,
+      "exam_freq": "近5年考2次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS7",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch20.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch20_02",
+          "type": "prereq",
+          "why": "跨期交割仍按公允或账面模式确定换入成本与换出损益",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch21_01": {
+      "id": "acc_ch21_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch21",
+      "section": "第一节 债务重组的定义和方式",
+      "title": "新 CAS 12 债务重组范围（不再要求“财务困难+让步”！）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS12",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch21.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch21_02",
+          "type": "combo",
+          "why": "确认适用 CAS 12 后，立即进入以资产清偿债务的双视角核算",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch21_02",
+          "why": "适用 CAS 12 后，按资产性质精准分流债权人与债务人科目"
+        }
+      ]
+    },
+    "acc_ch21_02": {
+      "id": "acc_ch21_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch21",
+      "section": "第二节 债务重组的会计处理",
+      "title": "以资产清偿债务：债权人（放弃债权公允）vs 债务人（其他收益 vs 投资收益）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS12",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch21.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch21_01",
+          "type": "prereq",
+          "why": "适用 CAS 12 后，按资产性质精准分流债权人与债务人科目",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch21_03",
+          "type": "combo",
+          "why": "债转股与修改其他条款同样遵循债务人进投资收益的金融工具逻辑",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch21_05",
+          "why": "组合方式直接叠加资产清偿与金融资产优先入账规则"
+        }
+      ]
+    },
+    "acc_ch21_03": {
+      "id": "acc_ch21_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch21",
+      "section": "第二节 债务重组的会计处理",
+      "title": "将债务转为权益工具（债转股）双视角处理",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS12",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch21.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch21_02",
+          "type": "contrast",
+          "why": "对比非金融资产抵债（其他收益）与债转股（投资收益）的损益科目差异",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch21_04": {
+      "id": "acc_ch21_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch21",
+      "section": "第二节 债务重组的会计处理",
+      "title": "修改其他条款（10% 实质性修改测试：终止确认 vs 仅调账面）",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS12",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch21.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch21_03",
+          "type": "combo",
+          "why": "修改条款与债转股同样统一通过“投资收益”确认重组利得或损失",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch21_05": {
+      "id": "acc_ch21_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch21",
+      "section": "第二节 债务重组的会计处理",
+      "title": "组合方式债务重组（债权人受让多项资产分配顺序）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS12",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch21.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch21_02",
+          "type": "prereq",
+          "why": "组合方式直接叠加资产清偿与金融资产优先入账规则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch20_03",
+          "type": "contrast",
+          "why": "与非货币性资产交换多项换入“先金融公允、余下按比例”逻辑高度一致",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch22_01": {
+      "id": "acc_ch22_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch22",
+      "section": "第一节 记账本位币的确定",
+      "title": "记账本位币选定与变更（变更当日即期汇率统一折算，零汇兑差额！）",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS19",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch22.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch22_02",
+          "type": "combo",
+          "why": "初始折算入账后，资产负债表日须区分货币性与非货币性项目重估汇兑差额",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch22_02": {
+      "id": "acc_ch22_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch22",
+      "section": "第二节 外币交易的会计处理",
+      "title": "期末外币货币性 vs 非货币性项目汇兑差额去向（财务费用 vs 减值 vs OCI）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS19",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch22.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch14_04",
+          "type": "combo",
+          "why": "与金融工具第14章其他债权投资 vs 其他权益工具投资深度联动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch22_03": {
+      "id": "acc_ch22_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch22",
+      "section": "第三节 外币财务报表折算",
+      "title": "外币财务报表折算汇率规则与处置境外经营 OCI 结转",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS19",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch22.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_05",
+          "type": "combo",
+          "why": "与合并报表处置子公司丧失/不丧失控制权的 OCI 结转规则精准一致",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch22_04": {
+      "id": "acc_ch22_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch22",
+      "section": "第三节 外币财务报表折算",
+      "title": "恶性通货膨胀经济中境外经营财务报表的重述与折算",
+      "stars": 1,
+      "exam_freq": "近5年考1次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS19",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch22.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch22_03",
+          "type": "contrast",
+          "why": "对比正常经济与恶性通胀经济境外经营折算汇率的特殊例外",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch23_01": {
+      "id": "acc_ch23_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch23",
+      "section": "第一节 资产负债表",
+      "title": "流动性划分标准（1年或正常营业周期）与负债重分类红线",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS30",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch23.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch25_01",
+          "type": "combo",
+          "why": "日后展期协议与违约豁免属于资产负债表日后非调整事项",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_03",
+          "type": "combo",
+          "why": "递延所得税资产/负债永远列报为非流动，且特定条件下可净额列示",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch23_02": {
+      "id": "acc_ch23_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch23",
+      "section": "第二节 利润表",
+      "title": "营业利润口径与三大高频损益科目辨析（其他收益/资产处置收益/营业外）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS30",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch23.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch17_03",
+          "type": "combo",
+          "why": "利润表下半部列示其他综合收益（能否重分类进损益）与综合收益总额",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch23_03",
+          "type": "combo",
+          "why": "利润表净利润是现金流量表间接法的起点",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch23_03",
+          "why": "净利润是间接法编制的起点"
+        }
+      ]
+    },
+    "acc_ch23_03": {
+      "id": "acc_ch23_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch23",
+      "section": "第三节 现金流量表",
+      "title": "现金流量表三大活动分类与间接法（净利润→经营现金净流量）调节图",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS31",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch23.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch23_02",
+          "type": "prereq",
+          "why": "净利润是间接法编制的起点",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_02",
+          "type": "combo",
+          "why": "承租人支付租赁负债本金和利息归筹资活动，短期/低价值租赁归经营活动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch23_04": {
+      "id": "acc_ch23_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch23",
+      "section": "第四节 附注披露与中期报告",
+      "title": "关联方关系的严格界定（是 vs 不是）与中期报告独立观",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS36_32",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch23.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_01",
+          "type": "combo",
+          "why": "合并范围以“控制”为核心，关联方范围在此基础上扩展至共同控制与重大影响",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch24_01": {
+      "id": "acc_ch24_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第一节 会计政策与会计估计变更划分",
+      "title": "会计政策变更 vs 会计估计变更 vs 非变更判定树",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch24.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_02",
+          "type": "combo",
+          "why": "定性为会计政策变更后进入追溯调整法计算",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch05_04",
+          "type": "combo",
+          "why": "投资性房地产成本模式转公允模式是追溯调整法的头号真题载体",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch24_02",
+          "why": "先准确识别为会计政策变更，再决定是否适用追溯调整法"
+        },
+        {
+          "from": "acc_ch24_03",
+          "why": "先界定为会计估计变更再适用未来适用法"
+        }
+      ]
+    },
+    "acc_ch24_02": {
+      "id": "acc_ch24_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第一节 会计政策变更的追溯调整法",
+      "title": "会计政策变更追溯调整法：累积影响数与期初留存收益传导流",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch24.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_01",
+          "type": "prereq",
+          "why": "先准确识别为会计政策变更，再决定是否适用追溯调整法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch24_04",
+          "type": "combo",
+          "why": "与前期差错更正使用“以前年度损益调整”形成鲜明对照",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch24_03": {
+      "id": "acc_ch24_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第二节 会计估计变更",
+      "title": "会计估计变更的未来适用法与累积影响数不切实可行兜底",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch24.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_01",
+          "type": "prereq",
+          "why": "先界定为会计估计变更再适用未来适用法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch03_03",
+          "type": "combo",
+          "why": "固定资产折旧复核属于最典型的会计估计变更",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch24_04": {
+      "id": "acc_ch24_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第三节 前期差错更正",
+      "title": "前期重要差错追溯重述法：“以前年度损益调整”科目闭环与所得税联动",
+      "stars": 3,
+      "exam_freq": "近5年考5次（综合题核心）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch24.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_02",
+          "type": "combo",
+          "why": "对比政策变更（不用以前年度损益调整）与前期差错（必用以前年度损益调整）",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch25_02",
+          "type": "combo",
+          "why": "资产负债表日后发现前期差错同样走“以前年度损益调整”闭环",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch25_01": {
+      "id": "acc_ch25_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch25",
+      "section": "第一节 日后事项界定与分类",
+      "title": "日后事项涵盖期间与调整事项 vs 非调整事项黄金判定树",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS29",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch25.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch25_02",
+          "type": "combo",
+          "why": "判定为调整事项后进入双年度账务与所得税双轨处理",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch17_02",
+          "type": "combo",
+          "why": "日后利润分配方案属于最常考的非调整事项",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch25_02",
+          "why": "先界定为调整事项，再按汇算清缴前后执行所得税双轨"
+        },
+        {
+          "from": "acc_ch25_04",
+          "why": "非调整事项判定逻辑承接自第一节"
+        }
+      ]
+    },
+    "acc_ch25_02": {
+      "id": "acc_ch25_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch25",
+      "section": "第二节 日后调整事项的会计处理",
+      "title": "日后调整事项双年度账务传导（汇算清缴前后所得税双轨）",
+      "stars": 3,
+      "exam_freq": "近5年考5次（综合题压轴）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS29",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch25.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch25_01",
+          "type": "prereq",
+          "why": "先界定为调整事项，再按汇算清缴前后执行所得税双轨",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "combo",
+          "why": "预计负债与坏账准备的暂时性差异在日后调整中高频联动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch25_03",
+          "why": "基于双年度账务传导机制处理具体业务"
+        }
+      ]
+    },
+    "acc_ch25_03": {
+      "id": "acc_ch25_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch25",
+      "section": "第二节 四大典型日后调整事项精讲",
+      "title": "四大典型日后调整事项与报表项目精准调整对照",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS29",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch25.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch25_02",
+          "type": "prereq",
+          "why": "基于双年度账务传导机制处理具体业务",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch24_04",
+          "type": "combo",
+          "why": "日后发现前期差错与第 24 章前期差错更正共用一套机制",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch25_04": {
+      "id": "acc_ch25_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch25",
+      "section": "第三节 日后非调整事项",
+      "title": "高频日后非调整事项清单与附注披露要求",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS29",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch25.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch25_01",
+          "type": "prereq",
+          "why": "非调整事项判定逻辑承接自第一节",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch28_04",
+          "type": "combo",
+          "why": "日后资本公积转增股本须重新计算各列报期间每股收益",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch26_01": {
+      "id": "acc_ch26_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第一节 企业合并概述",
+      "title": "同一控制与非同一控制企业合并的界定及购买日确定",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS20",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch07_02",
+          "type": "combo",
+          "why": "界定同控与非同控后，直接决定长期股权投资初始入账是走账面法还是公允法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch26_02",
+          "type": "combo",
+          "why": "直接进入同一控制与非同一控制双轨账务处理对比",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch07_02",
+          "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性"
+        },
+        {
+          "from": "acc_ch26_02",
+          "why": "先界定同控与非同控，再套用双轨法"
+        },
+        {
+          "from": "acc_ch26_04",
+          "why": "先判断壳公司是否构成“业务”，决定反向购买是确认商誉还是按权益性交易调资本公积"
+        },
+        {
+          "from": "acc_ch27_02",
+          "why": "明确购买日与非同控属性是合并商誉计算的前提"
+        }
+      ]
+    },
+    "acc_ch26_02": {
+      "id": "acc_ch26_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第二节 同一控制 vs 非同一控制核心账务对比",
+      "title": "同一控制（权益结合法）vs 非同一控制（购买法）双轨对比",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS20",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch26_01",
+          "type": "prereq",
+          "why": "先界定同控与非同控，再套用双轨法",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_02",
+          "type": "combo",
+          "why": "非同一控制合并商誉与评估增值递延所得税直接进入合并报表抵销分录",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch26_03",
+          "why": "购买日或有对价公允价值直接计入非同控合并成本与初始商誉"
+        }
+      ]
+    },
+    "acc_ch26_03": {
+      "id": "acc_ch26_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第三节 非同一控制下企业合并的特殊处理",
+      "title": "非同一控制下的或有对价（业绩对赌：金融工具 vs 权益工具）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS20",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch26_02",
+          "type": "prereq",
+          "why": "购买日或有对价公允价值直接计入非同控合并成本与初始商誉",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch26_04": {
+      "id": "acc_ch26_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第三节 反向购买的会计处理",
+      "title": "反向购买（借壳上市：法律子公司为会计购买方！）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS20",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch26_01",
+          "type": "prereq",
+          "why": "先判断壳公司是否构成“业务”，决定反向购买是确认商誉还是按权益性交易调资本公积",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch26_05": {
+      "id": "acc_ch26_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch26",
+      "section": "第三节 购买子公司少数股权与不丧失控制权处置",
+      "title": "不丧失控制权的股权变动（权益性交易：绝不调商誉、差额进资本公积！）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS20",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch26.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch27_05",
+          "type": "combo",
+          "why": "与合并报表第27章特殊交易（步步为营/不丧控处置）完全衔接",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
     "acc_ch27_01": {
       "id": "acc_ch27_01",
       "status": "active",
@@ -4082,7 +5617,7 @@
           "to": "acc_ch26_01",
           "type": "prereq",
           "why": "明确购买日与非同控属性是合并商誉计算的前提",
-          "target_status": "planned"
+          "target_status": "active"
         },
         {
           "to": "acc_ch27_03",
@@ -4306,6 +5841,438 @@
           "to": "acc_ch27_02",
           "type": "prereq",
           "why": "需先准确掌握购买日持续计算可辨认净资产与原商誉基数",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch28_01": {
+      "id": "acc_ch28_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch28",
+      "section": "第一节 基本每股收益",
+      "title": "基本每股收益分子（扣优先股/永续债股利）与分母时间权数",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS34",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch28.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch28_02",
+          "type": "combo",
+          "why": "基本每股收益是判断潜在普通股是否具有稀释性的比较基准",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch13_02",
+          "type": "combo",
+          "why": "分类为权益工具的优先股/永续债股利从基本每股收益分子中扣除",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch28_02",
+          "why": "以基本每股收益为基准逐级测试稀释性"
+        },
+        {
+          "from": "acc_ch28_04",
+          "why": "在基本每股收益加权股数基础上应用追溯重算"
+        }
+      ]
+    },
+    "acc_ch28_02": {
+      "id": "acc_ch28_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch28",
+      "section": "第二节 稀释每股收益",
+      "title": "稀释每股收益：可转债/认股权证/股份期权增量股与稀释排序阶梯",
+      "stars": 3,
+      "exam_freq": "近5年考5次（计算题必考）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS34",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch28.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch28_01",
+          "type": "prereq",
+          "why": "以基本每股收益为基准逐级测试稀释性",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch10_02",
+          "type": "combo",
+          "why": "股票期权尚未确认的股份支付成本须计入调整后行权价格",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch28_03",
+          "why": "限制性股票稀释 EPS 沿用期权库藏股法逻辑"
+        }
+      ]
+    },
+    "acc_ch28_03": {
+      "id": "acc_ch28_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch28",
+      "section": "第二节 限制性股票的每股收益",
+      "title": "限制性股票在等待期内的基本与稀释每股收益双轨公式",
+      "stars": 3,
+      "exam_freq": "近5年考4次（近年高频难点）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS34",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch28.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch28_02",
+          "type": "prereq",
+          "why": "限制性股票稀释 EPS 沿用期权库藏股法逻辑",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch10_04",
+          "type": "combo",
+          "why": "与第 10 章限制性股票库存股回购义务和现金股利会计处理直接衔接",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch28_04": {
+      "id": "acc_ch28_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch28",
+      "section": "第三节 每股收益的列报与重新计算",
+      "title": "派发股票股利、资本公积转增、拆股、并股与配股的追溯重算",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS34",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch28.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch28_01",
+          "type": "prereq",
+          "why": "在基本每股收益加权股数基础上应用追溯重算",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch25_04",
+          "type": "combo",
+          "why": "日后派发股票股利虽属非调整事项，但须重算每股收益",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch29_01": {
+      "id": "acc_ch29_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch29",
+      "section": "第一节 公允价值概述与市场选择",
+      "title": "公允价值核心定义（有序交易+脱手价格）与主要市场/最有利市场判定树",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS39",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch29.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch01_03",
+          "type": "prereq",
+          "why": "公允价值是第 1 章五大计量属性之一",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch29_02",
+          "type": "combo",
+          "why": "深入对比交易费用与运输费用的不同性质",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch29_02",
+          "why": "衔接主要市场与最有利市场判定规则"
+        }
+      ]
+    },
+    "acc_ch29_02": {
+      "id": "acc_ch29_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch29",
+      "section": "第二节 公允价值计量要求",
+      "title": "交易费用 vs 运输费用对公允价值计量的本质区分",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS39",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch29.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch29_01",
+          "type": "prereq",
+          "why": "衔接主要市场与最有利市场判定规则",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch29_03": {
+      "id": "acc_ch29_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch29",
+      "section": "第二节 非金融资产与负债的公允价值",
+      "title": "非金融资产的最佳用途、估值前提与负债不履约风险",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS39",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch29.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch29_04",
+          "type": "combo",
+          "why": "确定估值前提后选择合适的估值技术与输入值层级",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch29_04",
+          "why": "确定资产/负债估值前提后选择估值技术与输入值层次"
+        }
+      ]
+    },
+    "acc_ch29_04": {
+      "id": "acc_ch29_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch29",
+      "section": "第三节 估值技术与公允价值层次",
+      "title": "三大估值技术（市场法/收益法/成本法）与公允价值三层级判定",
+      "stars": 3,
+      "exam_freq": "近5年考5次（必考客观题）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS39",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch29.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch29_03",
+          "type": "prereq",
+          "why": "确定资产/负债估值前提后选择估值技术与输入值层次",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch24_01",
+          "type": "combo",
+          "why": "公允价值估值技术变更属于会计估计变更",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch30_01": {
+      "id": "acc_ch30_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第一节 政府会计概述",
+      "title": "政府会计“双功能+双基础+平行记账”核心双轨架构图",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch30.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_02",
+          "type": "combo",
+          "why": "国库集中支付是双轨平行记账的最核心实务场景",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch30_02",
+          "why": "国库集中支付严格遵循财务与预算平行记账原则"
+        }
+      ]
+    },
+    "acc_ch30_02": {
+      "id": "acc_ch30_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第二节 国库集中支付业务",
+      "title": "财政直接支付 vs 财政授权支付及年终预算结余资金流转图",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch30.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_01",
+          "type": "prereq",
+          "why": "国库集中支付严格遵循财务与预算平行记账原则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch30_03",
+          "type": "combo",
+          "why": "财政拨款收支年末单独结转至“财政拨款结转/结余”，绝不参与非财政结余分配",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch30_03",
+          "why": "衔接财政拨款收入与非财政收入的年末结转"
+        }
+      ]
+    },
+    "acc_ch30_03": {
+      "id": "acc_ch30_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第二节 政府单位预算结转结余与净资产",
+      "title": "财务会计“本期盈余→累计盈余”与预算会计“两大结余隔离”",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch30.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_02",
+          "type": "prereq",
+          "why": "衔接财政拨款收入与非财政收入的年末结转",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch30_04": {
+      "id": "acc_ch30_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第三节 民间非营利组织会计",
+      "title": "民间非营利组织：限定性 vs 非限定性净资产及受托代理业务判定树",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_NPO_ACC",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch30.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_05",
+          "type": "combo",
+          "why": "结合捐赠承诺、劳务捐赠与会费收入的特殊确认规则",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch30_05",
+          "why": "基于限定性与非限定性净资产划分逻辑处理具体捐赠与会费业务"
+        }
+      ]
+    },
+    "acc_ch30_05": {
+      "id": "acc_ch30_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第三节 民间非营利组织捐赠与会费收入",
+      "title": "捐赠承诺、劳务捐赠、会费收入与注册会计师必考细则",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_NPO_ACC",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch30.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_04",
+          "type": "prereq",
+          "why": "基于限定性与非限定性净资产划分逻辑处理具体捐赠与会费业务",
           "target_status": "active"
         }
       ],
@@ -4646,26 +6613,6 @@
     }
   },
   "planned": {
-    "acc_ch26_01": {
-      "id": "acc_ch26_01",
-      "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch26",
-      "section": "第一节 企业合并概述",
-      "title": "同一控制与非同一控制企业合并的界定及购买日确定",
-      "stars": 3,
-      "bucket": "kb/buckets/accounting_ch26.json",
-      "unlocks": [
-        {
-          "from": "acc_ch07_02",
-          "why": "需先依据 CAS 20 判定是否受同一最终控制方控制且非暂时性"
-        },
-        {
-          "from": "acc_ch27_02",
-          "why": "明确购买日与非同控属性是合并商誉计算的前提"
-        }
-      ]
-    },
     "aud_ch16_01": {
       "id": "aud_ch16_01",
       "status": "planned",
@@ -4728,6 +6675,13 @@
     }
   },
   "buckets": {
+    "kb/buckets/accounting_ch01.json": {
+      "subject": "accounting",
+      "chapter": "ch01",
+      "chapter_title": "第01章 总论",
+      "node_count": 4,
+      "question_count": 4
+    },
     "kb/buckets/accounting_ch02.json": {
       "subject": "accounting",
       "chapter": "ch02",
@@ -4805,6 +6759,13 @@
       "node_count": 5,
       "question_count": 5
     },
+    "kb/buckets/accounting_ch13.json": {
+      "subject": "accounting",
+      "chapter": "ch13",
+      "chapter_title": "第13章 金融工具",
+      "node_count": 4,
+      "question_count": 4
+    },
     "kb/buckets/accounting_ch14.json": {
       "subject": "accounting",
       "chapter": "ch14",
@@ -4818,6 +6779,20 @@
       "chapter_title": "第15章 租赁",
       "node_count": 7,
       "question_count": 7
+    },
+    "kb/buckets/accounting_ch16.json": {
+      "subject": "accounting",
+      "chapter": "ch16",
+      "chapter_title": "第16章 持有待售的非流动资产、处置组和终止经营",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch17.json": {
+      "subject": "accounting",
+      "chapter": "ch17",
+      "chapter_title": "第17章 所有者权益",
+      "node_count": 3,
+      "question_count": 3
     },
     "kb/buckets/accounting_ch18.json": {
       "subject": "accounting",
@@ -4833,12 +6808,82 @@
       "node_count": 7,
       "question_count": 7
     },
+    "kb/buckets/accounting_ch20.json": {
+      "subject": "accounting",
+      "chapter": "ch20",
+      "chapter_title": "第20章 非货币性资产交换",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch21.json": {
+      "subject": "accounting",
+      "chapter": "ch21",
+      "chapter_title": "第21章 债务重组",
+      "node_count": 5,
+      "question_count": 5
+    },
+    "kb/buckets/accounting_ch22.json": {
+      "subject": "accounting",
+      "chapter": "ch22",
+      "chapter_title": "第22章 外币折算",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch23.json": {
+      "subject": "accounting",
+      "chapter": "ch23",
+      "chapter_title": "第23章 财务报告",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch24.json": {
+      "subject": "accounting",
+      "chapter": "ch24",
+      "chapter_title": "第24章 会计政策、会计估计及其变更和差错更正",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch25.json": {
+      "subject": "accounting",
+      "chapter": "ch25",
+      "chapter_title": "第25章 资产负债表日后事项",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch26.json": {
+      "subject": "accounting",
+      "chapter": "ch26",
+      "chapter_title": "第26章 企业合并",
+      "node_count": 5,
+      "question_count": 5
+    },
     "kb/buckets/accounting_ch27.json": {
       "subject": "accounting",
       "chapter": "ch27",
       "chapter_title": "第27章 合并财务报表",
       "node_count": 8,
       "question_count": 8
+    },
+    "kb/buckets/accounting_ch28.json": {
+      "subject": "accounting",
+      "chapter": "ch28",
+      "chapter_title": "第28章 每股收益",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch29.json": {
+      "subject": "accounting",
+      "chapter": "ch29",
+      "chapter_title": "第29章 公允价值计量",
+      "node_count": 4,
+      "question_count": 4
+    },
+    "kb/buckets/accounting_ch30.json": {
+      "subject": "accounting",
+      "chapter": "ch30",
+      "chapter_title": "第30章 政府及民间非营利组织会计",
+      "node_count": 5,
+      "question_count": 5
     },
     "kb/buckets/tax_ch02.json": {
       "subject": "tax",

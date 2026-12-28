@@ -12,8 +12,8 @@
           "id": "ch01",
           "title": "第01章 总论",
           "bucket": "kb/buckets/accounting_ch01.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch02",
@@ -96,8 +96,8 @@
           "id": "ch13",
           "title": "第13章 金融工具",
           "bucket": "kb/buckets/accounting_ch13.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch14",
@@ -117,15 +117,15 @@
           "id": "ch16",
           "title": "第16章 持有待售的非流动资产、处置组和终止经营",
           "bucket": "kb/buckets/accounting_ch16.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch17",
           "title": "第17章 所有者权益",
           "bucket": "kb/buckets/accounting_ch17.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 3
         },
         {
           "id": "ch18",
@@ -145,50 +145,50 @@
           "id": "ch20",
           "title": "第20章 非货币性资产交换",
           "bucket": "kb/buckets/accounting_ch20.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch21",
           "title": "第21章 债务重组",
           "bucket": "kb/buckets/accounting_ch21.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch22",
           "title": "第22章 外币折算",
           "bucket": "kb/buckets/accounting_ch22.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch23",
           "title": "第23章 财务报告",
           "bucket": "kb/buckets/accounting_ch23.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch24",
           "title": "第24章 会计政策、会计估计及其变更和差错更正",
           "bucket": "kb/buckets/accounting_ch24.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch25",
           "title": "第25章 资产负债表日后事项",
           "bucket": "kb/buckets/accounting_ch25.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch26",
           "title": "第26章 企业合并",
           "bucket": "kb/buckets/accounting_ch26.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         },
         {
           "id": "ch27",
@@ -201,22 +201,22 @@
           "id": "ch28",
           "title": "第28章 每股收益",
           "bucket": "kb/buckets/accounting_ch28.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch29",
           "title": "第29章 公允价值计量",
           "bucket": "kb/buckets/accounting_ch29.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 4
         },
         {
           "id": "ch30",
           "title": "第30章 政府及民间非营利组织会计",
           "bucket": "kb/buckets/accounting_ch30.json",
-          "status": "planned",
-          "node_count": 0
+          "status": "active",
+          "node_count": 5
         }
       ]
     },

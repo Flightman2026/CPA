@@ -1,0 +1,511 @@
+{
+  "subject": "accounting",
+  "chapter": "ch24",
+  "chapter_title": "第24章 会计政策、会计估计及其变更和差错更正",
+  "policy_version": "2026_CAS28",
+  "nodes": [
+    {
+      "id": "acc_ch24_01",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第一节 会计政策与会计估计变更划分",
+      "title": "会计政策变更 vs 会计估计变更 vs 非变更判定树",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "one_liner": "判定三步法：①先排除【不属于变更】的情形（本期新发生的交易采用新政策、不重要事项采用新政策、自用房产改出租转投房！）；②看是否改变【确认条件、计量基础、列报项目】——改变了就是【会计政策变更】（如存货计价方法改变、投房成本模式改公允模式、新准则执行）；③仅改变折旧方法/年限/残值、坏账比例、预计负债比例、公允价值估值技术，均为【会计估计变更】！",
+      "visual_type": "decision_tree",
+      "visual_payload": {
+        "title": "会计政策变更 vs 会计估计变更 vs 不属于变更 3 步判定树",
+        "root": "q1",
+        "nodes": {
+          "q1": {
+            "question": "第1步：该事项是否为初次发生的新交易、不重要事项，或资产用途本身发生实质改变（如自用房产改出租）？",
+            "options": [
+              {
+                "label": "是（新交易/不重要/用途改变）",
+                "next": "r_none"
+              },
+              {
+                "label": "否（原有同类业务处理变化）",
+                "next": "q2"
+              }
+            ]
+          },
+          "q2": {
+            "question": "第2步：是否改变了【确认条件、计量基础（如历史成本→公允价值）或列报项目】？",
+            "options": [
+              {
+                "label": "是（改变了确认/计量基础/列报）",
+                "next": "r_policy"
+              },
+              {
+                "label": "否，计量基础未变",
+                "next": "q3"
+              }
+            ]
+          },
+          "q3": {
+            "question": "第3步：是否仅改变参数/消耗方式估计（如折旧方法/年限、坏账比例、估值技术），或难以区分政策与估计变更？",
+            "options": [
+              {
+                "label": "仅改变参数/消耗方式估计（折旧方法/年限/坏账比例）",
+                "next": "r_est"
+              },
+              {
+                "label": "难以区分究竟是政策变更还是估计变更（兜底原则）",
+                "next": "r_est"
+              }
+            ]
+          },
+          "r_none": {
+            "result": "既非会计政策变更，也非会计估计变更",
+            "badge": "非变更 · 正常处理",
+            "detail": "例如自用写字楼改出租并采用公允模式、本期新发生租赁业务采用新政策，均按正常新交易处理。"
+          },
+          "r_policy": {
+            "result": "会计政策变更（原则上采用追溯调整法）",
+            "badge": "政策变更 · 追溯调整",
+            "detail": "典型：投房成本模式→公允模式、存货发出计价方法变更、执行新企业会计准则；绝不使用“以前年度损益调整”。"
+          },
+          "r_est": {
+            "result": "会计估计变更（采用未来适用法）",
+            "badge": "估计变更 · 未来适用",
+            "detail": "典型：固定资产折旧方法/年限/残值变更、坏账准备比例变更、估值技术变更；难以区分时按兜底原则一律作会计估计变更！"
+          }
+        }
+      },
+      "key_formulas": [
+        "【高频大坑】固定资产折旧方法（直线法→双倍余额递减法）是【会计估计变更】；存货发出计价方法（先进先出→月末一次加权平均）是【会计政策变更】！"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "极易混淆的 4 项变更定性对比",
+          "scenario": "甲公司本年发生：①投房由成本模式转为公允模式；②固定资产折旧由年限平均法改为年数总和法；③因债务人经营恶化将应收账款坏账比例从 5% 提高到 15%；④将原低值易耗品由一次摊销改为五五摊销（金额不重要）。",
+          "steps": [
+            "步骤 1：①改变了计量基础（历史成本→公允价值），属于【会计政策变更】（须追溯调整）。",
+            "步骤 2：②与③属于【会计估计变更】（未来适用法）；④因不重要，【不属于会计政策变更】！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】投资性房地产由成本模式转为公允价值模式属于【会计政策变更】（且不可逆转！）；但【固定资产折旧方法变更】永远是【会计估计变更】！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_02",
+          "type": "combo",
+          "why": "定性为会计政策变更后进入追溯调整法计算"
+        },
+        {
+          "to": "acc_ch05_04",
+          "type": "combo",
+          "why": "投资性房地产成本模式转公允模式是追溯调整法的头号真题载体"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch24_01_1",
+          "type": "multi_choice",
+          "stem": "下列各项中，属于【会计估计变更】的有（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "因技术更新将生产设备的折旧方法由年限平均法改为双倍余额递减法",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "根据最新历史违约数据将应收账款预期信用损失率由 3% 调整为 5%",
+              "error_reason": ""
+            },
+            {
+              "key": "C",
+              "text": "因难以区分某项变更属于会计政策变更还是会计估计变更而按兜底原则处理",
+              "error_reason": ""
+            },
+            {
+              "key": "D",
+              "text": "将投资性房地产后续计量由成本模式变更为公允价值模式",
+              "error_reason": "计量基础由历史成本变为公允价值，属于【会计政策变更】！"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "A、B、C 均作为会计估计变更采用未来适用法；D 项属于会计政策变更，须追溯调整。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch24_02",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第一节 会计政策变更的追溯调整法",
+      "title": "会计政策变更追溯调整法：累积影响数与期初留存收益传导流",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "one_liner": "会计政策变更追溯调整法的黄金铁律：①【绝对不使用“以前年度损益调整”科目】，而是直接调整【利润分配——未分配利润】和【盈余公积】！②累积影响数 = 税前差异 × (1 - 所得税税率)（必须扣除递延所得税影响，注意：不影响应交所得税，只影响【递延所得税】！）；③调整变更当期资产负债表的【年初数】和利润表的【上期金额】。",
+      "visual_type": "smil",
+      "visual_payload": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 245\" width=\"100%\" height=\"245\"><defs><marker id=\"pa1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker><marker id=\"pa2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"720\" height=\"245\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">会计政策变更追溯调整法：资产差异 → 递延所得税 → 期初留存收益传导流</text><rect x=\"20\" y=\"54\" width=\"184\" height=\"114\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e3a8a\">① 算税前差异</text><text x=\"112\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">例：投房成本→公允</text><text x=\"112\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">公允 1200 - 账面 1000</text><text x=\"112\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">税前差异 = +200 万</text><rect x=\"242\" y=\"54\" width=\"190\" height=\"114\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"337\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">② 扣递延所得税</text><text x=\"337\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">税法仍按原成本计税</text><text x=\"337\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">贷：递延所得税负债 50万</text><text x=\"337\" y=\"144\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">（不调“应交所得税”！）</text><rect x=\"470\" y=\"54\" width=\"230\" height=\"114\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"585\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#065f46\">③ 净额直接进留存收益</text><text x=\"585\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">累积影响数 = 150 万</text><text x=\"585\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">贷：盈余公积 15万（10%）</text><text x=\"585\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">贷：利润分配——未分配利润 135万</text><path d=\"M 204 111 L 239 111\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#pa1)\"/><path d=\"M 432 111 L 467 111\" stroke=\"#059669\" stroke-width=\"2.2\" marker-end=\"url(#pa2)\"/><circle r=\"4.5\" fill=\"#2563eb\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 206 111 L 237 111\"/></circle><circle r=\"4.5\" fill=\"#059669\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 434 111 L 465 111\"/></circle><rect x=\"20\" y=\"190\" width=\"680\" height=\"40\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\"/><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">铁律对比：政策变更直接调【利润分配——未分配利润】；只有“前期差错”和“日后调整事项”才用【以前年度损益调整】！</text></svg>",
+      "key_formulas": [
+        "会计政策变更累积影响数 = 税前差异 × (1 - 所得税税率)",
+        "盈余公积调整额 = 累积影响数 × 10%（法定盈余公积提取比例）"
+      ],
+      "structured_entries": [
+        {
+          "label": "投房成本模式（原价1200、累折200、账面1000）改公允模式（公允1200），税率25%，盈余公积10%",
+          "lines": [
+            {
+              "dir": "Dr",
+              "account": "投资性房地产——成本",
+              "amount": 1200,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "投资性房地产累计折旧",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "投资性房地产",
+              "amount": 1200,
+              "blankable": false
+            },
+            {
+              "dir": "Cr",
+              "account": "递延所得税负债",
+              "amount": 50,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "盈余公积",
+              "amount": 15,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "利润分配——未分配利润",
+              "amount": 135,
+              "blankable": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "追溯调整法中所得税的处理原则",
+          "scenario": "甲公司 2026 年 1 月 1 日将投房由成本模式转为公允价值模式，账面价值 1,000 万，公允价值 1,200 万，适用税率 25%。",
+          "steps": [
+            "步骤 1：税法仍以历史成本 1,000 万为计税基础，产生应纳税暂时性差异 200 万，确认递延所得税负债 = 200 × 25% = 50 万元（绝不调整“应交税费——应交所得税”！）。",
+            "步骤 2：税后净额 150 万元直接调增 2026 年年初盈余公积 15 万、未分配利润 135 万（绝不使用“以前年度损益调整”科目！）。"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【高频丢分点】会计政策变更一般【不影响应交所得税】，只通过【递延所得税资产/负债】调整所得税影响；且绝不使用“以前年度损益调整”科目！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_01",
+          "type": "prereq",
+          "why": "先准确识别为会计政策变更，再决定是否适用追溯调整法"
+        },
+        {
+          "to": "acc_ch24_04",
+          "type": "combo",
+          "why": "与前期差错更正使用“以前年度损益调整”形成鲜明对照"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch24_02_1",
+          "type": "entry_fill",
+          "stem": "2026 年 1 月 1 日，甲公司将一项投资性房地产由成本模式变更为公允价值模式。变更日该房产原价 800 万元，已提折旧 100 万元，公允价值 900 万元；所得税税率 25%，按净利润 10% 提取法定盈余公积。请编制追溯调整的合并会计分录（单位：万元）：",
+          "account_pool": [
+            "投资性房地产——成本",
+            "投资性房地产累计折旧",
+            "投资性房地产",
+            "递延所得税负债",
+            "盈余公积",
+            "利润分配——未分配利润",
+            "以前年度损益调整"
+          ],
+          "answer_lines": [
+            {
+              "dir": "Dr",
+              "account": "投资性房地产——成本",
+              "amount": 900
+            },
+            {
+              "dir": "Dr",
+              "account": "投资性房地产累计折旧",
+              "amount": 100
+            },
+            {
+              "dir": "Cr",
+              "account": "投资性房地产",
+              "amount": 800
+            },
+            {
+              "dir": "Cr",
+              "account": "递延所得税负债",
+              "amount": 50
+            },
+            {
+              "dir": "Cr",
+              "account": "盈余公积",
+              "amount": 15
+            },
+            {
+              "dir": "Cr",
+              "account": "利润分配——未分配利润",
+              "amount": 135
+            }
+          ],
+          "explanation": "账面 700 万升至公允 900 万，税前调增 200 万，确认递延所得税负债 50 万，税后 150 万直接进盈余公积 15 万与未分配利润 135 万（不可用“以前年度损益调整”）。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch24_03",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第二节 会计估计变更",
+      "title": "会计估计变更的未来适用法与累积影响数不切实可行兜底",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "one_liner": "会计估计变更一律采用【未来适用法】（不调期初留存收益，不调以前年度报表！）：如果变更仅影响变更当期，其影响数在【变更当期】确认；如果既影响变更当期又影响未来期间（如修改固定资产折旧年限），从【变更当期开始】按新估计在剩余使用年限内重新分摊！",
+      "visual_type": "table",
+      "visual_payload": {
+        "title": "三大处理方法适用情形与报表调整对照表",
+        "headers": [
+          "处理方法",
+          "适用情形",
+          "是否调期初留存收益",
+          "是否调比较报表期初/上期数"
+        ],
+        "rows": [
+          [
+            "追溯调整法",
+            "会计政策变更（且累积影响数切实可行）",
+            "【是】直接调留存收益",
+            "【是】调列报最早期期初数及上期数"
+          ],
+          [
+            "未来适用法",
+            "①会计估计变更；②政策变更累积影响数不切实可行；③难以区分政策与估计变更",
+            "【否】",
+            "【否】仅影响当期及以后期间"
+          ],
+          [
+            "追溯重述法",
+            "重要的前期差错更正",
+            "【是】通过以前年度损益调整转入",
+            "【是】重述比较报表期间数据"
+          ]
+        ]
+      },
+      "key_formulas": [
+        "变更折旧年限后年折旧额 = (变更时点账面价值 - 新预计净残值) ÷ 变更后剩余使用年限"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "年中变更固定资产预计使用年限的折旧计算",
+          "scenario": "某设备原价 100 万，预计使用 10 年，无残值，直线法折旧。已使用 2 年（已提折旧 20 万），2026 年 1 月 1 日起将总使用年限缩短为 6 年（剩余 4 年），残值改为 4 万。",
+          "steps": [
+            "步骤 1：确定变更时点（2026 年 1 月 1 日）的账面价值 = 100 - 20 = 80 万元（以前 2 年已提折旧绝不追溯！）。",
+            "步骤 2：2026 年起每年应提折旧 = (80 - 4) ÷ 4 = 【19 万元/年】。"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【计算陷阱】修改固定资产使用年限时，题干常给“将预计使用年限由 10 年改为 6 年”（总年限）或“尚可使用年限改为 6 年”（剩余年限）——务必看清是【总年限】还是【剩余年限】！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_01",
+          "type": "prereq",
+          "why": "先界定为会计估计变更再适用未来适用法"
+        },
+        {
+          "to": "acc_ch03_03",
+          "type": "combo",
+          "why": "固定资产折旧复核属于最典型的会计估计变更"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch24_03_1",
+          "type": "single_choice",
+          "stem": "甲公司一台管理用设备于 2024 年 1 月 1 日投入使用，原价 200 万元，预计使用 10 年，无残值，直线法折旧。2026 年 1 月 1 日，甲公司将该设备的预计【总使用年限】变更为 6 年，预计净残值变更为 8 万元。2026 年度该设备应计提折旧金额为（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "38 万元",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "32 万元",
+              "error_reason": "误用 200÷6 或未扣除前 2 年折旧或未除剩余 4 年。"
+            },
+            {
+              "key": "C",
+              "text": "25.33 万元",
+              "error_reason": "误将 6 年当作剩余使用年限计算。"
+            },
+            {
+              "key": "D",
+              "text": "40 万元",
+              "error_reason": "未扣除新的预计净残值 8 万元。"
+            }
+          ],
+          "answer": "A",
+          "explanation": "2024~2025 年共提折旧 200/10×2 = 40 万，2026 年初账面价值 160 万；剩余使用年限 = 6 - 2 = 4 年，2026 年折旧 = (160 - 8) / 4 = 38 万元。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch24_04",
+      "subject": "accounting",
+      "chapter": "ch24",
+      "section": "第三节 前期差错更正",
+      "title": "前期重要差错追溯重述法：“以前年度损益调整”科目闭环与所得税联动",
+      "stars": 3,
+      "exam_freq": "近5年考5次（综合题核心）",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS28",
+      "one_liner": "发现【重要的前期差错】（如漏提折旧、错将费用资本化、固定资产盘盈），凡涉及损益的，一律通过【以前年度损益调整】科目过渡（绝不直接写本年损益科目！）；紧接着调整【应交所得税或递延所得税】，最后将“以前年度损益调整”净额按 10%/90% 结转至【盈余公积】与【利润分配——未分配利润】，使“以前年度损益调整”期末余额归零！",
+      "visual_type": "smil",
+      "visual_payload": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 245\" width=\"100%\" height=\"245\"><defs><marker id=\"pe1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker><marker id=\"pe2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"720\" height=\"245\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">前期重要差错追溯重述：“以前年度损益调整”三步归零闭环图</text><rect x=\"20\" y=\"52\" width=\"202\" height=\"118\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"121\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991b1b\">① 调账（损益全替换）</text><text x=\"121\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b91c1c\">例：去年漏提管理折旧100万</text><text x=\"121\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b91c1c\">借：以前年度损益调整 100</text><text x=\"121\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b91c1c\">  贷：累计折旧 100</text><rect x=\"256\" y=\"52\" width=\"206\" height=\"118\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"359\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">② 调所得税（看税法认否）</text><text x=\"359\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">税法允许补扣/确认递延</text><text x=\"359\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">借：递延所得税资产 25</text><text x=\"359\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">  贷：以前年度损益调整 25</text><rect x=\"496\" y=\"52\" width=\"204\" height=\"118\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"598\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#065f46\">③ 净额结转归零（10%+90%）</text><text x=\"598\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">借：盈余公积 7.5</text><text x=\"598\" y=\"122\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">借：利润分配——未分配利润 67.5</text><text x=\"598\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">  贷：以前年度损益调整 75</text><path d=\"M 222 111 L 253 111\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#pe1)\"/><path d=\"M 462 111 L 493 111\" stroke=\"#059669\" stroke-width=\"2.2\" marker-end=\"url(#pe2)\"/><circle r=\"4.5\" fill=\"#dc2626\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 224 111 L 251 111\"/></circle><circle r=\"4.5\" fill=\"#059669\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 464 111 L 491 111\"/></circle><rect x=\"20\" y=\"190\" width=\"680\" height=\"40\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">区分轻重：不重要的前期差错直接在发现当期调整当期损益（不追溯重述）；固定资产盘盈一律视同重要前期差错走本闭环！</text></svg>",
+      "key_formulas": [
+        "重要前期差错更正三步曲：①损益科目全换“以前年度损益调整” → ②调整所得税影响 → ③净额转“盈余公积”和“利润分配——未分配利润”"
+      ],
+      "structured_entries": [
+        {
+          "label": "发现去年漏提管理用设备折旧100万（税率25%，确认递延所得税资产25万，按10%调盈余公积）",
+          "lines": [
+            {
+              "dir": "Dr",
+              "account": "以前年度损益调整",
+              "amount": 100,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "累计折旧",
+              "amount": 100,
+              "blankable": false
+            },
+            {
+              "dir": "Dr",
+              "account": "递延所得税资产",
+              "amount": 25,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "以前年度损益调整",
+              "amount": 25,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "盈余公积",
+              "amount": 7.5,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "利润分配——未分配利润",
+              "amount": 67.5,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "以前年度损益调整",
+              "amount": 75,
+              "blankable": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "不重要前期差错 vs 重要前期差错",
+          "scenario": "甲公司 2026 年发现 2025 年漏记一笔 500 元办公费（不重要）以及漏提一台设备折旧 200 万元（重要）。",
+          "steps": [
+            "步骤 1：500 元办公费属不重要前期差错，直接借记 2026 年“管理费用”500 元，无需追溯重述。",
+            "步骤 2：200 万元漏提折旧属重要前期差错，通过“以前年度损益调整”追溯重述 2025 年比较报表与 2026 年年初留存收益！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【报表陷阱】差错更正若涉及现金流量表项目，一般【不调整报告年度的现金流量表正表】，因为现金收付是既成事实！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch24_02",
+          "type": "combo",
+          "why": "对比政策变更（不用以前年度损益调整）与前期差错（必用以前年度损益调整）"
+        },
+        {
+          "to": "acc_ch25_02",
+          "type": "combo",
+          "why": "资产负债表日后发现前期差错同样走“以前年度损益调整”闭环"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch24_04_1",
+          "type": "entry_fill",
+          "stem": "2026 年 8 月，甲公司盘盈一台全新未入账生产设备，重置成本为 200 万元（属重要前期差错，不考虑所得税以外其他税费；假设所得税税率 25% 且税法允许按 200 万计税、确认应交所得税 50 万，按 10% 提取盈余公积）。请编制盘盈确认、所得税调整及结转留存收益的完整合并分录（单位：万元，假设直接贷记以前年度损益调整）：",
+          "account_pool": [
+            "固定资产",
+            "以前年度损益调整",
+            "应交税费——应交所得税",
+            "盈余公积",
+            "利润分配——未分配利润",
+            "营业外收入"
+          ],
+          "answer_lines": [
+            {
+              "dir": "Dr",
+              "account": "固定资产",
+              "amount": 200
+            },
+            {
+              "dir": "Cr",
+              "account": "应交税费——应交所得税",
+              "amount": 50
+            },
+            {
+              "dir": "Cr",
+              "account": "盈余公积",
+              "amount": 15
+            },
+            {
+              "dir": "Cr",
+              "account": "利润分配——未分配利润",
+              "amount": 135
+            }
+          ],
+          "explanation": "固定资产盘盈属于重要前期差错（绝不进营业外收入！），经“以前年度损益调整”过渡后，税后净额 150 万元最终贷记盈余公积 15 万与未分配利润 135 万。"
+        }
+      ]
+    }
+  ]
+}

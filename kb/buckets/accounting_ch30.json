@@ -1,0 +1,616 @@
+{
+  "subject": "accounting",
+  "chapter": "ch30",
+  "chapter_title": "第30章 政府及民间非营利组织会计",
+  "policy_version": "2026_GOV_NPO",
+  "nodes": [
+    {
+      "id": "acc_ch30_01",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第一节 政府会计概述",
+      "title": "政府会计“双功能+双基础+平行记账”核心双轨架构图",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "one_liner": "政府会计独创【双功能、双基础、双报告】：①【财务会计】采用【权责发生制】（5 要素：资产、负债、净资产、收入、费用），生成财务报告；②【预算会计】采用【收付实现制】（3 要素：预算收入、预算支出、预算结余），生成决算报告！对于纳入部门预算管理的【现金收支业务】，必须【同时进行财务会计和预算会计平行记账】；对于不涉及现金收支的业务（如计提折旧、应收挂账、应付职工薪酬计提），【仅做财务会计分录，不做预算会计分录】！",
+      "visual_type": "smil",
+      "visual_payload": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" height=\"250\"><defs><marker id=\"gv1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker><marker id=\"gv2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"720\" height=\"250\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">政府会计“财务会计 + 预算会计”双轨平行记账流转图</text><rect x=\"18\" y=\"76\" width=\"164\" height=\"92\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">纳入预算的现金收支</text><text x=\"100\" y=\"124\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">例：支付设备采购款</text><text x=\"100\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\">100 万元（触发双轨！）</text><rect x=\"236\" y=\"42\" width=\"246\" height=\"76\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"359\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e3a8a\">上轨：财务会计（权责发生制）</text><text x=\"359\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">借：固定资产 100</text><text x=\"359\" y=\"104\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">  贷：银行存款 / 零余额账户用款额度 100</text><rect x=\"236\" y=\"132\" width=\"246\" height=\"76\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"359\" y=\"154\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#065f46\">下轨：预算会计（收付实现制）</text><text x=\"359\" y=\"174\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">借：事业支出 / 行政支出 100</text><text x=\"359\" y=\"194\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#047857\">  贷：资金结存——货币资金 100</text><rect x=\"524\" y=\"42\" width=\"176\" height=\"76\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/><text x=\"612\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#5b21b6\">政府财务报告</text><text x=\"612\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6d28d9\">资产负债表/收入费用表</text><rect x=\"524\" y=\"132\" width=\"176\" height=\"76\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"612\" y=\"162\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#065f46\">政府决算报告</text><text x=\"612\" y=\"186\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">预算收入支出表/结转结余表</text><path d=\"M 182 104 L 233 80\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#gv1)\"/><path d=\"M 182 140 L 233 166\" stroke=\"#059669\" stroke-width=\"2.2\" marker-end=\"url(#gv2)\"/><path d=\"M 482 80 L 521 80\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#gv1)\"/><path d=\"M 482 170 L 521 170\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#gv2)\"/><circle r=\"4\" fill=\"#2563eb\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 184 103 L 231 81\"/></circle><circle r=\"4\" fill=\"#059669\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 184 141 L 231 165\"/></circle><rect x=\"18\" y=\"218\" width=\"684\" height=\"24\" rx=\"4\" fill=\"#fee2e2\" stroke=\"#dc2626\"/><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">例外牢记：计提固定资产折旧、无形资产摊销、收到受托代理现金/应缴财政款 → 仅做财务会计，【绝不做预算会计】！</text></svg>",
+      "key_formulas": [
+        "财务会计 5 要素：资产、负债、净资产、收入、费用（权责发生制）",
+        "预算会计 3 要素：预算收入、预算支出、预算结余（收付实现制）"
+      ],
+      "structured_entries": [
+        {
+          "label": "事业单位以银行存款 100 万购买科研设备（财务会计 + 预算会计平行记账）",
+          "lines": [
+            {
+              "dir": "Dr",
+              "account": "固定资产",
+              "amount": 100,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "银行存款",
+              "amount": 100,
+              "blankable": false
+            },
+            {
+              "dir": "Dr",
+              "account": "事业支出",
+              "amount": 100,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "资金结存——货币资金",
+              "amount": 100,
+              "blankable": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "区分需要平行记账 vs 仅做财务会计的业务",
+          "scenario": "某事业单位本月：①以银行存款发放工资 50 万；②计提固定资产折旧 10 万；③收到应上缴财政的罚没款 5 万（存入银行）。",
+          "steps": [
+            "步骤 1：①属于纳入部门预算管理的现金支出，必须【平行记账】（财务借应付职工薪酬贷银行存款；预算借事业支出贷资金结存）。",
+            "步骤 2：②不涉及现金收支、③属于应缴财政款（未纳入本单位部门预算管理），因此②和③均【仅做财务会计，不做预算会计】！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】不是所有涉及银行存款的业务都做预算会计！凡是【未纳入部门预算管理】的现金收支（如受托代理现金、应缴财政款、借入/归还非预算往来押金）一律【不做预算会计】！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_02",
+          "type": "combo",
+          "why": "国库集中支付是双轨平行记账的最核心实务场景"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch30_01_1",
+          "type": "multi_choice",
+          "stem": "下列政府单位发生的业务中，【仅需进行财务会计核算，无需进行预算会计核算】的有（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "按月计提行政办公楼固定资产折旧",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "收到应全额上缴国库的行政事业性收费款项并存入银行",
+              "error_reason": ""
+            },
+            {
+              "key": "C",
+              "text": "月末计提尚未发放的在职人员基本工资",
+              "error_reason": ""
+            },
+            {
+              "key": "D",
+              "text": "使用财政授权支付额度购入办公用品并验收入库",
+              "error_reason": "属于纳入部门预算管理的现金支出，必须同时进行财务会计与预算会计平行记账！"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "A、C 不涉及现金收支，B 未纳入部门预算管理，均仅做财务会计；D 项须平行记账。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch30_02",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第二节 国库集中支付业务",
+      "title": "财政直接支付 vs 财政授权支付及年终预算结余资金流转图",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "one_liner": "国库集中支付双模式：①【财政直接支付】：实际收到《财政直接支付入账通知书》时确认【财政拨款收入 / 财政拨款预算收入】，年末对未下达的直接支付预算指标数借记【财政应返还额度——财政直接支付】！②【财政授权支付】：收到代理银行《授权支付到账通知书》时（尚未花钱！）就先借记【零余额账户用款额度】（预算：借【资金结存——零余额账户用款额度】）、贷记【财政拨款（预算）收入】；年末注销未用完的零余额账户额度转入【财政应返还额度——财政授权支付】，次年初恢复额度时冲回！",
+      "visual_type": "smil",
+      "visual_payload": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" height=\"250\"><defs><marker id=\"gz1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker><marker id=\"gz2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"720\" height=\"250\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">财政授权支付：到账 → 花费 → 年末注销结余 → 次年初恢复额度全周期图</text><rect x=\"16\" y=\"52\" width=\"156\" height=\"118\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"94\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e3a8a\">① 收到到账通知书</text><text x=\"94\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">财：借 零余额用款额度</text><text x=\"94\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">    贷 财政拨款收入</text><text x=\"94\" y=\"142\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">预：借 资金结存-零余额</text><text x=\"94\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">    贷 财政拨款预算收入</text><rect x=\"196\" y=\"52\" width=\"152\" height=\"118\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"272\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#92400e\">② 日常使用额度</text><text x=\"272\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">财：借 费用/资产</text><text x=\"272\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b45309\">    贷 零余额用款额度</text><text x=\"272\" y=\"142\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">预：借 事业/行政支出</text><text x=\"272\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">    贷 资金结存-零余额</text><rect x=\"372\" y=\"52\" width=\"160\" height=\"118\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"452\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#991b1b\">③ 年末注销未用额度</text><text x=\"452\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">财：借 财政应返还额度</text><text x=\"452\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" fill=\"#b91c1c\">    贷 零余额用款额度</text><text x=\"452\" y=\"142\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">预：借 资金结存-应返还</text><text x=\"452\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">    贷 资金结存-零余额</text><rect x=\"556\" y=\"52\" width=\"148\" height=\"118\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"630\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#065f46\">④ 次年初恢复额度</text><text x=\"630\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">财：借 零余额用款额度</text><text x=\"630\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">    贷 财政应返还额度</text><text x=\"630\" y=\"142\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">预：借 资金结存-零余额</text><text x=\"630\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#047857\">    贷 资金结存-应返还</text><path d=\"M 172 111 L 193 111\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#gz1)\"/><path d=\"M 348 111 L 369 111\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#gz1)\"/><path d=\"M 532 111 L 553 111\" stroke=\"#059669\" stroke-width=\"2\" marker-end=\"url(#gz2)\"/><circle r=\"4\" fill=\"#2563eb\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 174 111 L 191 111\"/></circle><circle r=\"4\" fill=\"#2563eb\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 350 111 L 367 111\"/></circle><circle r=\"4\" fill=\"#059669\"><animateMotion dur=\"2s\" repeatCount=\"indefinite\" path=\"M 534 111 L 551 111\"/></circle><rect x=\"16\" y=\"192\" width=\"688\" height=\"42\" rx=\"6\" fill=\"#ede9fe\" stroke=\"#7c3aed\"/><text x=\"360\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#5b21b6\">终极铁律：无论年末是否还有“未下达”额度，年末注销后“零余额账户用款额度”期末余额【永远归零】！</text></svg>",
+      "key_formulas": [
+        "财政直接支付年末补记差额 = 当年财政直接支付预算指标数 - 当年实际直接支付数（借：财政应返还额度；贷：财政拨款收入）",
+        "财政授权支付年末补记未下达数 = 预算指标数 - 已下达零余额额度数（借：财政应返还额度；贷：财政拨款收入）"
+      ],
+      "structured_entries": [
+        {
+          "label": "年末注销尚未使用的财政授权支付额度 30 万元（财务 + 预算平行记账）",
+          "lines": [
+            {
+              "dir": "Dr",
+              "account": "财政应返还额度——财政授权支付",
+              "amount": 30,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "零余额账户用款额度",
+              "amount": 30,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "资金结存——财政应返还额度",
+              "amount": 30,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "资金结存——零余额账户用款额度",
+              "amount": 30,
+              "blankable": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "次年使用上年财政直接支付结余资金的账务处理",
+          "scenario": "某事业单位 2026 年末确认财政应返还额度（直接支付）40 万，2027 年 3 月实际使用该额度支付设备款 40 万。",
+          "steps": [
+            "步骤 1：财务会计：借“固定资产”40 万，贷“财政应返还额度——财政直接支付”40 万（不再确认 2027 年收入！）。",
+            "步骤 2：预算会计：借“事业支出”40 万，贷“资金结存——财政应返还额度”40 万！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】次年实际动用上年“财政应返还额度”支付款项时，贷记【财政应返还额度】（预算贷记【资金结存——财政应返还额度】），【绝不能重复确认财政拨款收入】！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_01",
+          "type": "prereq",
+          "why": "国库集中支付严格遵循财务与预算平行记账原则"
+        },
+        {
+          "to": "acc_ch30_03",
+          "type": "combo",
+          "why": "财政拨款收支年末单独结转至“财政拨款结转/结余”，绝不参与非财政结余分配"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch30_02_1",
+          "type": "entry_fill",
+          "stem": "2026 年末，某事业单位财政授权支付预算指标数 500 万元，当年代理银行实际下达零余额账户用款额度 480 万元（其中已实际支用 450 万元，尚余 30 万元未支用）。请编制年末【注销已下达但未使用的 30 万元额度】及【补记未下达的 20 万元指标】的财务会计分录（单位：万元，不含预算会计分录）：",
+          "account_pool": [
+            "财政应返还额度——财政授权支付",
+            "零余额账户用款额度",
+            "财政拨款收入",
+            "银行存款",
+            "资金结存——财政应返还额度"
+          ],
+          "answer_lines": [
+            {
+              "dir": "Dr",
+              "account": "财政应返还额度——财政授权支付",
+              "amount": 50
+            },
+            {
+              "dir": "Cr",
+              "account": "零余额账户用款额度",
+              "amount": 30
+            },
+            {
+              "dir": "Cr",
+              "account": "财政拨款收入",
+              "amount": 20
+            }
+          ],
+          "explanation": "已下达未用完的 30 万从零余额账户用款额度转入财政应返还额度；尚未下达的 20 万补确认财政拨款收入并借记财政应返还额度（合计借方 50 万）。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch30_03",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第二节 政府单位预算结转结余与净资产",
+      "title": "财务会计“本期盈余→累计盈余”与预算会计“两大结余隔离”",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_GOV_ACC",
+      "one_liner": "政府单位年末结转必须死守两道隔离墙：①【财务会计】所有收入/费用先结转至【本期盈余】，再转入【本年盈余分配】（提取专用基金后），最终余额全部转入【累计盈余】；②【预算会计】严格隔离【财政拨款结转/结余】与【非财政拨款结转/结余】——非财政专项资金进【非财政拨款结转】，非财政非专项资金（事业预算收入、经营预算收入等）进【其他结余 / 经营结余】，只有【经营结余为贷方盈利】时才转入【非财政拨款结余分配】（经营亏损绝不转出，留待以后弥补！）！",
+      "visual_type": "table",
+      "visual_payload": {
+        "title": "政府会计年末结转科目归位对照表",
+        "headers": [
+          "会计体系",
+          "收支性质",
+          "年末结转归宿科目",
+          "高频红线提醒"
+        ],
+        "rows": [
+          [
+            "财务会计",
+            "全部收入与费用",
+            "本期盈余 → 本年盈余分配 → 累计盈余",
+            "专用基金从【本年盈余分配】中提取（仅财务会计计提，预算会计同步借“非财政拨款结余分配”、贷“专用结余”）"
+          ],
+          [
+            "预算会计",
+            "财政拨款预算收支",
+            "财政拨款结转 →（完成项目留用部分）财政拨款结余",
+            "【绝不参与】非财政拨款结余分配！"
+          ],
+          [
+            "预算会计",
+            "非财政【专项】资金收支",
+            "非财政拨款结转 →（完成项目留用部分）非财政拨款结余",
+            "项目未完成留在结转，已完成且按规定留归本单位的转入非财政拨款结余"
+          ],
+          [
+            "预算会计",
+            "非财政【非专项】事业收支",
+            "其他结余 → 非财政拨款结余分配 → 非财政拨款结余",
+            "年末“其他结余”余额必须归零！"
+          ],
+          [
+            "预算会计",
+            "非独立核算【经营】收支",
+            "经营结余 →（仅贷方盈利转！）非财政拨款结余分配",
+            "若“经营结余”为借方【亏损】，年末留在账上【不结转】！"
+          ]
+        ]
+      },
+      "key_formulas": [
+        "【高频必考】事业单位年末“经营结余”为贷方余额（盈利）→ 转入“非财政拨款结余分配”；为借方余额（亏损）→ 【不予结转】！"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "事业单位经营亏损 vs 事业结余的年末处理",
+          "scenario": "某事业单位年末“其他结余”贷方余额 80 万，“经营结余”借方余额 20 万。",
+          "steps": [
+            "步骤 1：“其他结余”贷方 80 万全额转入“非财政拨款结余分配”。",
+            "步骤 2：“经营结余”借方余额 20 万（经营亏损）【不结转】，仍保留在“经营结余”借方！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】政府单位的【无偿调入资产】不确认收入，财务会计直接贷记【无偿调拨净资产】；发生的归属于调入方的相关税费/运费才平行记账（预算借其他支出、贷资金结存）！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_02",
+          "type": "prereq",
+          "why": "衔接财政拨款收入与非财政收入的年末结转"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch30_03_1",
+          "type": "single_choice",
+          "stem": "下列关于事业单位年末预算会计结转结余处理的表述中，正确的是（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "“经营结余”科目年末如为借方余额，表示经营亏损，年末不予结转",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "“财政拨款结余”年末应转入“非财政拨款结余分配”",
+              "error_reason": "财政拨款结余与非财政拨款结余严格隔离，绝不转入非财政拨款结余分配！"
+            },
+            {
+              "key": "C",
+              "text": "“其他结余”科目年末如为借方余额，不予结转",
+              "error_reason": "“其他结余”无论借方还是贷方余额，年末均须全部转入“非财政拨款结余分配”，年末无余额。"
+            },
+            {
+              "key": "D",
+              "text": "从非财政拨款结余中提取专用基金时，预算会计应借记“专用结余”",
+              "error_reason": "提取专用基金时，预算会计借记“非财政拨款结余分配”，贷记“专用结余”。"
+            }
+          ],
+          "answer": "A",
+          "explanation": "A 项正确；财政拨款结余不参与非财政结余分配，“其他结余”年末须全额结转归零。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch30_04",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第三节 民间非营利组织会计",
+      "title": "民间非营利组织：限定性 vs 非限定性净资产及受托代理业务判定树",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_NPO_ACC",
+      "one_liner": "民间非营利组织（如基金会、民办学校、行业协会）采用【权责发生制】（无预算会计！），净资产分为【限定性净资产】和【非限定性净资产】——判定限定的唯一标准是【资源提供者（外部捐赠人）或国家法律是否设置了时间/用途限制】！单位董事会/理事会【内部自己决议】指定用途的，【绝不属于限定性净资产】！此外，若无权改变受益人或用途，仅起“中介转交”作用的，属于【受托代理业务】（确认受托代理资产/负债，绝不确认捐赠收入！）",
+      "visual_type": "decision_tree",
+      "visual_payload": {
+        "title": "民间非营利组织收到资金/物资 3 步定性判定树",
+        "root": "q1",
+        "nodes": {
+          "q1": {
+            "question": "第1步：组织是否有权自主决定受益人或资产用途？（还是必须原封不动转交给指定个人/机构？）",
+            "options": [
+              {
+                "label": "无权改变，仅当过手通道",
+                "next": "r_agent"
+              },
+              {
+                "label": "有权支配（确认捐赠收入）",
+                "next": "q2"
+              }
+            ]
+          },
+          "q2": {
+            "question": "第2步：外部捐赠人（资源提供者）或国家法律是否设置了时间/用途限制？",
+            "options": [
+              {
+                "label": "是（外部设置限制）",
+                "next": "r_res"
+              },
+              {
+                "label": "否（仅内部理事会/董事会自设用途）",
+                "next": "r_unres"
+              }
+            ]
+          },
+          "r_agent": {
+            "result": "受托代理业务（绝不确认捐赠收入！）",
+            "badge": "受托代理 · 资产/负债",
+            "detail": "借记“受托代理资产”，贷记“受托代理负债”；仅起中介转交作用，不增加本组织收入与净资产。"
+          },
+          "r_res": {
+            "result": "捐赠收入——限定性收入（年末转入“限定性净资产”）",
+            "badge": "限定性 · 外部设限",
+            "detail": "待时间到期或按指定用途使用完毕解除限制时，借“限定性净资产”、贷“非限定性净资产”重分类！"
+          },
+          "r_unres": {
+            "result": "捐赠收入——非限定性收入（年末转入“非限定性净资产”）",
+            "badge": "非限定性 · 内部不算",
+            "detail": "高频大坑：民间非营利组织理事会/董事会内部决议指定用途，绝不构成限定性净资产！"
+          }
+        }
+      },
+      "key_formulas": [
+        "限定性净资产重分类分录（解除限制时）：借“限定性净资产”，贷“非限定性净资产”",
+        "民间非营利组织费用（业务活动成本/管理费用/筹资费用/其他费用）年末【一律全部转入“非限定性净资产”】！（绝不直接转入限定性净资产！）"
+      ],
+      "structured_entries": [],
+      "examples": [
+        {
+          "title": "受托代理 vs 限定性捐赠的精准区分",
+          "scenario": "某慈善基金会收到两笔款项：①甲企业捐款 100 万，指定用于救助西部贫困失学儿童（具体名单由基金会评选）；②乙企业转来 50 万，指定全额转交给某偏远小学的王校长。",
+          "steps": [
+            "步骤 1：①基金会可自主筛选具体受益人，仅受用途限制 → 确认【捐赠收入——限定性收入】100 万。",
+            "步骤 2：②基金会无权改变受益人，仅履行转交义务 → 属【受托代理业务】，借“受托代理资产”50 万、贷“受托代理负债”50 万（不确认收入！）。"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】民间非营利组织的【所有费用】（包括花掉限定性捐款形成的业务活动成本！）在期末均须先转入【非限定性净资产】，同时把对应的“限定性净资产”重分类转入“非限定性净资产”！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_05",
+          "type": "combo",
+          "why": "结合捐赠承诺、劳务捐赠与会费收入的特殊确认规则"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch30_04_1",
+          "type": "multi_choice",
+          "stem": "下列关于民间非营利组织会计核算的表述中，正确的有（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "董事会通过决议将一笔未受捐赠人限制的资金专门用于购置救护车，该资金仍属于非限定性净资产",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "受托代理业务中，民间非营利组织仅起中介作用，应确认受托代理资产和受托代理负债，不确认捐赠收入",
+              "error_reason": ""
+            },
+            {
+              "key": "C",
+              "text": "民间非营利组织的各项费用期末均应转入“非限定性净资产”",
+              "error_reason": ""
+            },
+            {
+              "key": "D",
+              "text": "民间非营利组织对纳入预算的现金收支应当采用财务会计和预算会计平行记账",
+              "error_reason": "双轨平行记账仅适用于政府会计主体，民间非营利组织仅实行权责发生制，无预算会计！"
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "A、B、C 均准确无误；D 项混淆了政府会计与民间非营利组织会计，后者不设预算会计。"
+        }
+      ]
+    },
+    {
+      "id": "acc_ch30_05",
+      "subject": "accounting",
+      "chapter": "ch30",
+      "section": "第三节 民间非营利组织捐赠与会费收入",
+      "title": "捐赠承诺、劳务捐赠、会费收入与注册会计师必考细则",
+      "stars": 2,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_NPO_ACC",
+      "one_liner": "民间非营利组织 4 条必背特殊收入红线：①【捐赠承诺】不满足非交换交易收入确认条件，【不予确认收入】（仅在附注披露！）；②【劳务捐赠】（志愿者免费义诊/义教）一律【不予确认收入】（仅在附注披露！）；③【会费收入】通常属于【非限定性收入】（除非另有明确规定），按权责发生制分期确认，预收跨年会的费挂【预收账款】；④接受【非现金捐赠】按公允价值入账，无法取得公允价值时按【名义金额（1元）】入账！",
+      "visual_type": "table",
+      "visual_payload": {
+        "title": "民间非营利组织高频特殊收入确认与计量速查表",
+        "headers": [
+          "业务事项",
+          "是否确认收入",
+          "确认/计量/披露规则"
+        ],
+        "rows": [
+          [
+            "收到现金/实物捐赠（无条件）",
+            "【确认】捐赠收入",
+            "实际收到时按公允价值入账（凭据金额明显不公允按公允价；均无法取得按名义金额 1 元）"
+          ],
+          [
+            "签订【捐赠承诺】协议（未收款）",
+            "【不确认！】",
+            "仅在财务报表附注中披露，实际收到款项/物资时才确认收入！"
+          ],
+          [
+            "接受【劳务捐赠】（如义工服务）",
+            "【不确认！】",
+            "绝不确认收入和费用，仅在财务报表附注中披露！"
+          ],
+          [
+            "向会员收取年度【会费】",
+            "【分期确认】会费收入",
+            "通常属【非限定性收入】；跨年预收会费计入“预收账款”，按受益期分摊确认"
+          ],
+          [
+            "附有退还条件的捐赠（条件未成就）",
+            "先挂【负债】",
+            "满足解除条件时再转入“捐赠收入”；若发生需退还情形，冲减“捐赠收入”或“其他费用”"
+          ]
+        ]
+      },
+      "key_formulas": [
+        "【一秒秒杀】看到民间非营利组织“捐赠承诺”或“劳务捐赠” → 答案永远是【不确认收入，仅附注披露】！"
+      ],
+      "structured_entries": [
+        {
+          "label": "某基金会收到 200 万限定性现金捐款，后按指定用途支付救助款 200 万并解除限制（期末结转净资产）",
+          "lines": [
+            {
+              "dir": "Dr",
+              "account": "银行存款",
+              "amount": 200,
+              "blankable": false
+            },
+            {
+              "dir": "Cr",
+              "account": "捐赠收入——限定性收入",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "业务活动成本",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "银行存款",
+              "amount": 200,
+              "blankable": false
+            },
+            {
+              "dir": "Dr",
+              "account": "捐赠收入——限定性收入",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "限定性净资产",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "限定性净资产",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "非限定性净资产",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Dr",
+              "account": "非限定性净资产",
+              "amount": 200,
+              "blankable": true
+            },
+            {
+              "dir": "Cr",
+              "account": "业务活动成本",
+              "amount": 200,
+              "blankable": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "同时发生劳务捐赠、捐赠承诺与跨年会费的账务判断",
+          "scenario": "某民办协会 2026 年：①收到律师免费提供价值 10 万的法律咨询；②与甲公司签定 2027 年捐赠 50 万的书面承诺书；③7 月 1 日收取未来 1 年会员会费 12 万。",
+          "steps": [
+            "步骤 1：①劳务捐赠与②捐赠承诺均【不确认收入】，仅在附注披露。",
+            "步骤 2：③会费收入按权责发生制分摊，2026 年确认【会费收入——非限定性收入】6 万元，其余 6 万元计入“预收账款”！"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "【核心易错】民间非营利组织收到受托代理的【非现金资产】且公允价值无法可靠取得时，同样按【名义金额（1 元）】入账，并在附注中说明！"
+      ],
+      "links": [
+        {
+          "to": "acc_ch30_04",
+          "type": "prereq",
+          "why": "基于限定性与非限定性净资产划分逻辑处理具体捐赠与会费业务"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_acc_ch30_05_1",
+          "type": "single_choice",
+          "stem": "2026 年 10 月 1 日，某民办非营利行业协会发生以下业务：①与某企业签订书面协议，该企业承诺于 2027 年 1 月捐赠 100 万元；②接受专业志愿者无偿提供的市场价值 8 万元的 IT 维护服务；③收取会员自 2026 年 10 月 1 日起一年的会费 24 万元。不考虑其他因素，该协会 2026 年度应确认的收入总额为（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "6 万元",
+              "error_reason": ""
+            },
+            {
+              "key": "B",
+              "text": "24 万元",
+              "error_reason": "会费收入应按权责发生制在受益期分期确认，2026 年仅占 3 个月（24×3/12=6万）。"
+            },
+            {
+              "key": "C",
+              "text": "14 万元",
+              "error_reason": "误将 8 万元劳务捐赠确认为了收入！"
+            },
+            {
+              "key": "D",
+              "text": "106 万元",
+              "error_reason": "误将 100 万元捐赠承诺确认为了收入！"
+            }
+          ],
+          "answer": "A",
+          "explanation": "捐赠承诺和劳务捐赠均不确认收入（仅附注披露）；会费收入按权责发生制确认 3 个月 = 24 × 3 / 12 = 6 万元。"
+        }
+      ]
+    }
+  ]
+}
