@@ -831,3 +831,116 @@
     border-bottom: 1px solid var(--border-subtle);
   }
 }
+
+/* Antigravity CLI AI 深度解析面板 */
+.ai-explain-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+}
+
+.ai-explain-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-ai {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  border-color: transparent;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-ai:hover:not(:disabled) {
+  filter: brightness(1.08);
+  background: linear-gradient(135deg, #1d4ed8, #6d28d9);
+  color: #fff;
+}
+
+.btn-ai:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.ai-meta-badge {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.ai-followup-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.ai-hint-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-amber-bg);
+  border: 1px solid #f59e0b;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.ai-error-box {
+  margin-top: 10px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-red-bg);
+  color: var(--accent-red);
+  font-size: 12.5px;
+}
+
+.ai-explain-output {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.ai-md-h {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--brand);
+  margin: 10px 0 4px;
+}
+
+.ai-md-h:first-child {
+  margin-top: 0;
+}
+
+.ai-md-p {
+  margin: 4px 0;
+}
+
+.ai-md-list {
+  margin: 4px 0 6px;
+  padding-left: 18px;
+}
+
+.ai-md-list li {
+  margin-bottom: 3px;
+}
+
+.ai-explain-output code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--bg-elevated);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
