@@ -9,7 +9,7 @@ const nodeCache = new Map();   // nodeId -> full node JSON
 
 export async function loadIndex() {
   if (indexCache) return indexCache;
-  const res = await fetch("./kb/index.json");
+  const res = await fetch("./kb/index.json", { cache: "no-cache" });
   if (!res.ok) {
     throw new Error(`无法加载 kb/index.json (${res.status})，请确认已通过本地 HTTP 服务启动并运行 build_kb_index.py`);
   }
@@ -25,7 +25,8 @@ export async function loadBucket(bucketPath) {
   if (bucketCache.has(bucketPath)) {
     return bucketCache.get(bucketPath);
   }
-  const res = await fetch(`./${bucketPath}`);
+  const ver = indexCache?.generated_at ? `?v=${encodeURIComponent(indexCache.generated_at)}` : "";
+  const res = await fetch(`./${bucketPath}${ver}`, { cache: "no-cache" });
   if (!res.ok) {
     throw new Error(`分桶加载失败: ${bucketPath} (${res.status})`);
   }
