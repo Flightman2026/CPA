@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 16:58:43",
+  "generated_at": "2026-12-28 17:13:13",
   "version": "2026.1",
   "stats": {
-    "active_buckets": 7,
-    "active_nodes": 55,
-    "planned_nodes": 9,
-    "total_questions": 57,
-    "unlocks_edges": 53
+    "active_buckets": 12,
+    "active_nodes": 83,
+    "planned_nodes": 8,
+    "total_questions": 85,
+    "unlocks_edges": 70
   },
   "subjects": [
     {
@@ -14,7 +14,7 @@
       "name": "会计",
       "short": "会",
       "color": "#2563eb",
-      "active_node_count": 47,
+      "active_node_count": 75,
       "chapters": [
         {
           "id": "ch01",
@@ -27,36 +27,69 @@
           "id": "ch02",
           "title": "第02章 存货",
           "bucket": "kb/buckets/accounting_ch02.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch02_01",
+            "acc_ch02_02",
+            "acc_ch02_03",
+            "acc_ch02_04",
+            "acc_ch02_05"
+          ]
         },
         {
           "id": "ch03",
           "title": "第03章 固定资产",
           "bucket": "kb/buckets/accounting_ch03.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch03_01",
+            "acc_ch03_02",
+            "acc_ch03_03",
+            "acc_ch03_04",
+            "acc_ch03_05",
+            "acc_ch03_06"
+          ]
         },
         {
           "id": "ch04",
           "title": "第04章 无形资产",
           "bucket": "kb/buckets/accounting_ch04.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch04_01",
+            "acc_ch04_02",
+            "acc_ch04_03",
+            "acc_ch04_04",
+            "acc_ch04_05"
+          ]
         },
         {
           "id": "ch05",
           "title": "第05章 投资性房地产",
           "bucket": "kb/buckets/accounting_ch05.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch05_01",
+            "acc_ch05_02",
+            "acc_ch05_03",
+            "acc_ch05_04",
+            "acc_ch05_05",
+            "acc_ch05_06"
+          ]
         },
         {
           "id": "ch06",
           "title": "第06章 资产减值",
           "bucket": "kb/buckets/accounting_ch06.json",
-          "status": "planned",
-          "node_ids": []
+          "status": "active",
+          "node_ids": [
+            "acc_ch06_01",
+            "acc_ch06_02",
+            "acc_ch06_03",
+            "acc_ch06_04",
+            "acc_ch06_05",
+            "acc_ch06_06"
+          ]
         },
         {
           "id": "ch07",
@@ -645,6 +678,991 @@
     }
   ],
   "nodes": {
+    "acc_ch02_01": {
+      "id": "acc_ch02_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch02",
+      "section": "第一节 存货的确认和初始计量",
+      "title": "存货初始计量：外购、委托加工消费税与不计入成本项目",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS1",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch02_03",
+          "type": "combo",
+          "why": "确定存货初始入账成本后，期末需与可变现净值孰低计量",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch03_01",
+          "type": "cross_subject",
+          "why": "委托加工代收代缴消费税的组成计税价格与税法消费税联动",
+          "target_status": "planned"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch02_02",
+          "why": "先准确归集入库存货成本，才能计算发出存货成本"
+        },
+        {
+          "from": "acc_ch02_03",
+          "why": "期末跌价测试须以准确的存货初始成本为比较基准"
+        }
+      ]
+    },
+    "acc_ch02_02": {
+      "id": "acc_ch02_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch02",
+      "section": "第二节 发出存货的计量",
+      "title": "发出存货计价方法与生产成本/周转材料结转",
+      "stars": 2,
+      "exam_freq": "近5年考2次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS1",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch02_01",
+          "type": "prereq",
+          "why": "先准确归集入库存货成本，才能计算发出存货成本",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch02_04",
+          "type": "combo",
+          "why": "发出已计提跌价准备的存货时须同步结转冲减主营业务成本",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch02_03": {
+      "id": "acc_ch02_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch02",
+      "section": "第三节 期末存货的计量",
+      "title": "存货可变现净值确定（有合同 vs 无合同、直接出售 vs 加工出售）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS1",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch02_01",
+          "type": "prereq",
+          "why": "期末跌价测试须以准确的存货初始成本为比较基准",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch02_04",
+          "type": "combo",
+          "why": "算出可变现净值后立即进入跌价准备的计提、转回与销售结转",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch02_04",
+          "why": "先算出期末可变现净值，再确定应计提或转回的跌价准备"
+        }
+      ]
+    },
+    "acc_ch02_04": {
+      "id": "acc_ch02_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch02",
+      "section": "第三节 期末存货的计量",
+      "title": "存货跌价准备的计提、转回与随销售结转",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS1",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch02_03",
+          "type": "prereq",
+          "why": "先算出期末可变现净值，再确定应计提或转回的跌价准备",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_02",
+          "type": "contrast",
+          "why": "对比存货跌价准备（允许转回）与非流动资产减值（一经计提不得转回）",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "combo",
+          "why": "计提存货跌价准备产生可抵扣暂时性差异，确认递延所得税资产",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch02_05": {
+      "id": "acc_ch02_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch02",
+      "section": "第三节 期末存货的计量",
+      "title": "存货清查盘盈与盘亏（管理不善进项转出 vs 自然灾害）",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS1",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch02.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_05",
+          "type": "contrast",
+          "why": "对比存货盘盈（冲管理费用）与固定资产盘盈（前期差错调留存收益）",
+          "target_status": "active"
+        },
+        {
+          "to": "tax_ch02_05",
+          "type": "cross_subject",
+          "why": "管理不善导致的非正常损失进项税额转出规则与税法增值税直接联动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch03_01": {
+      "id": "acc_ch03_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第一节 固定资产的确认和初始计量",
+      "title": "固定资产初始计量：外购、一揽子购买、分期付款现值与专项储备",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS4",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_02",
+          "type": "combo",
+          "why": "核电站/油气井等特殊固定资产初始成本还须叠加弃置费用现值",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch03_06",
+          "type": "combo",
+          "why": "自建固定资产达预定可使用状态前的试运行销售适用 CAS 解释 15 号",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch03_02",
+          "why": "弃置费用现值是特殊行业固定资产初始入账成本的组成部分"
+        },
+        {
+          "from": "acc_ch03_06",
+          "why": "试运行销售直接影响自建固定资产最终转固成本的边界判定"
+        }
+      ]
+    },
+    "acc_ch03_02": {
+      "id": "acc_ch03_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第一节 固定资产的确认和初始计量",
+      "title": "弃置费用折现入账、利息滚存与后续估计变更（CAS 解释 6 号）",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS4",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_01",
+          "type": "prereq",
+          "why": "弃置费用现值是特殊行业固定资产初始入账成本的组成部分",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_06",
+          "type": "combo",
+          "why": "同时确认弃置资产与预计负债同样适用 CAS 解释第 16 号递延所得税确认规则",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch03_03": {
+      "id": "acc_ch03_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第二节 固定资产的后续计量",
+      "title": "固定资产折旧范围、起止时点与四种折旧方法",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS4",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_04",
+          "type": "combo",
+          "why": "更新改造期间停止计提折旧，完工后按新原价、新寿命重新计提",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch15_03",
+          "type": "contrast",
+          "why": "对比固定资产（当月增加次月提折旧）与使用权资产（租赁期开始日当月提折旧）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch03_04",
+          "why": "改造前需先算出准确已提折旧与账面价值，改造后重新算折旧"
+        }
+      ]
+    },
+    "acc_ch03_04": {
+      "id": "acc_ch03_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第二节 固定资产的后续计量",
+      "title": "固定资产后续支出：更新改造资本化与被替换部分扣除",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS4",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_03",
+          "type": "prereq",
+          "why": "改造前需先算出准确已提折旧与账面价值，改造后重新算折旧",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch03_05": {
+      "id": "acc_ch03_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第三节 固定资产的处置",
+      "title": "固定资产处置、报废与盘盈盘亏损益科目辨析",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS4",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch02_05",
+          "type": "contrast",
+          "why": "对比存货盘盈（冲管理费用）与固定资产盘盈（前期差错走以前年度损益调整）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch03_06": {
+      "id": "acc_ch03_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch03",
+      "section": "第一节 固定资产的确认和初始计量",
+      "title": "固定资产试运行销售的会计处理（CAS 解释第 15 号）",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS15_INT",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch03.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_01",
+          "type": "prereq",
+          "why": "试运行销售直接影响自建固定资产最终转固成本的边界判定",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch04_02",
+          "type": "combo",
+          "why": "研发过程中试产对外销售同样适用 CAS 解释第 15 号不冲减研发支出",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch04_01": {
+      "id": "acc_ch04_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch04",
+      "section": "第一节 无形资产的确认和初始计量",
+      "title": "无形资产确认边界与土地使用权的四场景分类",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS6",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch04.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_01",
+          "type": "contrast",
+          "why": "土地使用权用于出租或持有增值时归入投资性房地产而非无形资产",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch03_01",
+          "type": "combo",
+          "why": "自建厂房建造期间土地摊销直接构成固定资产建造成本",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch04_02": {
+      "id": "acc_ch04_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch04",
+      "section": "第二节 内部研究开发支出的确认和计量",
+      "title": "内部研发支出：研究阶段费用化 vs 开发阶段资本化五条件",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS6",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch04.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch19_03",
+          "type": "combo",
+          "why": "内部研发形成无形资产因税法加计扣除产生可抵扣暂时性差异，适用递延所得税初始确认豁免",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_01",
+          "type": "combo",
+          "why": "尚未达到预定可使用状态的开发支出每年末必须强制进行减值测试",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch04_05",
+          "why": "内部开发形成的数据资源无形资产同样严格遵循研究费用化与开发资本化五条件"
+        },
+        {
+          "from": "acc_ch06_01",
+          "why": "内部研发未达预定用途的资本化开发支出构成三大必测资产之一"
+        }
+      ]
+    },
+    "acc_ch04_03": {
+      "id": "acc_ch04_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch04",
+      "section": "第三节 无形资产的后续计量",
+      "title": "使用寿命有限（当月摊销）vs 使用寿命不确定无形资产",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS6",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch04.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_03",
+          "type": "contrast",
+          "why": "精准对照无形资产（当月增当月摊）与固定资产（当月增次月提）的起止时点差异",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_01",
+          "type": "combo",
+          "why": "使用寿命不确定的无形资产与商誉同属每年强制减值测试三大资产",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch04_04": {
+      "id": "acc_ch04_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch04",
+      "section": "第四节 无形资产的处置",
+      "title": "无形资产出租（使用权）vs 出售（所有权）vs 报废",
+      "stars": 2,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS6",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch04.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch03_05",
+          "type": "contrast",
+          "why": "与固定资产一致：出售进资产处置损益，报废进营业外支出（但无形资产不过清理过渡科目）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch04_05": {
+      "id": "acc_ch04_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch04",
+      "section": "第五节 数据资源会计处理暂行规定",
+      "title": "企业数据资源入表：无形资产 vs 存货分类与列报",
+      "stars": 2,
+      "exam_freq": "近5年考2次（新政热点）",
+      "effective_year": 2026,
+      "policy_tag": "2026_DATA_ASSET",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch04.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch04_02",
+          "type": "prereq",
+          "why": "内部开发形成的数据资源无形资产同样严格遵循研究费用化与开发资本化五条件",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch02_01",
+          "type": "combo",
+          "why": "日常直接出售的数据产品归入存货核算",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch05_01": {
+      "id": "acc_ch05_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第一节 投资性房地产的特征与范围",
+      "title": "投资性房地产范围界定（已出租/增值土地 vs 租入转租/旅馆/空置）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_02",
+          "type": "combo",
+          "why": "确认为投资性房地产后，须选定成本模式或公允价值模式进行后续计量",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_03",
+          "type": "combo",
+          "why": "母子公司内部出租房屋在合并报表须抵销租金并将投房重分类为固定资产",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch05_02",
+          "why": "先界定属于投资性房地产，再适用成本或公允价值后续计量模式"
+        }
+      ]
+    },
+    "acc_ch05_02": {
+      "id": "acc_ch05_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第二节 投资性房地产的后续计量",
+      "title": "后续计量模式对比与“成本→公允”单向追溯变更",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "entry_fill"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_01",
+          "type": "prereq",
+          "why": "先界定属于投资性房地产，再适用成本或公允价值后续计量模式",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch05_06",
+          "type": "combo",
+          "why": "变更日及以后年度公允模式与税法折旧差异均涉及递延所得税联动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch05_04",
+          "why": "公允价值模式双向转换以企业已选定公允价值后续计量模式为前提"
+        },
+        {
+          "from": "acc_ch05_06",
+          "why": "公允价值模式不提折旧的特点是引发税会差异的直接根源"
+        }
+      ]
+    },
+    "acc_ch05_03": {
+      "id": "acc_ch05_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第三节 投资性房地产的转换和处置",
+      "title": "成本模式下的房地产转换（账面对应结转，零损益）",
+      "stars": 2,
+      "exam_freq": "近5年考2次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_04",
+          "type": "contrast",
+          "why": "强烈对比成本模式（零损益对应结转）与公允模式（贷OCI/借损益）的转换差异",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch05_04": {
+      "id": "acc_ch05_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第三节 投资性房地产的转换和处置",
+      "title": "公允价值模式双向转换（非投转投：贷OCI/借损益；投转非：全进损益）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_02",
+          "type": "prereq",
+          "why": "公允价值模式双向转换以企业已选定公允价值后续计量模式为前提",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch05_05",
+          "type": "combo",
+          "why": "非投转投产生的其他综合收益在最终处置投资性房地产时全额转出冲减其他业务成本",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch05_05",
+          "why": "处置时结转的 OCI 直接源于非投转投转换日确认的贷方差额"
+        }
+      ]
+    },
+    "acc_ch05_05": {
+      "id": "acc_ch05_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第三节 投资性房地产的转换和处置",
+      "title": "投资性房地产的处置（公允变动损益与 OCI 均结转至其他业务成本）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_04",
+          "type": "prereq",
+          "why": "处置时结转的 OCI 直接源于非投转投转换日确认的贷方差额",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch14_04",
+          "type": "contrast",
+          "why": "对比投房处置 OCI 转入其他业务成本（进损益） vs 其他权益工具投资处置 OCI 转留存收益（不进损益）",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch05_06": {
+      "id": "acc_ch05_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch05",
+      "section": "第二节 投资性房地产的后续计量",
+      "title": "公允价值模式投资性房地产与所得税的跨章联动",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS3",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch05.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch05_02",
+          "type": "prereq",
+          "why": "公允价值模式不提折旧的特点是引发税会差异的直接根源",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch19_01",
+          "type": "combo",
+          "why": "与所得税章节资产计税基础及递延所得税负债确认深度联动",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch06_01": {
+      "id": "acc_ch06_01",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第一节 资产减值概述",
+      "title": "CAS 8 适用范围与“三大每年强制必测资产”",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "decision_tree",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_02",
+          "type": "combo",
+          "why": "确定需要进行减值测试后，立即计算资产的可收回金额",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch04_02",
+          "type": "prereq",
+          "why": "内部研发未达预定用途的资本化开发支出构成三大必测资产之一",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch06_02",
+          "why": "先确认资产属于 CAS 8 范围且需进行减值测试"
+        }
+      ]
+    },
+    "acc_ch06_02": {
+      "id": "acc_ch06_02",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第二节 资产可收回金额的计量",
+      "title": "资产可收回金额的计量与长期股权投资减值不可转回规则",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_01",
+          "type": "prereq",
+          "why": "先确认资产属于 CAS 8 范围且需进行减值测试",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch07_04",
+          "type": "combo",
+          "why": "长期股权投资权益法下发生减值直接适用本节点可收回金额与不可转回规则",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch02_04",
+          "type": "contrast",
+          "why": "对比 CAS 8 减值永不转回与存货跌价准备允许转回",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch06_03",
+          "why": "预计未来现金流量现值是确定可收回金额的两大支柱之一"
+        },
+        {
+          "from": "acc_ch06_04",
+          "why": "资产组总减值额同样等于资产组账面价值与可收回金额之差"
+        }
+      ]
+    },
+    "acc_ch06_03": {
+      "id": "acc_ch06_03",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第二节 资产可收回金额的计量",
+      "title": "预计未来现金流量现值的“四不纳入”与税前折现率",
+      "stars": 3,
+      "exam_freq": "近5年考4次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "multi_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_02",
+          "type": "prereq",
+          "why": "预计未来现金流量现值是确定可收回金额的两大支柱之一",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch06_04": {
+      "id": "acc_ch06_04",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第三节 资产组减值测试",
+      "title": "资产组减值分摊瀑布（先抵商誉 → 按比例分摊 → 三底线二次分摊）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "smil",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "step_calc"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_02",
+          "type": "prereq",
+          "why": "资产组总减值额同样等于资产组账面价值与可收回金额之差",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_05",
+          "type": "combo",
+          "why": "存在总部资产时需先将总部资产分摊至各资产组再执行本分摊瀑布",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch06_06",
+          "type": "combo",
+          "why": "含少数股东商誉的资产组减值须先还原完整商誉再分摊",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": [
+        {
+          "from": "acc_ch06_05",
+          "why": "总部资产减值必须依托资产组减值分摊机制落地"
+        },
+        {
+          "from": "acc_ch06_06",
+          "why": "商誉减值测试严格遵循资产组先冲商誉再冲可辨认资产的分摊顺序"
+        }
+      ]
+    },
+    "acc_ch06_05": {
+      "id": "acc_ch06_05",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第三节 资产组减值测试",
+      "title": "总部资产减值测试（按剩余寿命加权分摊 vs 无法分摊两步法）",
+      "stars": 3,
+      "exam_freq": "近5年考3次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "single_choice"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_04",
+          "type": "prereq",
+          "why": "总部资产减值必须依托资产组减值分摊机制落地",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
+    "acc_ch06_06": {
+      "id": "acc_ch06_06",
+      "status": "active",
+      "subject": "accounting",
+      "chapter": "ch06",
+      "section": "第四节 商誉减值测试与处理",
+      "title": "含少数股东权益的商誉减值测试（合并报表还原完整商誉法）",
+      "stars": 3,
+      "exam_freq": "近5年考5次",
+      "effective_year": 2026,
+      "policy_tag": "2026_CAS8",
+      "visual_type": "table",
+      "bucket": "kb/buckets/accounting_ch06.json",
+      "question_count": 1,
+      "question_types": [
+        "subjective"
+      ],
+      "links": [
+        {
+          "to": "acc_ch06_04",
+          "type": "prereq",
+          "why": "商誉减值测试严格遵循资产组先冲商誉再冲可辨认资产的分摊顺序",
+          "target_status": "active"
+        },
+        {
+          "to": "acc_ch27_02",
+          "type": "combo",
+          "why": "与合并报表商誉初始计算及按购买日公允价值持续计算净资产直接贯通",
+          "target_status": "active"
+        }
+      ],
+      "unlocks": []
+    },
     "acc_ch07_01": {
       "id": "acc_ch07_01",
       "status": "active",
@@ -917,7 +1935,7 @@
           "to": "acc_ch06_02",
           "type": "contrast",
           "why": "长投减值准备一经计提不得转回，而权益法超额亏损冲减可在扭亏后恢复",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": []
@@ -1285,7 +2303,7 @@
           "to": "acc_ch06_02",
           "type": "contrast",
           "why": "对比 CAS 22 金融资产减值（可转回）与 CAS 8 长期资产减值（一经计提不得转回）",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": [
@@ -1742,7 +2760,7 @@
           "to": "acc_ch06_02",
           "type": "contrast",
           "why": "合同成本减值可转回，而 CAS 8 长期资产减值不可转回",
-          "target_status": "planned"
+          "target_status": "active"
         }
       ],
       "unlocks": []
@@ -2773,17 +3791,6 @@
     }
   },
   "planned": {
-    "acc_ch06_02": {
-      "id": "acc_ch06_02",
-      "status": "planned",
-      "subject": "accounting",
-      "chapter": "ch06",
-      "section": "第二节 资产可收回金额的计量",
-      "title": "长期股权投资减值测试与不可转回规则",
-      "stars": 2,
-      "bucket": "kb/buckets/accounting_ch06.json",
-      "unlocks": []
-    },
     "acc_ch08_02": {
       "id": "acc_ch08_02",
       "status": "planned",
@@ -2888,6 +3895,41 @@
     }
   },
   "buckets": {
+    "kb/buckets/accounting_ch02.json": {
+      "subject": "accounting",
+      "chapter": "ch02",
+      "chapter_title": "第02章 存货",
+      "node_count": 5,
+      "question_count": 5
+    },
+    "kb/buckets/accounting_ch03.json": {
+      "subject": "accounting",
+      "chapter": "ch03",
+      "chapter_title": "第03章 固定资产",
+      "node_count": 6,
+      "question_count": 6
+    },
+    "kb/buckets/accounting_ch04.json": {
+      "subject": "accounting",
+      "chapter": "ch04",
+      "chapter_title": "第04章 无形资产",
+      "node_count": 5,
+      "question_count": 5
+    },
+    "kb/buckets/accounting_ch05.json": {
+      "subject": "accounting",
+      "chapter": "ch05",
+      "chapter_title": "第05章 投资性房地产",
+      "node_count": 6,
+      "question_count": 6
+    },
+    "kb/buckets/accounting_ch06.json": {
+      "subject": "accounting",
+      "chapter": "ch06",
+      "chapter_title": "第06章 资产减值",
+      "node_count": 6,
+      "question_count": 6
+    },
     "kb/buckets/accounting_ch07.json": {
       "subject": "accounting",
       "chapter": "ch07",
