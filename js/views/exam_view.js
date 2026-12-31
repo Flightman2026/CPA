@@ -1,5 +1,5 @@
 import { getIndexSync, loadAllActiveBuckets, getNodeMeta } from "../kb_loader.js";
-import { recordAttempt, upsertWrongQuestion, getMastery, setMastery, getState } from "../store.js";
+import { recordAttempt, upsertWrongQuestion, getMastery, setMastery, getState, getCustomQuestions } from "../store.js";
 import { mountAiExplainer, hasSavedAiExplanation } from "../components/ai_explainer.js";
 
 const QTYPE_LABELS = {
@@ -22,11 +22,15 @@ export async function renderExamView(root, ctx) {
   const index = getIndexSync();
   const buckets = await loadAllActiveBuckets();
 
-  // 汇总所有题目
+  // 汇总所有题目（含 AI 生成并保存的同源变形题，按 q.id 去重）
   const allQuestions = [];
   for (const b of buckets) {
     for (const n of b.nodes) {
-      for (const q of n.questions || []) {
+      const seen = new Set();
+      const merged = [...(n.questions || []), ...getCustomQuestions(n.id)];
+      for (const q of merged) {
+        if (seen.has(q.id)) continue;
+        seen.add(q.id);
         allQuestions.push({
           ...q,
           nodeId: n.id,

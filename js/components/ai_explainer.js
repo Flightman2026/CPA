@@ -37,6 +37,32 @@ export function hasSavedAiExplanation(q) {
   return Boolean(getSavedAiExplanation(q));
 }
 
+export async function generateVariantQuestion({ node, existingQuestions = [], preferredType = "auto" }) {
+  const existingStems = existingQuestions
+    .map((q, idx) => `${idx + 1}. [${q.type}] ${q.stem}`)
+    .join("\n");
+
+  const resp = await fetch(`${BRIDGE_BASE}/api/generate-question`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      subject: node.subject || "",
+      chapter: node.chapter || "",
+      node_id: node.id,
+      node_title: node.title || "",
+      one_liner: node.one_liner || "",
+      policy_tag: node.policy_tag || "",
+      existing_stems: existingStems,
+      preferred_type: preferredType,
+    }),
+  });
+  const data = await resp.json().catch(() => ({}));
+  if (!resp.ok || !data.ok) {
+    throw new Error(data.error || `桥接服务返回 HTTP ${resp.status}`);
+  }
+  return data;
+}
+
 function escapeHtml(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")

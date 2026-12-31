@@ -1,5 +1,5 @@
-import { recordAttempt, upsertWrongQuestion, setMastery, getMastery } from "../store.js";
-import { mountAiExplainer, hasSavedAiExplanation } from "./ai_explainer.js";
+import { recordAttempt, upsertWrongQuestion, setMastery, getMastery, getCustomQuestions, addCustomQuestion } from "../store.js";
+import { mountAiExplainer, hasSavedAiExplanation, generateVariantQuestion } from "./ai_explainer.js";
 
 const QTYPE_LABELS = {
   single_choice: "单选题",
@@ -18,18 +18,28 @@ function normalizeStr(s) {
 }
 
 /**
- * 在知识点精讲页底部内嵌「通关一题」即时自测组件：
- * 答对 -> 自动标记 mastered（已掌握）并给出「下一未掌握考点」快捷翻篇按钮；
- * 答错 -> 自动标记 weak（薄弱）并记入 SM-2 错题本，展示解析与干扰项错因。
+ * 在知识点精讲页底部内嵌「通关考题」即时自测组件：
+ * - 答对 -> 自动标记 mastered（已掌握）并给出「下一未掌握考点」快捷翻篇按钮；
+ * - 答错 -> 自动标记 weak（薄弱）并记入 SM-2 错题本，展示解析与干扰项错因；
+ * - 支持「🎲 AI 再出一道变形题」：通过本机 agy 桥接现场出同源变形题，自动判分并双写持久化。
  */
 export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUnmastered } = {}) {
-  const questions = node.questions || [];
+  const questions = [];
+  const seenIds = new Set();
+  for (const item of [...(node.questions || []), ...getCustomQuestions(node.id)]) {
+    if (!item || seenIds.has(item.id)) continue;
+    seenIds.add(item.id);
+    questions.push(item);
+  }
   if (!questions.length) {
     container.innerHTML = `<div style="color:var(--text-muted);font-size:13px;">本考点暂未配置通关考题。</div>`;
     return;
   }
 
   let qIdx = 0;
+  let generating = false;
+  let genNotice = "";
+  let genError = "";
   const userAnswers = {};
   const results = {};
 
@@ -182,6 +192,9 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
     const gr = results[q.id];
     const graded = Boolean(gr);
 
+    const countBadge = container.closest("#checkpointCard")?.querySelector(".tag-mastered");
+    if (countBadge) countBadge.textContent = `${questions.length} 道通关题`;
+
     let bodyHtml = "";
 
     if (q.type === "single_choice" || q.type === "multi_choice") {
@@ -298,12 +311,13 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
 
     const pagerHtml =
       questions.length > 1
-        ? `<div style="display:flex;gap:6px;">
+        ? `<div style="display:flex;gap:6px;flex-wrap:wrap;">
             ${questions
               .map((item, i) => {
                 const st = results[item.id];
                 const badge = st ? (st.correct ? " ✓" : " ✗") : "";
-                return `<button class="btn btn-sm ${i === qIdx ? "btn-primary" : ""}" data-cp-qidx="${i}">考题 ${i + 1}${badge}</button>`;
+                const aiMark = item.ai_generated ? "✨" : "";
+                return `<button class="btn btn-sm ${i === qIdx ? "btn-primary" : ""}" data-cp-qidx="${i}">${aiMark}考题 ${i + 1}${badge}</button>`;
               })
               .join("")}
           </div>`
@@ -313,6 +327,7 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
         <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
           <span class="tag tag-freq">${QTYPE_LABELS[q.type] || q.type}</span>
+          ${q.ai_generated ? `<span class="tag tag-policy">✨ AI 同源变形题</span>` : ""}
           <span style="font-size:12px;color:var(--text-muted);">答对自动标为「已掌握」并可一键翻篇；答错自动标「薄弱」入错题本</span>
         </div>
         ${pagerHtml}
@@ -325,10 +340,16 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
         ${!graded
           ? `<button class="btn btn-primary" id="cpSubmitBtn">✓ 提交判分（过关即翻篇）</button>`
           : `<button class="btn" id="cpRetryBtn">↺ 重新挑战本题</button>`}
+        <button class="btn btn-ai" id="cpGenVariantBtn" ${generating ? "disabled" : ""}>
+          ${generating ? "⏳ Antigravity 正在出变形题..." : "🎲 AI 再出一道变形题"}
+        </button>
         ${getMastery(node.id) === "mastered" || gr?.correct
           ? `<button class="btn btn-primary" id="cpNextUnmasteredBtn" style="background:#059669;border-color:#059669;">🚀 下一未掌握考点 →</button>`
           : ""}
       </div>
+
+      ${genNotice ? `<div style="margin-top:10px;padding:8px 12px;border-radius:8px;background:var(--accent-green-bg);color:var(--accent-green);font-size:12.5px;">${genNotice}</div>` : ""}
+      ${genError ? `<div class="ai-error-box">⚠️ ${genError}</div>` : ""}
 
       ${graded ? `
         <div style="margin-top:14px;padding:12px 14px;border-radius:8px;background:${gr.correct ? "var(--accent-green-bg)" : "var(--accent-red-bg)"};">
@@ -342,6 +363,8 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
     container.querySelectorAll("[data-cp-qidx]").forEach((btn) => {
       btn.addEventListener("click", () => {
         qIdx = Number(btn.dataset.cpQidx);
+        genNotice = "";
+        genError = "";
         draw();
       });
     });
@@ -441,6 +464,35 @@ export function renderCheckpointQuiz(container, node, { onStatusChange, onNextUn
 
     container.querySelector("#cpNextUnmasteredBtn")?.addEventListener("click", () => {
       if (onNextUnmastered) onNextUnmastered();
+    });
+
+    container.querySelector("#cpGenVariantBtn")?.addEventListener("click", async () => {
+      if (generating) return;
+      generating = true;
+      genNotice = "";
+      genError = "";
+      draw();
+      try {
+        const data = await generateVariantQuestion({ node, existingQuestions: questions });
+        const newQ = data.question;
+        questions.push(newQ);
+        if (!node.questions) node.questions = [];
+        if (!node.questions.some((x) => x.id === newQ.id)) node.questions.push(newQ);
+        addCustomQuestion(node.id, newQ);
+        qIdx = questions.length - 1;
+        const sec = data.elapsed_ms ? `（${(data.elapsed_ms / 1000).toFixed(1)}s）` : "";
+        genNotice = data.saved_to_kb
+          ? `✨ 已生成第 ${questions.length} 道同源变形题${sec}，并自动永久写入浏览器与本地题库 JSON！`
+          : `✨ 已生成第 ${questions.length} 道同源变形题${sec}，并已保存到本地浏览器！`;
+      } catch (err) {
+        const msg = String(err?.message || err || "");
+        genError = msg.includes("fetch") || msg.includes("Network")
+          ? "未检测到本机 Antigravity 桥接服务（端口 18788）。请先启动 scripts/agy_bridge.py。"
+          : msg;
+      } finally {
+        generating = false;
+        draw();
+      }
     });
 
     if (graded || hasSavedAiExplanation(q)) {

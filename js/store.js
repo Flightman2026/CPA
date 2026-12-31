@@ -15,6 +15,7 @@ function defaultState() {
     mastery: {},       // { [nodeId]: 'unlearned' | 'weak' | 'mastered' }
     wrongBook: {},     // { [questionId]: { qid, nodeId, subject, chapter, qtype, stem, errorTag, missedRubrics, sm2, wrongCount, updatedAt } }
     aiExplanations: {}, // { [questionId]: { answer, meta, syncedToKb, updatedAt } }
+    customQuestions: {}, // { [nodeId]: [questionObj, ...] }
     attempts: {
       choice: { total: 0, correct: 0 },
       fill: { total: 0, correct: 0 },
@@ -38,6 +39,7 @@ function loadState() {
         ...base,
         ...parsed,
         aiExplanations: { ...(parsed.aiExplanations || {}) },
+        customQuestions: { ...(parsed.customQuestions || {}) },
         attempts: {
           ...base.attempts,
           ...(parsed.attempts || {}),
@@ -195,6 +197,21 @@ export function saveAiExplanation(qid, { answer, meta = "", syncedToKb = false }
 export function deleteAiExplanation(qid) {
   if (state.aiExplanations && state.aiExplanations[qid]) {
     delete state.aiExplanations[qid];
+    saveState();
+  }
+}
+
+export function getCustomQuestions(nodeId) {
+  return state.customQuestions?.[nodeId] || [];
+}
+
+export function addCustomQuestion(nodeId, question) {
+  if (!nodeId || !question || !question.id) return;
+  if (!state.customQuestions) state.customQuestions = {};
+  const list = state.customQuestions[nodeId] || [];
+  if (!list.some((item) => item.id === question.id)) {
+    list.push(question);
+    state.customQuestions[nodeId] = list;
     saveState();
   }
 }
